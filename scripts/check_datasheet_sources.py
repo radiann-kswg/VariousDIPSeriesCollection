@@ -19,7 +19,7 @@ def get_pdf(source, download):
     cache = CACHE / (digest + ".pdf")
     if download:
         request = Request(urldefrag(source["Url"]).url, headers={
-            "User-Agent": "4000SeriesCollection/1.0 (datasheet verification; https://github.com/radiann-kswg/4000SeriesCollection)",
+            "User-Agent": "VariousDIPSeriesCollection/1.0 (datasheet verification; https://github.com/radiann-kswg/VariousDIPSeriesCollection)",
             "Accept": "application/pdf",
         })
         with urlopen(request, timeout=60) as response:

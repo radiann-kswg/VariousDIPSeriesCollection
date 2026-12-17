@@ -1,0 +1,20 @@
+[
+  {
+    "PartNumber": "6264",
+    "GottenItems_MakerOfDataSheet": {
+      "HM6264BLP-8L": "HITACHI"
+    }
+  },
+  {
+    "PartNumber": "62256",
+    "GottenItems_MakerOfDataSheet": {
+      "HM62256BLP-7": "HITACHI"
+    }
+  },
+  {
+    "PartNumber": "NE555",
+    "GottenItems_MakerOfDataSheet": {
+      "NE555N": "STMicroelectronics"
+    }
+  }
+]

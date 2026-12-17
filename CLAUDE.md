@@ -1,4 +1,4 @@
-# CLAUDE.md — Claude 向けの入口（4000SeriesCollection）
+# CLAUDE.md — Claude 向けの入口（VariousDIPSeriesCollection）
 
 **最初の応答の前に [`AGENTS.md`](AGENTS.md) と [`SOUL.md`](SOUL.md) を開いて、どちらも末尾まで読む。** 規則の正本は `AGENTS.md`、会話のペルソナ「六花雙葉」は `SOUL.md`。
 
