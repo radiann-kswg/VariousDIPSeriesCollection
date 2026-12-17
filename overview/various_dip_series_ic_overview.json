@@ -599,11 +599,35 @@
   },
   {
     "PartNumber": "Z8441",
-    "Category": "",
+    "Category": "15_interfaces_links",
     "isDIP": true,
-    "Description": "",
-    "Description_JP": "",
-    "Rarity": "",
-    "Verified": false
+    "Description": "Z80 SIO/1 dual-channel serial I/O controller",
+    "Description_JP": "Z80用2チャネルシリアルI/O（SIO/1）",
+    "Rarity": "Rare",
+    "Units": 2,
+    "Pins": 40,
+    "Verified": true
+  },
+  {
+    "PartNumber": "Z84C20",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Z80 PIO dual-port parallel I/O controller",
+    "Description_JP": "Z80用2ポートパラレルI/O（PIO）",
+    "Rarity": "Rare",
+    "Units": 2,
+    "Pins": 40,
+    "Verified": true
+  },
+  {
+    "PartNumber": "Z84C30",
+    "Category": "14_system_controllers_timing",
+    "isDIP": true,
+    "Description": "Z80 CTC four-channel counter/timer",
+    "Description_JP": "Z80用4チャネルカウンター／タイマー（CTC）",
+    "Rarity": "Abolition(R+)",
+    "Units": 4,
+    "Pins": 28,
+    "Verified": true
   }
 ]

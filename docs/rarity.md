@@ -68,6 +68,9 @@
 | ULN2003A | クランプダイオード付き7回路ダーリントントランジスターアレイ | Commons | 2026-12-17 | [TI ULN2003AN](https://www.ti.com/lit/ds/symlink/uln2003a.pdf#page=23)（DIP-16）。注文表で現行。小口在庫が豊富な主要品。 [DigiKey](https://www.digikey.com/en/products/detail/texas-instruments/ULN2003AN/277624) |
 | ULN2004A | 7回路ダーリントントランジスターアレイ | Normal | 2026-12-17 | [TI ULN2004AN](https://www.ti.com/product/ULN2004A/part-details/ULN2004AN) は現行 PDIP-16。[DigiKey](https://www.digikey.com/en/products/detail/texas-instruments/ULN2004AN/277625) で通常の小口流通を確認。 |
 | ULN2803A | クランプダイオード付き8回路ダーリントントランジスターアレイ | Commons | 2026-12-17 | [STMicroelectronics ULN2803A](https://www.st.com/resource/en/datasheet/uln2803a.pdf#page=1)（DIP-18）。DIP-18 の小口在庫が豊富。 [DigiKey](https://www.digikey.com/en/products/detail/stmicroelectronics/ULN2803A/599591) |
+| Z8441 | Z80用2チャネルシリアルI/O（SIO/1） | Rare | 2026-12-17 | [Zilog Z0844104PSC](https://bitsavers.trailing-edge.com/components/zilog/_dataBooks/1992_Zilog_Microprocessors_and_Peripherals.pdf#page=1314)（DIP-40）。旧品の単品出品を確認。メーカーの終了通知は未照合。 [eBay](https://www.ebay.com/itm/168916019059) |
+| Z84C20 | Z80用2ポートパラレルI/O（PIO） | Rare | 2026-12-17 | [Zilog Z84C2006PEC](https://bitsavers.trailing-edge.com/components/zilog/_dataBooks/1992_Zilog_Microprocessors_and_Peripherals.pdf#page=1314)（DIP-40）。販売店で終息表示。[Radwell](https://www.radwell.com/Buy/ZILOG/ZILOG/Z84C2006PEC) の保守在庫を確認。メーカーの終了通知は未照合。 [DigiKey](https://www.digikey.com/en/products/detail/zilog/Z84C2006PEC/305668) |
+| Z84C30 | Z80用4チャネルカウンター／タイマー（CTC） | Abolition(R+) | 2026-12-17 | [Zilog Z84C3006PEC](https://bitsavers.trailing-edge.com/components/zilog/_dataBooks/1992_Zilog_Microprocessors_and_Peripherals.pdf#page=86)（DIP-28）。PEC は販売店で終息表示。同系列の [Zilog 終了通知 ZAC25-0031](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6596/PCN_ZAC25-0031.pdf#page=1) は Z84C3006PEG などが対象。 [DigiKey](https://www.digikey.com/en/products/detail/zilog/Z84C3006PEC/305474) |
 
 ## 判定の範囲
 

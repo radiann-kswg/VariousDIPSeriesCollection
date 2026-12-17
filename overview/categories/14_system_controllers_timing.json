@@ -53,5 +53,16 @@
     "Units": 2,
     "Pins": 14,
     "Verified": true
+  },
+  {
+    "PartNumber": "Z84C30",
+    "Category": "14_system_controllers_timing",
+    "isDIP": true,
+    "Description": "Z80 CTC four-channel counter/timer",
+    "Description_JP": "Z80用4チャネルカウンター／タイマー（CTC）",
+    "Rarity": "Abolition(R+)",
+    "Units": 4,
+    "Pins": 28,
+    "Verified": true
   }
 ]

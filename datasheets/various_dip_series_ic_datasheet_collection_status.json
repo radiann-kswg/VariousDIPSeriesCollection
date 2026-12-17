@@ -320,6 +320,20 @@
   },
   {
     "PartNumber": "Z8441",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "Z0844104PSC": "Zilog"
+    }
+  },
+  {
+    "PartNumber": "Z84C20",
+    "GottenItems_MakerOfDataSheet": {
+      "Z84C2006PEC": "Zilog"
+    }
+  },
+  {
+    "PartNumber": "Z84C30",
+    "GottenItems_MakerOfDataSheet": {
+      "Z84C3006PEC": "Zilog"
+    }
   }
 ]

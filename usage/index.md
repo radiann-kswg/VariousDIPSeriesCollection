@@ -60,4 +60,6 @@
 | [ULN2003A](parts/ULN2003A/ULN2003A.md) | クランプダイオード付き7回路ダーリントントランジスターアレイ | 16 | Commons | ULN2003AN |
 | [ULN2004A](parts/ULN2004A/ULN2004A.md) | 7回路ダーリントントランジスターアレイ | 16 | Normal | ULN2004AN |
 | [ULN2803A](parts/ULN2803A/ULN2803A.md) | クランプダイオード付き8回路ダーリントントランジスターアレイ | 18 | Commons | ULN2803A |
-| [Z8441](parts/Z8441/Z8441.md) | 資料照合未完 | — | 未判定 | 未登録 |
+| [Z8441](parts/Z8441/Z8441.md) | Z80用2チャネルシリアルI/O（SIO/1） | 40 | Rare | Z0844104PSC |
+| [Z84C20](parts/Z84C20/Z84C20.md) | Z80用2ポートパラレルI/O（PIO） | 40 | Rare | Z84C2006PEC |
+| [Z84C30](parts/Z84C30/Z84C30.md) | Z80用4チャネルカウンター／タイマー（CTC） | 28 | Abolition(R+) | Z84C3006PEC |

@@ -1122,5 +1122,88 @@
         }
       }
     ]
+  },
+  {
+    "PartNumber": "Z8441",
+    "Sources": [
+      {
+        "Manufacturer": "Zilog",
+        "ExactPartNumber": "Z0844104PSC",
+        "Package": "DIP-40",
+        "DocumentId": "Microprocessors and Peripherals",
+        "Revision": "Volume I Databook, 1992",
+        "Url": "https://bitsavers.trailing-edge.com/components/zilog/_dataBooks/1992_Zilog_Microprocessors_and_Peripherals.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "2483637f5594b70591a3abdda6d5fe9864b8b4d008fd08d52499d9048a5229e0",
+        "ReadingGuide": {
+          "Note": "NMOS 版の注文表では Z0844104PSC。SIO/0 と SIO/1 はピン配置が異なり、後者の図4を参照する。",
+          "Confidence": 92,
+          "Pages": {
+            "機能": 102,
+            "SIO/1 の端子図": 103,
+            "注文型番と外形": 1314
+          },
+          "PrintedPages": {
+            "102": "99",
+            "103": "100",
+            "1314": "1311"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "Z84C20",
+    "Sources": [
+      {
+        "Manufacturer": "Zilog",
+        "ExactPartNumber": "Z84C2006PEC",
+        "Package": "DIP-40",
+        "DocumentId": "Microprocessors and Peripherals",
+        "Revision": "Volume I Databook, 1992",
+        "Url": "https://bitsavers.trailing-edge.com/components/zilog/_dataBooks/1992_Zilog_Microprocessors_and_Peripherals.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "2483637f5594b70591a3abdda6d5fe9864b8b4d008fd08d52499d9048a5229e0",
+        "ReadingGuide": {
+          "Note": "8ビットのポート A、B を持つ。CMOS 品の注文表で PEC と VEC を区別する。",
+          "Confidence": 92,
+          "Pages": {
+            "機能": 70,
+            "注文型番と外形": 1314
+          },
+          "PrintedPages": {
+            "70": "67",
+            "1314": "1311"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "Z84C30",
+    "Sources": [
+      {
+        "Manufacturer": "Zilog",
+        "ExactPartNumber": "Z84C3006PEC",
+        "Package": "DIP-28",
+        "DocumentId": "Microprocessors and Peripherals",
+        "Revision": "Volume I Databook, 1992",
+        "Url": "https://bitsavers.trailing-edge.com/components/zilog/_dataBooks/1992_Zilog_Microprocessors_and_Peripherals.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "2483637f5594b70591a3abdda6d5fe9864b8b4d008fd08d52499d9048a5229e0",
+        "ReadingGuide": {
+          "Note": "巻末注文表の40ピン見出しは本文と矛盾する。本文と図2a、販売店の Z84C3006PEC の外形が一致する28ピンを採用。",
+          "Confidence": 92,
+          "Pages": {
+            "機能と28ピン端子図": 86,
+            "注文型番（見出しに誤記あり）": 1314
+          },
+          "PrintedPages": {
+            "86": "83",
+            "1314": "1311"
+          }
+        }
+      }
+    ]
   }
 ]

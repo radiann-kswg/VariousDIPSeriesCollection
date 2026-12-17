@@ -60,6 +60,18 @@ LM13700 の旧 DIP 実型番は [TI 終了通知 20210505000.3 の3頁](https://
 | [27C040](../usage/parts/27C040/27C040.md) | 512K語 × 8ビットのOTP EPROM | Abolition(R+) | Atmel AT27C040-70PU · DIP-32 | 0189J · Rev. J, 2012-10 | [1](https://ww1.microchip.com/downloads/en/DeviceDoc/doc0189.pdf#page=1)、[9](https://ww1.microchip.com/downloads/en/DeviceDoc/doc0189.pdf#page=9) | 2026-12-17 |
 | [27C080](../usage/parts/27C080/27C080.md) | 1M語 × 8ビットのOTP EPROM | Abolition(R+) | Atmel AT27C080-90PU · DIP-32 | 0360N · Rev. N, 2015-04 | [1](https://ww1.microchip.com/downloads/en/DeviceDoc/doc0360.pdf#page=1)、[9](https://ww1.microchip.com/downloads/en/DeviceDoc/doc0360.pdf#page=9) | 2026-12-17 |
 
+## Z80 周辺回路
+
+[Zilog Z80 の周辺回路](https://en.wikipedia.org/wiki/Zilog_Z80)を起点に、Zilog 1992 年版の機能記述と巻末注文表を照合した。SIO/1 の照合を完了し、同系列の PIO と CTC を追加した。
+
+CTC の注文表（印刷1311頁）には DIP が40ピンと記載されるが、機能説明と図2a（印刷83頁）は28ピンで、[Z84C3006PEC の販売店仕様](https://www.digikey.com/en/products/detail/zilog/Z84C3006PEC/305474)とも一致する。[ZAC25-0031（2025-02-27、1頁）](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6596/PCN_ZAC25-0031.pdf#page=1) は Z84C30 の終了と残存在庫を案内しており、在庫表の PEG と旧資料の PEC を区別した。
+
+| 汎用型番 | 機能 | レア度 | 実型番と外形 | 資料番号と版 | PDF 頁 | 参照日 |
+|---|---|---|---|---|---|---|
+| [Z8441](../usage/parts/Z8441/Z8441.md) | Z80用2チャネルシリアルI/O（SIO/1） | Rare | Zilog Z0844104PSC · DIP-40 | Microprocessors and Peripherals · Volume I Databook, 1992 | [102](https://bitsavers.trailing-edge.com/components/zilog/_dataBooks/1992_Zilog_Microprocessors_and_Peripherals.pdf#page=102)（印刷 99）、[103](https://bitsavers.trailing-edge.com/components/zilog/_dataBooks/1992_Zilog_Microprocessors_and_Peripherals.pdf#page=103)（印刷 100）、[1314](https://bitsavers.trailing-edge.com/components/zilog/_dataBooks/1992_Zilog_Microprocessors_and_Peripherals.pdf#page=1314)（印刷 1311） | 2026-12-17 |
+| [Z84C20](../usage/parts/Z84C20/Z84C20.md) | Z80用2ポートパラレルI/O（PIO） | Rare | Zilog Z84C2006PEC · DIP-40 | Microprocessors and Peripherals · Volume I Databook, 1992 | [70](https://bitsavers.trailing-edge.com/components/zilog/_dataBooks/1992_Zilog_Microprocessors_and_Peripherals.pdf#page=70)（印刷 67）、[1314](https://bitsavers.trailing-edge.com/components/zilog/_dataBooks/1992_Zilog_Microprocessors_and_Peripherals.pdf#page=1314)（印刷 1311） | 2026-12-17 |
+| [Z84C30](../usage/parts/Z84C30/Z84C30.md) | Z80用4チャネルカウンター／タイマー（CTC） | Abolition(R+) | Zilog Z84C3006PEC · DIP-28 | Microprocessors and Peripherals · Volume I Databook, 1992 | [86](https://bitsavers.trailing-edge.com/components/zilog/_dataBooks/1992_Zilog_Microprocessors_and_Peripherals.pdf#page=86)（印刷 83）、[1314](https://bitsavers.trailing-edge.com/components/zilog/_dataBooks/1992_Zilog_Microprocessors_and_Peripherals.pdf#page=1314)（印刷 1311） | 2026-12-17 |
+
 ## 検証
 
 - メーカー資料の機能、注文型番、外形を目視照合した。資料の読解には kicad-happy のデータシート照合手順を使い、公開範囲と未照合表示は code-review の手順で点検した。
