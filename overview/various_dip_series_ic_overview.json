@@ -22,6 +22,51 @@
     "Verified": true
   },
   {
+    "PartNumber": "27C128",
+    "Category": "",
+    "isDIP": true,
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Verified": false
+  },
+  {
+    "PartNumber": "27C512",
+    "Category": "",
+    "isDIP": true,
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Verified": false
+  },
+  {
+    "PartNumber": "LM1207",
+    "Category": "",
+    "isDIP": true,
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Verified": false
+  },
+  {
+    "PartNumber": "M50442",
+    "Category": "",
+    "isDIP": true,
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Verified": false
+  },
+  {
+    "PartNumber": "M51387",
+    "Category": "",
+    "isDIP": true,
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Verified": false
+  },
+  {
     "PartNumber": "NE555",
     "Category": "14_system_controllers_timing",
     "isDIP": true,
@@ -31,5 +76,32 @@
     "Units": 1,
     "Pins": 8,
     "Verified": true
+  },
+  {
+    "PartNumber": "TA13935A",
+    "Category": "",
+    "isDIP": true,
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Verified": false
+  },
+  {
+    "PartNumber": "TMP47C634",
+    "Category": "",
+    "isDIP": true,
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Verified": false
+  },
+  {
+    "PartNumber": "Z8441",
+    "Category": "",
+    "isDIP": true,
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Verified": false
   }
 ]

@@ -119,7 +119,7 @@ def outputs(items, sources):
         status.append({"PartNumber": pn, "GottenItems_MakerOfDataSheet": makers})
         category = item["Category"] if item["Verified"] else PENDING
         groups[category].append(item)
-        desc = item["Description_JP"] if item["Verified"] else "機能未照合"
+        desc = item["Description_JP"] if item["Verified"] else "資料照合未完"
         pins = item["Pins"] if item["Verified"] else "—"
         rarity = item["Rarity"] or "未判定"
         usage.append(f"| [{pn}](parts/{pn}/{pn}.md) | {desc} | {pins} | {rarity} | "

@@ -12,9 +12,41 @@
     }
   },
   {
+    "PartNumber": "27C128",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "27C512",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "LM1207",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "M50442",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "M51387",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "NE555",
     "GottenItems_MakerOfDataSheet": {
       "NE555N": "STMicroelectronics"
     }
+  },
+  {
+    "PartNumber": "TA13935A",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "TMP47C634",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Z8441",
+    "GottenItems_MakerOfDataSheet": {}
   }
 ]

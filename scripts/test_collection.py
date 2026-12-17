@@ -79,6 +79,7 @@ class CollectionTest(unittest.TestCase):
         item = dict(self.items[0], Verified=False, Description_JP="非表示の仮説")
         pages = dict(outputs([item], {}))
         self.assertIn(Path("overview/categories/_unverified.json"), pages)
+        self.assertIn("資料照合未完", pages[Path("usage/index.md")])
         for path, text in pages.items():
             if path.suffix == ".md":
                 self.assertNotIn("非表示の仮説", text)
