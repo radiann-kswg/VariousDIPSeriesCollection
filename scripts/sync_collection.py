@@ -121,7 +121,7 @@ def outputs(items, sources):
         groups[category].append(item)
         desc = item["Description_JP"] if item["Verified"] else "資料照合未完"
         pins = item["Pins"] if item["Verified"] else "—"
-        rarity = item["Rarity"] or "未判定"
+        rarity = "Unknown(-)" if item["Rarity"] is None else item["Rarity"] or "未判定"
         usage.append(f"| [{pn}](parts/{pn}/{pn}.md) | {desc} | {pins} | {rarity} | "
                      f"{'、'.join(makers) or '未登録'} |")
         page = [f"# {pn}　{desc}", "", f"レア度 **{rarity}** · [全型番](../../index.md) · "

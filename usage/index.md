@@ -21,7 +21,7 @@
 | [MC75108](parts/MC75108/MC75108.md) | 2回路差動ラインレシーバー | 14 | Rare | MC75108P |
 | [NE555](parts/NE555/NE555.md) | 時間遅延や発振に使う単回路バイポーラタイマー | 8 | Commons | NE555N、NE555P |
 | [SN75189A](parts/SN75189A/SN75189A.md) | 4回路RS-232ラインレシーバー | 14 | Normal | SN75189AN |
-| [TA13935A](parts/TA13935A/TA13935A.md) | 資料照合未完 | — | 未判定 | 未登録 |
+| [TA13935A](parts/TA13935A/TA13935A.md) | 資料照合未完 | — | Unknown(-) | 未登録 |
 | [TDA2582](parts/TDA2582/TDA2582.md) | 水平偏向回路と連携する電源制御IC | 16 | Rare | TDA2582 |
 | [TL510](parts/TL510/TL510.md) | ストローブ付き差動コンパレーター | 8 | Rare | TL510CP |
 | [TMP47C634](parts/TMP47C634/TMP47C634.md) | 資料照合未完 | — | 未判定 | 未登録 |

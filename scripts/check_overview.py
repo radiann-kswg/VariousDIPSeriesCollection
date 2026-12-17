@@ -33,7 +33,12 @@ def check(items):
             errors.append(f"{part}: 重複または並び順を確認")
         previous = order
         rarity = item.get("Rarity")
-        if not isinstance(rarity, str) or (rarity and rarity not in RARITIES):
+        if "Rarity" not in item:
+            errors.append(f"{part}: Rarity が未記入")
+        elif rarity is None:
+            if item.get("Verified") is not False:
+                errors.append(f"{part}: Rarity の null は機能未照合のときのみ有効")
+        elif not isinstance(rarity, str) or (rarity and rarity not in RARITIES):
             errors.append(f"{part}: Rarity を確認")
         if item.get("FakeCaution") is not None and type(item["FakeCaution"]) is not bool:
             errors.append(f"{part}: FakeCaution の三値を確認")

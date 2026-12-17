@@ -44,6 +44,21 @@ class CollectionTest(unittest.TestCase):
         for value in ("Common", "SSR", None, False):
             self.assertTrue(check([dict(self.items[0], Rarity=value)]))
 
+    def test_unknown_rarity(self):
+        item = dict(PartNumber="TEST123", Verified=False, isDIP=True)
+        self.assertEqual(check([dict(item, Rarity=None)]), [])
+        self.assertTrue(check([item]))
+        for value in ("Unknown(-)", "null", False):
+            self.assertTrue(check([dict(item, Rarity=value)]))
+
+    def test_rarity_display(self):
+        for value, label in [(None, "Unknown(-)"), ("", "未判定")]:
+            item = dict(PartNumber="TEST123", Verified=False, isDIP=True, Rarity=value)
+            files = dict(outputs([item], {}))
+            self.assertIn(f"| {label} |", files[Path("usage/index.md")])
+            self.assertIn(f"**{label}**", files[Path("usage/parts/TEST123/TEST123.md")])
+            self.assertEqual(json.loads(files[Path("overview/categories/_unverified.json")]), [item])
+
     def test_rarity_evidence(self):
         evidence = (ROOT / "docs/rarity.md").read_text(encoding="utf-8").splitlines()
         index = (ROOT / "usage/index.md").read_text(encoding="utf-8").splitlines()
