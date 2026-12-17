@@ -5,7 +5,7 @@
     "isDIP": true,
     "Description": "Single bipolar timer for delays and oscillation",
     "Description_JP": "時間遅延や発振に使う単回路バイポーラタイマー",
-    "Rarity": "",
+    "Rarity": "Commons",
     "Units": 1,
     "Pins": 8,
     "Verified": true

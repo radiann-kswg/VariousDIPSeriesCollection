@@ -8,7 +8,7 @@ from io import StringIO
 from pathlib import Path
 
 from check_datasheet_sources import verify, verify_pages
-from check_overview import check
+from check_overview import PLAN_RARITIES, check
 from sync_collection import ROOT, STATUS, load, outputs, sync, validate
 
 
@@ -31,6 +31,31 @@ class CollectionTest(unittest.TestCase):
                            ("Category", "../"), ("isDIP", 1), ("Verified", 1), ("Description", " ")]:
             with self.subTest(key=key):
                 self.assertTrue(check([dict(self.items[0], **{key: value})]))
+
+    def test_rarity_scale(self):
+        bands = [
+            {"Commons", "Normal", "Normal+"}, {"Rare"},
+            {"SuperRare", "Abolition(R+)", "Maniac(SR+)"},
+            {"ManiacRare(SSR)", "VeryNerd(UR)"}, {"LegendaryNerd(LU)"},
+        ]
+        self.assertEqual(list(PLAN_RARITIES.values()), bands)
+        for value in set.union(*bands) | {""}:
+            self.assertEqual(check([dict(self.items[0], Rarity=value)]), [])
+        for value in ("Common", "SSR", None, False):
+            self.assertTrue(check([dict(self.items[0], Rarity=value)]))
+
+    def test_rarity_evidence(self):
+        evidence = (ROOT / "docs/rarity.md").read_text(encoding="utf-8").splitlines()
+        index = (ROOT / "usage/index.md").read_text(encoding="utf-8").splitlines()
+        for item in self.items:
+            pn = item["PartNumber"]
+            rating = item["Rarity"]
+            if rating:
+                rows = [line for line in evidence if line.startswith(f"| {pn} |")]
+                self.assertEqual(len(rows), 1, pn)
+                self.assertIn(f"| {rating} |", rows[0])
+                self.assertIn(f"| {rating} |", next(line for line in index if f"[{pn}]" in line))
+                self.assertIn(f"**{rating}**", (ROOT / f"usage/parts/{pn}/{pn}.md").read_text(encoding="utf-8"))
 
     def test_verified_package(self):
         item = self.items[0]
