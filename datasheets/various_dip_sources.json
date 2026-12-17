@@ -125,6 +125,143 @@
     ]
   },
   {
+    "PartNumber": "LM13700",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "LM13700N/NOPB",
+        "Package": "DIP-16",
+        "DocumentId": "SNOSBW2F",
+        "Revision": "Rev. F, 2015-11",
+        "Url": "https://www.ti.com/lit/ds/symlink/lm13700.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "8b2239a8b97659008b7373e29cf4401cacc76c377b50a6d0c90ed52ecfc7acee",
+        "ReadingGuide": {
+          "Note": "入力電圧差を電流に変換する。旧 PDIP-16 の実型番は TI の終了通知 20210505000.3 で照合。",
+          "Confidence": 92,
+          "Pages": {
+            "機能と外形": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "LM2901",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "LM2901N",
+        "Package": "DIP-14",
+        "DocumentId": "SLCS006Z",
+        "Revision": "Rev. Z, 2025-05 / Package Option Addendum 2026-12-05",
+        "Url": "https://www.ti.com/lit/ds/symlink/lm2901.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "7e3a0db6ff596fd4b4bf93561ca1155578c886ff0c9a7d2f4b319eca38d6583e",
+        "ReadingGuide": {
+          "Note": "LM339 と同じ資料に掲載。注文表では LM2901N の PDIP を確認する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 28
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "LM2903",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "LM2903P",
+        "Package": "DIP-8",
+        "DocumentId": "SLCS005AH",
+        "Revision": "Rev. AH, 2025-04 / Package Option Addendum 2026-12-05",
+        "Url": "https://www.ti.com/lit/ds/symlink/lm2903.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "2efbb8b0b19e558c85ccae12984a631d20386e3ffac3905fbf400de86c872066",
+        "ReadingGuide": {
+          "Note": "共通資料の LM2903P を確認する。末尾 B 付きは別品種。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 24
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "LM2904",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "LM2904P",
+        "Package": "DIP-8",
+        "DocumentId": "SLOS068AB",
+        "Revision": "Rev. AB, 2024-10 / Package Option Addendum 2026-12-05",
+        "Url": "https://www.ti.com/lit/ds/symlink/lm2904.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "63d985ccc6c3646c9062b4ba9f9f5156b7463c0ad59095eeacab4ad58ffdf73b",
+        "ReadingGuide": {
+          "Note": "LM358 と同じ資料の LM2904P を参照する。規定温度範囲は各製品の欄で確認する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 36
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "LM311",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "LM311P",
+        "Package": "DIP-8",
+        "DocumentId": "SLCS007K",
+        "Revision": "Rev. K, 2017-03 / Package Option Addendum 2026-12-05",
+        "Url": "https://www.ti.com/lit/ds/symlink/lm311.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "c63587434026d0d6ab61eb67f43b07ab0bfaf74eabcca4783e786ab5997c3f64",
+        "ReadingGuide": {
+          "Note": "ストローブ入力を持つ単回路品。LM111・LM211 と同じ資料で LM311P の行を参照する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 25
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "LM318",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "LM318P",
+        "Package": "DIP-8",
+        "DocumentId": "SLOS063B",
+        "Revision": "Rev. B, 2002-12 / Package Option Addendum 2026-12-05",
+        "Url": "https://www.ti.com/lit/ds/symlink/lm318.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "f0666ab91a0486a78df5f99c1ec9685e33a930745bdcea8040da1cbee083ade8",
+        "ReadingGuide": {
+          "Note": "LM118・LM218 と共有する資料。注文表の LM318P で供給状態を確認する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 5
+          }
+        }
+      }
+    ]
+  },
+  {
     "PartNumber": "LM324",
     "Sources": [
       {
@@ -171,6 +308,29 @@
     ]
   },
   {
+    "PartNumber": "LM348",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "LM348N",
+        "Package": "DIP-14",
+        "DocumentId": "SLOS058D",
+        "Revision": "Rev. D, 2026-12 / Package Option Addendum 2026-12-05",
+        "Url": "https://www.ti.com/lit/ds/symlink/lm348.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "ccdf2b667c820cea4744723ec7cce6893485f747513a54d45aebbc5ff50eeca1",
+        "ReadingGuide": {
+          "Note": "独立した4回路を内蔵する。N は14ピンの PDIP。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 11
+          }
+        }
+      }
+    ]
+  },
+  {
     "PartNumber": "LM358",
     "Sources": [
       {
@@ -188,6 +348,121 @@
           "Pages": {
             "機能": 1,
             "注文型番と外形": 39
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "LM386",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "LM386N-1/NOPB",
+        "Package": "DIP-8",
+        "DocumentId": "SNAS545D",
+        "Revision": "Rev. D, 2023-08 / Package Option Addendum 2025-11-09",
+        "Url": "https://www.ti.com/lit/ds/symlink/lm386.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "69fc35afb00c6e254b15916dc245702562e4d13ac4c17d7210321e97a7e606d9",
+        "ReadingGuide": {
+          "Note": "N-1 の PDIP 品を参照する。電源条件は N-3、N-4 と分けて確認する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 22
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "LM3914",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "LM3914N-1/NOPB",
+        "Package": "DIP-18",
+        "DocumentId": "SNVS761B",
+        "Revision": "Rev. B, 2013-03 / Package Option Addendum 2017-08-23",
+        "Url": "https://www.ic-components.cz/files/80/LM3914N-1-NOPB.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "0aa8bb19de7fa7bcf93d7f7f911e07ab1bb73ab86cbe9f9fcb911a76da83e76d",
+        "ReadingGuide": {
+          "Note": "1入力のレベルを10段階で表示する。旧版の注文表と終了通知 20171214001 を併読する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 25
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "LM393",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "LM393P",
+        "Package": "DIP-8",
+        "DocumentId": "SLCS005AH",
+        "Revision": "Rev. AH, 2025-04 / Package Option Addendum 2026-12-05",
+        "Url": "https://www.ti.com/lit/ds/symlink/lm393.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "2efbb8b0b19e558c85ccae12984a631d20386e3ffac3905fbf400de86c872066",
+        "ReadingGuide": {
+          "Note": "注文表の LM393P を参照する。LM393B の特性表との混同に注意する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 27
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "LM555",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "LM555CN/NOPB",
+        "Package": "DIP-8",
+        "DocumentId": "SNAS548D",
+        "Revision": "Rev. D, 2015-01 / Package Option Addendum 2025-11-10",
+        "Url": "https://www.ti.com/lit/ds/symlink/lm555.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "27757515dfe44cac9a08a46b6158da2c20eba355c2bfcf7cac3fa4610d41baaf",
+        "ReadingGuide": {
+          "Note": "単安定動作と無安定動作に対応。LM555CN/NOPB の8ピン PDIP を参照する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 17
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "LM741",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "LM741CN/NOPB",
+        "Package": "DIP-8",
+        "DocumentId": "SNOSC25D",
+        "Revision": "Rev. D, 2015-10 / Package Option Addendum 2025-11-10",
+        "Url": "https://www.ti.com/lit/ds/symlink/lm741.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "6f3bf3cbce352c73a8f3e7506023ab1f5d12549834840e0227d6bb37de6c48db",
+        "ReadingGuide": {
+          "Note": "LM741C のプラスチック DIP 品。金属缶の端子図と区別する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 13
           }
         }
       }
@@ -215,6 +490,29 @@
           "PrintedPages": {
             "11": "1-6",
             "311": "7-172"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "NE5532",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "NE5532P",
+        "Package": "DIP-8",
+        "DocumentId": "SLOS075K",
+        "Revision": "Rev. K, 2025-12 / Package Option Addendum 2026-12-05",
+        "Url": "https://www.ti.com/lit/ds/symlink/ne5532.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "e007b4be12e011011ae949311f72407dc6a99466aa17bb63ede1af6504ad1214",
+        "ReadingGuide": {
+          "Note": "単回路の NE5534 と区別する。ここでは NE5532P の外形を参照する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 13
           }
         }
       }
@@ -256,6 +554,29 @@
           "Pages": {
             "機能": 1,
             "注文型番と外形": 21
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "NE556",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "NE556N",
+        "Package": "DIP-14",
+        "DocumentId": "SLFS023I",
+        "Revision": "Rev. I, 2025-03 / Package Option Addendum 2026-09-18",
+        "Url": "https://www.ti.com/lit/ds/symlink/ne556.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "e8ad610e5c4b666a8fd31d951a2eac4ffacd3c1364272b03a4689cd879d36390",
+        "ReadingGuide": {
+          "Note": "2系統のタイマーが電源を共有する。NE556N は PDIP-14。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 15
           }
         }
       }
@@ -313,6 +634,52 @@
     ]
   },
   {
+    "PartNumber": "TL071",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "TL071CP",
+        "Package": "DIP-8",
+        "DocumentId": "SLOS080W",
+        "Revision": "Rev. W, 2025-07 / Package Option Addendum 2026-12-12",
+        "Url": "https://www.ti.com/lit/ds/symlink/tl071.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "fe3d275e497ff4d08cb4f3e5e32f762ae8bd12fd6065e085ad69916265a58f9a",
+        "ReadingGuide": {
+          "Note": "TL07x のうち単回路の TL071CP を参照する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 36
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "TL072",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "TL072CP",
+        "Package": "DIP-8",
+        "DocumentId": "SLOS080W",
+        "Revision": "Rev. W, 2025-07 / Package Option Addendum 2026-12-12",
+        "Url": "https://www.ti.com/lit/ds/symlink/tl072.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "fe3d275e497ff4d08cb4f3e5e32f762ae8bd12fd6065e085ad69916265a58f9a",
+        "ReadingGuide": {
+          "Note": "TL07x のうち2回路の TL072CP を参照する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 38
+          }
+        }
+      }
+    ]
+  },
+  {
     "PartNumber": "TL510",
     "Sources": [
       {
@@ -334,6 +701,52 @@
           "PrintedPages": {
             "261": "4-4",
             "302": "4-45"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "TLC555",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "TLC555CP",
+        "Package": "DIP-8",
+        "DocumentId": "SLFS043K",
+        "Revision": "Rev. K, 2026-01 / Package Option Addendum 2026-09-18",
+        "Url": "https://www.ti.com/lit/ds/symlink/tlc555.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "18595d6adcc30d45c14fcf6eee24f23c971025e469560ed2cd21617c180a4eef",
+        "ReadingGuide": {
+          "Note": "CMOS 版。TLC555CP の PDIP を参照し、NE555 の駆動条件を流用しない。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 29
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "TLC556",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "TLC556CN",
+        "Package": "DIP-14",
+        "DocumentId": "SLFS047D",
+        "Revision": "Rev. D, 2026-03 / Package Option Addendum 2026-12-09",
+        "Url": "https://www.ti.com/lit/ds/symlink/tlc556.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "a72c51bd27d7f8f3f63ddc2534306cab7ef6cd549c96afc513ebb224b68d6885",
+        "ReadingGuide": {
+          "Note": "TLC556CN は14ピンの2回路品。単回路の TLC555 と区別する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 22
           }
         }
       }

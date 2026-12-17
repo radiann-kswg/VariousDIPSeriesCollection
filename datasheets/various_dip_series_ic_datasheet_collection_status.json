@@ -46,6 +46,42 @@
     "GottenItems_MakerOfDataSheet": {}
   },
   {
+    "PartNumber": "LM13700",
+    "GottenItems_MakerOfDataSheet": {
+      "LM13700N/NOPB": "TI"
+    }
+  },
+  {
+    "PartNumber": "LM2901",
+    "GottenItems_MakerOfDataSheet": {
+      "LM2901N": "TI"
+    }
+  },
+  {
+    "PartNumber": "LM2903",
+    "GottenItems_MakerOfDataSheet": {
+      "LM2903P": "TI"
+    }
+  },
+  {
+    "PartNumber": "LM2904",
+    "GottenItems_MakerOfDataSheet": {
+      "LM2904P": "TI"
+    }
+  },
+  {
+    "PartNumber": "LM311",
+    "GottenItems_MakerOfDataSheet": {
+      "LM311P": "TI"
+    }
+  },
+  {
+    "PartNumber": "LM318",
+    "GottenItems_MakerOfDataSheet": {
+      "LM318P": "TI"
+    }
+  },
+  {
     "PartNumber": "LM324",
     "GottenItems_MakerOfDataSheet": {
       "LM324N": "TI"
@@ -58,9 +94,45 @@
     }
   },
   {
+    "PartNumber": "LM348",
+    "GottenItems_MakerOfDataSheet": {
+      "LM348N": "TI"
+    }
+  },
+  {
     "PartNumber": "LM358",
     "GottenItems_MakerOfDataSheet": {
       "LM358P": "TI"
+    }
+  },
+  {
+    "PartNumber": "LM386",
+    "GottenItems_MakerOfDataSheet": {
+      "LM386N-1/NOPB": "TI"
+    }
+  },
+  {
+    "PartNumber": "LM3914",
+    "GottenItems_MakerOfDataSheet": {
+      "LM3914N-1/NOPB": "TI"
+    }
+  },
+  {
+    "PartNumber": "LM393",
+    "GottenItems_MakerOfDataSheet": {
+      "LM393P": "TI"
+    }
+  },
+  {
+    "PartNumber": "LM555",
+    "GottenItems_MakerOfDataSheet": {
+      "LM555CN/NOPB": "TI"
+    }
+  },
+  {
+    "PartNumber": "LM741",
+    "GottenItems_MakerOfDataSheet": {
+      "LM741CN/NOPB": "TI"
     }
   },
   {
@@ -78,10 +150,22 @@
     }
   },
   {
+    "PartNumber": "NE5532",
+    "GottenItems_MakerOfDataSheet": {
+      "NE5532P": "TI"
+    }
+  },
+  {
     "PartNumber": "NE555",
     "GottenItems_MakerOfDataSheet": {
       "NE555N": "STMicroelectronics",
       "NE555P": "TI"
+    }
+  },
+  {
+    "PartNumber": "NE556",
+    "GottenItems_MakerOfDataSheet": {
+      "NE556N": "TI"
     }
   },
   {
@@ -101,9 +185,33 @@
     }
   },
   {
+    "PartNumber": "TL071",
+    "GottenItems_MakerOfDataSheet": {
+      "TL071CP": "TI"
+    }
+  },
+  {
+    "PartNumber": "TL072",
+    "GottenItems_MakerOfDataSheet": {
+      "TL072CP": "TI"
+    }
+  },
+  {
     "PartNumber": "TL510",
     "GottenItems_MakerOfDataSheet": {
       "TL510CP": "TI"
+    }
+  },
+  {
+    "PartNumber": "TLC555",
+    "GottenItems_MakerOfDataSheet": {
+      "TLC555CP": "TI"
+    }
+  },
+  {
+    "PartNumber": "TLC556",
+    "GottenItems_MakerOfDataSheet": {
+      "TLC556CN": "TI"
     }
   },
   {
