@@ -78,6 +78,17 @@
     "Verified": true
   },
   {
+    "PartNumber": "SN75189A",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Quad RS-232 line receiver",
+    "Description_JP": "4回路RS-232ラインレシーバー",
+    "Rarity": "Normal",
+    "Units": 4,
+    "Pins": 14,
+    "Verified": true
+  },
+  {
     "PartNumber": "TA13935A",
     "Category": "",
     "isDIP": true,

@@ -69,5 +69,29 @@
         }
       }
     ]
+  },
+  {
+    "PartNumber": "SN75189A",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "SN75189AN",
+        "Package": "DIP-14",
+        "DocumentId": "SLLS095D",
+        "Revision": "Rev. D, 1998-10 / Package Option Addendum 2026-12-05",
+        "Url": "https://www.ti.com/lit/ds/symlink/sn75189a.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "994cc9c389a2d8380f2cc1220c1fd523ca8701fe00bbe48656d0179c5773924a",
+        "ReadingGuide": {
+          "Note": "SN75189A は RS-232 の受信用。注文型番 SN75189AN の末尾 N は PDIP。外形図の例は16ピンなので、寸法表は14ピンの列を参照する。",
+          "Confidence": 98,
+          "Pages": {
+            "機能・上面図": 1,
+            "注文型番と外形": 10,
+            "N の外形図": 25
+          }
+        }
+      }
+    ]
   }
 ]

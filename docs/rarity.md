@@ -11,6 +11,7 @@
 | 6264 | 64 Kbit SRAM | Normal | 2026-12-17 | Alliance Memory AS6C6264-55PCN、PDIP-28。[注文表](https://www.alliancememory.com/wp-content/uploads/Alliance-Memory_64K_AS6C6264v2.0July2017.pdf#page=12)と [DigiKey](https://www.digikey.jp/ja/products/detail/alliance-memory-inc/AS6C6264-55PCN/4234595)・[Mouser](https://www.mouser.jp/ja/ProductDetail/Alliance-Memory/AS6C6264-55PCN?qs=LD2UibpCYJoQnvGJLyETNg%3D%3D) で通常流通を確認。 |
 | 62256 | 256 Kbit SRAM | Normal | 2026-12-17 | Alliance Memory AS6C62256-55PCN、PDIP-28。[注文表](https://www.alliancememory.com/wp-content/uploads/AS6C62256-23-March-2016-rev1.2.pdf#page=12)と [DigiKey](https://www.digikey.jp/en/products/detail/alliance-memory-inc/AS6C62256-55PCN/4234592)・[Mouser](https://www.mouser.jp/ja/ProductDetail/Alliance-Memory/AS6C62256-55PCN?qs=LD2UibpCYJqgbIupMJnGTQ%3D%3D) で通常流通を確認。 |
 | NE555 | 単回路タイマー | Commons | 2026-12-17 | Texas Instruments NE555P、PDIP-8。[メーカーの現行表示](https://www.ti.com/product/NE555/part-details/NE555P)と [DigiKey](https://www.digikey.jp/ja/products/detail/texas-instruments/NE555P/277057)・[Mouser](https://www.mouser.jp/en/ProductDetail/Texas-Instruments/NE555P?qs=rkhjVJ6%2F3EIf4CWgjIKuKQ%3D%3D) の豊富な小口在庫を確認。 |
+| SN75189A | 4回路RS-232ラインレシーバー | Normal | 2026-12-17 | [TI SN75189AN](https://www.ti.com/product/SN75189A/part-details/SN75189AN) は PDIP-14 の現行品。[Mouser](https://www.mouser.com/en/ProductDetail/Texas-Instruments/SN75189AN?qs=WzgTT80quPFHDK4qY3Pm7w%3D%3D) で小口販売を確認。[DigiKey](https://www.digikey.com/en/products/detail/texas-instruments/SN75189AN/277390) は取り寄せ扱い。 |
 
 ## 判定の範囲
 

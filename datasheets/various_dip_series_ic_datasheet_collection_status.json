@@ -38,6 +38,12 @@
     }
   },
   {
+    "PartNumber": "SN75189A",
+    "GottenItems_MakerOfDataSheet": {
+      "SN75189AN": "TI"
+    }
+  },
+  {
     "PartNumber": "TA13935A",
     "GottenItems_MakerOfDataSheet": {}
   },
