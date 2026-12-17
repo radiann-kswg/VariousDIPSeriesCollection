@@ -1,0 +1,114 @@
+[
+  {
+    "PartNumber": "4000",
+    "Category": "03_nor_or_gates",
+    "isDIP": true,
+    "Description": "Dual 3-input NOR gate plus inverter",
+    "Description_JP": "2回路3入力NORゲート＋インバータ1回路",
+    "Rarity": "Rare",
+    "Units": 3,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "4001",
+    "Category": "03_nor_or_gates",
+    "isDIP": true,
+    "Description": "Quad 2-input NOR gate",
+    "Description_JP": "4回路2入力NORゲート",
+    "Rarity": "Commons",
+    "Units": 4,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "4002",
+    "Category": "03_nor_or_gates",
+    "isDIP": true,
+    "Description": "Dual 4-input NOR gate",
+    "Description_JP": "2回路4入力NORゲート",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4002"
+    ],
+    "CompatibilityNotes": "両品とも正電源は14番、接地は7番。出力は1・13番、未接続は6・8番。推奨電源はCD4002BEが3～18 V、CD74HC4002Eが2～6 V。"
+  },
+  {
+    "PartNumber": "4025",
+    "Category": "03_nor_or_gates",
+    "isDIP": true,
+    "Description": "Triple 3-input NOR gate",
+    "Description_JP": "3回路3入力NORゲート",
+    "Rarity": "Normal",
+    "Units": 3,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "4071",
+    "Category": "03_nor_or_gates",
+    "isDIP": true,
+    "Description": "Quad 2-input OR gate",
+    "Description_JP": "4回路2入力ORゲート",
+    "Rarity": "Commons",
+    "Units": 4,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "4072",
+    "Category": "03_nor_or_gates",
+    "isDIP": true,
+    "Description": "Dual 4-input OR gate",
+    "Description_JP": "2回路4入力ORゲート",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4072"
+    ],
+    "CompatibilityNotes": "両品とも正電源は14番、接地は7番。出力は1・13番。第1ゲートの入力は2～5番。推奨電源はCD4072BEが3～18 V、TC74HC4072APが2～6 V。"
+  },
+  {
+    "PartNumber": "4075",
+    "Category": "03_nor_or_gates",
+    "isDIP": true,
+    "Description": "Triple 3-input OR gate",
+    "Description_JP": "3回路3入力ORゲート",
+    "Rarity": "Normal",
+    "Units": 3,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4075"
+    ],
+    "CompatibilityNotes": "両品とも正電源は14番、接地は7番。出力は6・9・10番。1・2・8番の入力は9番出力に対応する。推奨電源はCD4075BEが3～18 V、CD74HC4075Eが2～6 V。"
+  },
+  {
+    "PartNumber": "4078",
+    "Category": "03_nor_or_gates",
+    "isDIP": true,
+    "Description": "8-input NOR/OR gate",
+    "Description_JP": "8入力NOR/ORゲート",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4078"
+    ],
+    "CompatibilityNotes": "両品とも正電源は14番、接地は7番。1番がOR出力、13番がNOR出力。6・8番は未接続。推奨電源はCD4078BEが3～18 V、MM74HC4078Nが2～6 V。"
+  }
+]
