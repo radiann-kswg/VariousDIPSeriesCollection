@@ -1,0 +1,71 @@
+[
+  {
+    "PartNumber": "6264",
+    "Sources": [
+      {
+        "Manufacturer": "HITACHI",
+        "ExactPartNumber": "HM6264BLP-8L",
+        "Package": "DIP-28",
+        "DocumentId": "ADE-203-454B (Z)",
+        "Revision": "Rev. 2.0, 1997-11",
+        "Url": "https://my.eng.utah.edu/~cs6710/handouts/hm6264b.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "b5c508572efc69f7e41c478b9643478faa4ccef10690d1117002ba5fa95da683",
+        "ReadingGuide": {
+          "Note": "BLP は幅600 mil。幅300 mil の BLSP とは外形が違う。",
+          "Confidence": 98,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "62256",
+    "Sources": [
+      {
+        "Manufacturer": "HITACHI",
+        "ExactPartNumber": "HM62256BLP-7",
+        "Package": "DIP-28",
+        "DocumentId": "ADE-203-135D (Z)",
+        "Revision": "Rev. 4.0, 1995-11-29",
+        "Url": "https://www.raffia.ch/content/datasheets/volume05/SRAM_HM62256B_Hitachi.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "4f39cae66a4a708f1fb0db8d5baf41c5617d0482799b73cdf2087bfc2668b59d",
+        "ReadingGuide": {
+          "Note": "BLP は幅600 mil。BLSP は同じ28ピンでも幅300 mil。",
+          "Confidence": 98,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "NE555",
+    "Sources": [
+      {
+        "Manufacturer": "STMicroelectronics",
+        "ExactPartNumber": "NE555N",
+        "Package": "DIP-8",
+        "DocumentId": "Doc ID 2182",
+        "Revision": "Rev. 6, 2012-01",
+        "Url": "https://asset.conrad.com/media10/add/160267/c1/-/en/000177113DS01/datasheet-177113-stmicroelectronics-ne555.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "8ad40bf88bcf0eff4ba6931b084a385be5e17515125a7c5a7825aaa07ec42dc2",
+        "ReadingGuide": {
+          "Note": "STMicroelectronics の注文表では N が DIP-8。別メーカーの同名品の仕様は個別に確認する。",
+          "Confidence": 98,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 18
+          }
+        }
+      }
+    ]
+  }
+]

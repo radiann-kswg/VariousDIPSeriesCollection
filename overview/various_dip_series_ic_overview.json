@@ -1,0 +1,35 @@
+[
+  {
+    "PartNumber": "6264",
+    "Category": "12_memory_storage",
+    "isDIP": true,
+    "Description": "8K × 8 static RAM (64 Kbit)",
+    "Description_JP": "8K語 × 8ビットのスタティックRAM（64 Kbit）",
+    "Rarity": "",
+    "Units": 1,
+    "Pins": 28,
+    "Verified": true
+  },
+  {
+    "PartNumber": "62256",
+    "Category": "12_memory_storage",
+    "isDIP": true,
+    "Description": "32K × 8 static RAM (256 Kbit)",
+    "Description_JP": "32K語 × 8ビットのスタティックRAM（256 Kbit）",
+    "Rarity": "",
+    "Units": 1,
+    "Pins": 28,
+    "Verified": true
+  },
+  {
+    "PartNumber": "NE555",
+    "Category": "14_system_controllers_timing",
+    "isDIP": true,
+    "Description": "Single bipolar timer for delays and oscillation",
+    "Description_JP": "時間遅延や発振に使う単回路バイポーラタイマー",
+    "Rarity": "",
+    "Units": 1,
+    "Pins": 8,
+    "Verified": true
+  }
+]
