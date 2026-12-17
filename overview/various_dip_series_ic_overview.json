@@ -51,6 +51,28 @@
     "Verified": true
   },
   {
+    "PartNumber": "4N36",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Phototransistor optocoupler with base connection",
+    "Description_JP": "ベース端子付きフォトトランジスター出力フォトカプラー",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 6,
+    "Verified": true
+  },
+  {
+    "PartNumber": "4N37",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Phototransistor optocoupler with base connection",
+    "Description_JP": "ベース端子付きフォトトランジスター出力フォトカプラー",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 6,
+    "Verified": true
+  },
+  {
     "PartNumber": "HM65728B",
     "Category": "12_memory_storage",
     "isDIP": true,
@@ -274,6 +296,39 @@
     "Verified": false
   },
   {
+    "PartNumber": "MAX232",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Dual RS-232 driver and receiver with charge pump",
+    "Description_JP": "チャージポンプ内蔵RS-232送受信器（送信2・受信2）",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 16,
+    "Verified": true
+  },
+  {
+    "PartNumber": "MC1488",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Quad RS-232 line driver",
+    "Description_JP": "4回路RS-232ラインドライバー",
+    "Rarity": "Abolition(R+)",
+    "Units": 4,
+    "Pins": 14,
+    "Verified": true
+  },
+  {
+    "PartNumber": "MC1489",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Quad RS-232 line receiver",
+    "Description_JP": "4回路RS-232ラインレシーバー",
+    "Rarity": "Abolition(R+)",
+    "Units": 4,
+    "Pins": 14,
+    "Verified": true
+  },
+  {
     "PartNumber": "MC75108",
     "Category": "15_interfaces_links",
     "isDIP": true,
@@ -314,6 +369,17 @@
     "Description_JP": "2回路バイポーラタイマー",
     "Rarity": "Commons",
     "Units": 2,
+    "Pins": 14,
+    "Verified": true
+  },
+  {
+    "PartNumber": "SN75188",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Quad RS-232 line driver",
+    "Description_JP": "4回路RS-232ラインドライバー",
+    "Rarity": "Normal+",
+    "Units": 4,
     "Pins": 14,
     "Verified": true
   },
@@ -422,6 +488,28 @@
     "Verified": false
   },
   {
+    "PartNumber": "ULN2002A",
+    "Category": "16_analog_mixed_signal",
+    "isDIP": true,
+    "Description": "Seven-channel Darlington array for PMOS inputs",
+    "Description_JP": "PMOS駆動用7回路ダーリントントランジスターアレイ",
+    "Rarity": "Normal",
+    "Units": 7,
+    "Pins": 16,
+    "Verified": true
+  },
+  {
+    "PartNumber": "ULN2003A",
+    "Category": "16_analog_mixed_signal",
+    "isDIP": true,
+    "Description": "Seven-channel Darlington array with clamp diodes",
+    "Description_JP": "クランプダイオード付き7回路ダーリントントランジスターアレイ",
+    "Rarity": "Commons",
+    "Units": 7,
+    "Pins": 16,
+    "Verified": true
+  },
+  {
     "PartNumber": "ULN2004A",
     "Category": "16_analog_mixed_signal",
     "isDIP": true,
@@ -430,6 +518,17 @@
     "Rarity": "Normal",
     "Units": 7,
     "Pins": 16,
+    "Verified": true
+  },
+  {
+    "PartNumber": "ULN2803A",
+    "Category": "16_analog_mixed_signal",
+    "isDIP": true,
+    "Description": "Eight-channel Darlington array with clamp diodes",
+    "Description_JP": "クランプダイオード付き8回路ダーリントントランジスターアレイ",
+    "Rarity": "Commons",
+    "Units": 8,
+    "Pins": 18,
     "Verified": true
   },
   {

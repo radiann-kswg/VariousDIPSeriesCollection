@@ -26,6 +26,18 @@
     }
   },
   {
+    "PartNumber": "4N36",
+    "GottenItems_MakerOfDataSheet": {
+      "4N36": "Vishay"
+    }
+  },
+  {
+    "PartNumber": "4N37",
+    "GottenItems_MakerOfDataSheet": {
+      "4N37": "Vishay"
+    }
+  },
+  {
     "PartNumber": "HM65728B",
     "GottenItems_MakerOfDataSheet": {
       "HM3-65728BH-5": "Matra MHS"
@@ -144,6 +156,24 @@
     "GottenItems_MakerOfDataSheet": {}
   },
   {
+    "PartNumber": "MAX232",
+    "GottenItems_MakerOfDataSheet": {
+      "MAX232N": "TI"
+    }
+  },
+  {
+    "PartNumber": "MC1488",
+    "GottenItems_MakerOfDataSheet": {
+      "MC1488N": "TI"
+    }
+  },
+  {
+    "PartNumber": "MC1489",
+    "GottenItems_MakerOfDataSheet": {
+      "MC1489N": "TI"
+    }
+  },
+  {
     "PartNumber": "MC75108",
     "GottenItems_MakerOfDataSheet": {
       "MC75108P": "Motorola"
@@ -166,6 +196,12 @@
     "PartNumber": "NE556",
     "GottenItems_MakerOfDataSheet": {
       "NE556N": "TI"
+    }
+  },
+  {
+    "PartNumber": "SN75188",
+    "GottenItems_MakerOfDataSheet": {
+      "SN75188N": "TI"
     }
   },
   {
@@ -223,9 +259,27 @@
     "GottenItems_MakerOfDataSheet": {}
   },
   {
+    "PartNumber": "ULN2002A",
+    "GottenItems_MakerOfDataSheet": {
+      "ULN2002AN": "TI"
+    }
+  },
+  {
+    "PartNumber": "ULN2003A",
+    "GottenItems_MakerOfDataSheet": {
+      "ULN2003AN": "TI"
+    }
+  },
+  {
     "PartNumber": "ULN2004A",
     "GottenItems_MakerOfDataSheet": {
       "ULN2004AN": "TI"
+    }
+  },
+  {
+    "PartNumber": "ULN2803A",
+    "GottenItems_MakerOfDataSheet": {
+      "ULN2803A": "STMicroelectronics"
     }
   },
   {

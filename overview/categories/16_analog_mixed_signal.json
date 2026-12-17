@@ -220,6 +220,28 @@
     "Verified": true
   },
   {
+    "PartNumber": "ULN2002A",
+    "Category": "16_analog_mixed_signal",
+    "isDIP": true,
+    "Description": "Seven-channel Darlington array for PMOS inputs",
+    "Description_JP": "PMOS駆動用7回路ダーリントントランジスターアレイ",
+    "Rarity": "Normal",
+    "Units": 7,
+    "Pins": 16,
+    "Verified": true
+  },
+  {
+    "PartNumber": "ULN2003A",
+    "Category": "16_analog_mixed_signal",
+    "isDIP": true,
+    "Description": "Seven-channel Darlington array with clamp diodes",
+    "Description_JP": "クランプダイオード付き7回路ダーリントントランジスターアレイ",
+    "Rarity": "Commons",
+    "Units": 7,
+    "Pins": 16,
+    "Verified": true
+  },
+  {
     "PartNumber": "ULN2004A",
     "Category": "16_analog_mixed_signal",
     "isDIP": true,
@@ -228,6 +250,17 @@
     "Rarity": "Normal",
     "Units": 7,
     "Pins": 16,
+    "Verified": true
+  },
+  {
+    "PartNumber": "ULN2803A",
+    "Category": "16_analog_mixed_signal",
+    "isDIP": true,
+    "Description": "Eight-channel Darlington array with clamp diodes",
+    "Description_JP": "クランプダイオード付き8回路ダーリントントランジスターアレイ",
+    "Rarity": "Commons",
+    "Units": 8,
+    "Pins": 18,
     "Verified": true
   }
 ]

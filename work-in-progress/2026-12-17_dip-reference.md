@@ -31,6 +31,22 @@ LM13700 の旧 DIP 実型番は [TI 終了通知 20210505000.3 の3頁](https://
 | [TLC556](../usage/parts/TLC556/TLC556.md) | 2回路CMOSタイマー | Normal | TI TLC556CN · DIP-14 | SLFS047D · Rev. D, 2026-03 / Package Option Addendum 2026-12-09 | [1](https://www.ti.com/lit/ds/symlink/tlc556.pdf#page=1)、[22](https://www.ti.com/lit/ds/symlink/tlc556.pdf#page=22) | 2026-12-17 |
 | [LM555](../usage/parts/LM555/LM555.md) | 単回路タイマー | Commons | TI LM555CN/NOPB · DIP-8 | SNAS548D · Rev. D, 2015-01 / Package Option Addendum 2025-11-10 | [1](https://www.ti.com/lit/ds/symlink/lm555.pdf#page=1)、[17](https://www.ti.com/lit/ds/symlink/lm555.pdf#page=17) | 2026-12-17 |
 
+## 回線インターフェース、光結合、ダーリントンアレイ
+
+[MAX232](https://en.wikipedia.org/wiki/MAX232) と [ULN2003A](https://en.wikipedia.org/wiki/ULN2003A) から送受信器と負荷駆動用アレイを調べた。SN75188 と ULN2002A は TI の共通資料、4N36 と 4N37 は Vishay の 4N35 と共通の注文表から補った。MC1488N と SN75188N は同一資料に現行品と終了品が併記されている。
+
+| 汎用型番 | 機能 | レア度 | 実型番と外形 | 資料番号と版 | PDF 頁 | 参照日 |
+|---|---|---|---|---|---|---|
+| [MAX232](../usage/parts/MAX232/MAX232.md) | チャージポンプ内蔵RS-232送受信器（送信2・受信2） | Normal | TI MAX232N · DIP-16 | SLLS047N · Rev. N, 2024-02 / Package Option Addendum 2026-03-10 | [1](https://www.ti.com/lit/ds/symlink/max232.pdf#page=1)、[13](https://www.ti.com/lit/ds/symlink/max232.pdf#page=13) | 2026-12-17 |
+| [MC1488](../usage/parts/MC1488/MC1488.md) | 4回路RS-232ラインドライバー | Abolition(R+) | TI MC1488N · DIP-14 | SLLS094C · Rev. C, 2004-05 / Package Option Addendum 2026-11-20 | [1](https://www.ti.com/lit/ds/symlink/mc1488.pdf#page=1)、[8](https://www.ti.com/lit/ds/symlink/mc1488.pdf#page=8) | 2026-12-17 |
+| [MC1489](../usage/parts/MC1489/MC1489.md) | 4回路RS-232ラインレシーバー | Abolition(R+) | TI MC1489N · DIP-14 | SLLS095D · Rev. D, 1998-10 / Package Option Addendum 2026-12-05 | [1](https://www.ti.com/lit/ds/symlink/mc1489.pdf#page=1)、[10](https://www.ti.com/lit/ds/symlink/mc1489.pdf#page=10) | 2026-12-17 |
+| [SN75188](../usage/parts/SN75188/SN75188.md) | 4回路RS-232ラインドライバー | Normal+ | TI SN75188N · DIP-14 | SLLS094C · Rev. C, 2004-05 / Package Option Addendum 2026-11-20 | [1](https://www.ti.com/lit/ds/symlink/sn75188.pdf#page=1)、[8](https://www.ti.com/lit/ds/symlink/sn75188.pdf#page=8) | 2026-12-17 |
+| [4N36](../usage/parts/4N36/4N36.md) | ベース端子付きフォトトランジスター出力フォトカプラー | Normal | Vishay 4N36 · DIP-6 | 81181 · Rev. 1.2, 2010-01-07 | [1](https://www.vishay.com/docs/81181/4n35.pdf#page=1)（印刷 153） | 2026-12-17 |
+| [4N37](../usage/parts/4N37/4N37.md) | ベース端子付きフォトトランジスター出力フォトカプラー | Normal | Vishay 4N37 · DIP-6 | 81181 · Rev. 1.2, 2010-01-07 | [1](https://www.vishay.com/docs/81181/4n35.pdf#page=1)（印刷 153） | 2026-12-17 |
+| [ULN2002A](../usage/parts/ULN2002A/ULN2002A.md) | PMOS駆動用7回路ダーリントントランジスターアレイ | Normal | TI ULN2002AN · DIP-16 | SLRS027T · Rev. T, 2025-03 / Package Option Addendum 2026-12-05 | [1](https://www.ti.com/lit/ds/symlink/uln2002a.pdf#page=1)、[23](https://www.ti.com/lit/ds/symlink/uln2002a.pdf#page=23) | 2026-12-17 |
+| [ULN2003A](../usage/parts/ULN2003A/ULN2003A.md) | クランプダイオード付き7回路ダーリントントランジスターアレイ | Commons | TI ULN2003AN · DIP-16 | SLRS027T · Rev. T, 2025-03 / Package Option Addendum 2026-12-05 | [1](https://www.ti.com/lit/ds/symlink/uln2003a.pdf#page=1)、[23](https://www.ti.com/lit/ds/symlink/uln2003a.pdf#page=23) | 2026-12-17 |
+| [ULN2803A](../usage/parts/ULN2803A/ULN2803A.md) | クランプダイオード付き8回路ダーリントントランジスターアレイ | Commons | STMicroelectronics ULN2803A · DIP-18 | DocID1536 · Rev. 4, 2018-06 | [1](https://www.st.com/resource/en/datasheet/uln2803a.pdf#page=1) | 2026-12-17 |
+
 ## 検証
 
 - メーカー資料の機能、注文型番、外形を目視照合した。資料の読解には kicad-happy のデータシート照合手順を使い、公開範囲と未照合表示は code-review の手順で点検した。

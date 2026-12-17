@@ -11,6 +11,61 @@
     "Verified": true
   },
   {
+    "PartNumber": "4N36",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Phototransistor optocoupler with base connection",
+    "Description_JP": "ベース端子付きフォトトランジスター出力フォトカプラー",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 6,
+    "Verified": true
+  },
+  {
+    "PartNumber": "4N37",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Phototransistor optocoupler with base connection",
+    "Description_JP": "ベース端子付きフォトトランジスター出力フォトカプラー",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 6,
+    "Verified": true
+  },
+  {
+    "PartNumber": "MAX232",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Dual RS-232 driver and receiver with charge pump",
+    "Description_JP": "チャージポンプ内蔵RS-232送受信器（送信2・受信2）",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 16,
+    "Verified": true
+  },
+  {
+    "PartNumber": "MC1488",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Quad RS-232 line driver",
+    "Description_JP": "4回路RS-232ラインドライバー",
+    "Rarity": "Abolition(R+)",
+    "Units": 4,
+    "Pins": 14,
+    "Verified": true
+  },
+  {
+    "PartNumber": "MC1489",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Quad RS-232 line receiver",
+    "Description_JP": "4回路RS-232ラインレシーバー",
+    "Rarity": "Abolition(R+)",
+    "Units": 4,
+    "Pins": 14,
+    "Verified": true
+  },
+  {
     "PartNumber": "MC75108",
     "Category": "15_interfaces_links",
     "isDIP": true,
@@ -18,6 +73,17 @@
     "Description_JP": "2回路差動ラインレシーバー",
     "Rarity": "Rare",
     "Units": 2,
+    "Pins": 14,
+    "Verified": true
+  },
+  {
+    "PartNumber": "SN75188",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Quad RS-232 line driver",
+    "Description_JP": "4回路RS-232ラインドライバー",
+    "Rarity": "Normal+",
+    "Units": 4,
     "Pins": 14,
     "Verified": true
   },

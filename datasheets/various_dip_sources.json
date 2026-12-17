@@ -73,6 +73,56 @@
     ]
   },
   {
+    "PartNumber": "4N36",
+    "Sources": [
+      {
+        "Manufacturer": "Vishay",
+        "ExactPartNumber": "4N36",
+        "Package": "DIP-6",
+        "DocumentId": "81181",
+        "Revision": "Rev. 1.2, 2010-01-07",
+        "Url": "https://www.vishay.com/docs/81181/4n35.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "36e7fc654f6098e7d1bd7a53880f62e58454cd2d1d6baeac05852ee379e46bb2",
+        "ReadingGuide": {
+          "Note": "標準の 4N36 は DIP-6。注文表でリード成形のオプションを区別する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能と外形": 1
+          },
+          "PrintedPages": {
+            "1": "153"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "4N37",
+    "Sources": [
+      {
+        "Manufacturer": "Vishay",
+        "ExactPartNumber": "4N37",
+        "Package": "DIP-6",
+        "DocumentId": "81181",
+        "Revision": "Rev. 1.2, 2010-01-07",
+        "Url": "https://www.vishay.com/docs/81181/4n35.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "36e7fc654f6098e7d1bd7a53880f62e58454cd2d1d6baeac05852ee379e46bb2",
+        "ReadingGuide": {
+          "Note": "注文表の標準 4N37 を参照する。表面実装用の枝番とは外形が異なる。",
+          "Confidence": 97,
+          "Pages": {
+            "機能と外形": 1
+          },
+          "PrintedPages": {
+            "1": "153"
+          }
+        }
+      }
+    ]
+  },
+  {
     "PartNumber": "HM65728B",
     "Sources": [
       {
@@ -469,6 +519,75 @@
     ]
   },
   {
+    "PartNumber": "MAX232",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "MAX232N",
+        "Package": "DIP-16",
+        "DocumentId": "SLLS047N",
+        "Revision": "Rev. N, 2024-02 / Package Option Addendum 2026-03-10",
+        "Url": "https://www.ti.com/lit/ds/symlink/max232.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "47d45fefa0db5981246ce9e8cc336cbb19ba1b369b09e4335bc75ded732d0345",
+        "ReadingGuide": {
+          "Note": "送信2回路と受信2回路を2組として数える。外付けコンデンサーの条件は MAX232 の資料で確認する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 13
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "MC1488",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "MC1488N",
+        "Package": "DIP-14",
+        "DocumentId": "SLLS094C",
+        "Revision": "Rev. C, 2004-05 / Package Option Addendum 2026-11-20",
+        "Url": "https://www.ti.com/lit/ds/symlink/mc1488.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "08299967cb4ce4076b8a6416973ab6baf94fa23d5c6d3a3beaec4fdd096fab1a",
+        "ReadingGuide": {
+          "Note": "MC1488N は送信側。共通資料にある SN75188N とは注文表で供給状態が異なる。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 8
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "MC1489",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "MC1489N",
+        "Package": "DIP-14",
+        "DocumentId": "SLLS095D",
+        "Revision": "Rev. D, 1998-10 / Package Option Addendum 2026-12-05",
+        "Url": "https://www.ti.com/lit/ds/symlink/mc1489.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "994cc9c389a2d8380f2cc1220c1fd523ca8701fe00bbe48656d0179c5773924a",
+        "ReadingGuide": {
+          "Note": "MC1489N は受信側。末尾 A の有無で入力特性が異なる。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 10
+          }
+        }
+      }
+    ]
+  },
+  {
     "PartNumber": "MC75108",
     "Sources": [
       {
@@ -577,6 +696,29 @@
           "Pages": {
             "機能": 1,
             "注文型番と外形": 15
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "SN75188",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "SN75188N",
+        "Package": "DIP-14",
+        "DocumentId": "SLLS094C",
+        "Revision": "Rev. C, 2004-05 / Package Option Addendum 2026-11-20",
+        "Url": "https://www.ti.com/lit/ds/symlink/sn75188.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "08299967cb4ce4076b8a6416973ab6baf94fa23d5c6d3a3beaec4fdd096fab1a",
+        "ReadingGuide": {
+          "Note": "共通資料の SN75188N を参照する。受信側の SN75189A と区別する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 8
           }
         }
       }
@@ -753,6 +895,52 @@
     ]
   },
   {
+    "PartNumber": "ULN2002A",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "ULN2002AN",
+        "Package": "DIP-16",
+        "DocumentId": "SLRS027T",
+        "Revision": "Rev. T, 2025-03 / Package Option Addendum 2026-12-05",
+        "Url": "https://www.ti.com/lit/ds/symlink/uln2002a.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "8f0c479bc39155f5dde441af7dcd6d21898a1e85276f74530b168b667ca1874f",
+        "ReadingGuide": {
+          "Note": "入力にツェナーダイオードと抵抗を備える。ULN2003A とは入力条件が異なる。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 23
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "ULN2003A",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "ULN2003AN",
+        "Package": "DIP-16",
+        "DocumentId": "SLRS027T",
+        "Revision": "Rev. T, 2025-03 / Package Option Addendum 2026-12-05",
+        "Url": "https://www.ti.com/lit/ds/symlink/uln2003a.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "8f0c479bc39155f5dde441af7dcd6d21898a1e85276f74530b168b667ca1874f",
+        "ReadingGuide": {
+          "Note": "入力抵抗が ULN2004A と異なる。同じ16ピンでも駆動元の条件を確認する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 23
+          }
+        }
+      }
+    ]
+  },
+  {
     "PartNumber": "ULN2004A",
     "Sources": [
       {
@@ -770,6 +958,28 @@
           "Pages": {
             "機能": 1,
             "注文型番と外形": 24
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "ULN2803A",
+    "Sources": [
+      {
+        "Manufacturer": "STMicroelectronics",
+        "ExactPartNumber": "ULN2803A",
+        "Package": "DIP-18",
+        "DocumentId": "DocID1536",
+        "Revision": "Rev. 4, 2018-06",
+        "Url": "https://www.st.com/resource/en/datasheet/uln2803a.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "78d49085c6e74186f60f0927029d0fdfd3b756e2e39771d64b056a19223635ac",
+        "ReadingGuide": {
+          "Note": "8回路の DIP-18。7回路の ULN2003A とは端子数が異なる。",
+          "Confidence": 97,
+          "Pages": {
+            "機能と外形": 1
           }
         }
       }

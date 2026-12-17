@@ -9,6 +9,8 @@
 | [27C128](parts/27C128/27C128.md) | 資料照合未完 | — | 未判定 | 未登録 |
 | [27C512](parts/27C512/27C512.md) | 資料照合未完 | — | 未判定 | 未登録 |
 | [4N35](parts/4N35/4N35.md) | フォトトランジスター出力フォトカプラー | 6 | Commons | 4N35 |
+| [4N36](parts/4N36/4N36.md) | ベース端子付きフォトトランジスター出力フォトカプラー | 6 | Normal | 4N36 |
+| [4N37](parts/4N37/4N37.md) | ベース端子付きフォトトランジスター出力フォトカプラー | 6 | Normal | 4N37 |
 | [HM65728B](parts/HM65728B/HM65728B.md) | 2K語 × 8ビットのスタティックRAM | 24 | Rare | HM3-65728BH-5 |
 | [LB1060AB](parts/LB1060AB/LB1060AB.md) | 資料照合未完 | — | Rare | 未登録 |
 | [LB1405](parts/LB1405/LB1405.md) | 5灯LEDレベルメーター用ドライバー | 16 | Rare | LB1405 |
@@ -30,10 +32,14 @@
 | [LM741](parts/LM741/LM741.md) | 汎用オペアンプ | 8 | Commons | LM741CN/NOPB |
 | [M50442](parts/M50442/M50442.md) | 資料照合未完 | — | 未判定 | 未登録 |
 | [M51387](parts/M51387/M51387.md) | 資料照合未完 | — | 未判定 | 未登録 |
+| [MAX232](parts/MAX232/MAX232.md) | チャージポンプ内蔵RS-232送受信器（送信2・受信2） | 16 | Normal | MAX232N |
+| [MC1488](parts/MC1488/MC1488.md) | 4回路RS-232ラインドライバー | 14 | Abolition(R+) | MC1488N |
+| [MC1489](parts/MC1489/MC1489.md) | 4回路RS-232ラインレシーバー | 14 | Abolition(R+) | MC1489N |
 | [MC75108](parts/MC75108/MC75108.md) | 2回路差動ラインレシーバー | 14 | Rare | MC75108P |
 | [NE5532](parts/NE5532/NE5532.md) | 低雑音オーディオ用2回路オペアンプ | 8 | Commons | NE5532P |
 | [NE555](parts/NE555/NE555.md) | 時間遅延や発振に使う単回路バイポーラタイマー | 8 | Commons | NE555N、NE555P |
 | [NE556](parts/NE556/NE556.md) | 2回路バイポーラタイマー | 14 | Commons | NE556N |
+| [SN75188](parts/SN75188/SN75188.md) | 4回路RS-232ラインドライバー | 14 | Normal+ | SN75188N |
 | [SN75189A](parts/SN75189A/SN75189A.md) | 4回路RS-232ラインレシーバー | 14 | Normal | SN75189AN |
 | [TA13935A](parts/TA13935A/TA13935A.md) | 資料照合未完 | — | Unknown(-) | 未登録 |
 | [TDA2582](parts/TDA2582/TDA2582.md) | 水平偏向回路と連携する電源制御IC | 16 | Rare | TDA2582 |
@@ -44,5 +50,8 @@
 | [TLC556](parts/TLC556/TLC556.md) | 2回路CMOSタイマー | 14 | Normal | TLC556CN |
 | [TMP47C634](parts/TMP47C634/TMP47C634.md) | 資料照合未完 | — | 未判定 | 未登録 |
 | [TMS3477](parts/TMS3477/TMS3477.md) | 資料照合未完 | — | Rare | 未登録 |
+| [ULN2002A](parts/ULN2002A/ULN2002A.md) | PMOS駆動用7回路ダーリントントランジスターアレイ | 16 | Normal | ULN2002AN |
+| [ULN2003A](parts/ULN2003A/ULN2003A.md) | クランプダイオード付き7回路ダーリントントランジスターアレイ | 16 | Commons | ULN2003AN |
 | [ULN2004A](parts/ULN2004A/ULN2004A.md) | 7回路ダーリントントランジスターアレイ | 16 | Normal | ULN2004AN |
+| [ULN2803A](parts/ULN2803A/ULN2803A.md) | クランプダイオード付き8回路ダーリントントランジスターアレイ | 18 | Commons | ULN2803A |
 | [Z8441](parts/Z8441/Z8441.md) | 資料照合未完 | — | 未判定 | 未登録 |
