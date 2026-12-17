@@ -8,11 +8,23 @@
 | [62256](parts/62256/62256.md) | 32K語 × 8ビットのスタティックRAM（256 Kbit） | 28 | Normal | HM62256BLP-7 |
 | [27C128](parts/27C128/27C128.md) | 資料照合未完 | — | 未判定 | 未登録 |
 | [27C512](parts/27C512/27C512.md) | 資料照合未完 | — | 未判定 | 未登録 |
+| [4N35](parts/4N35/4N35.md) | フォトトランジスター出力フォトカプラー | 6 | Commons | 4N35 |
+| [HM65728B](parts/HM65728B/HM65728B.md) | 2K語 × 8ビットのスタティックRAM | 24 | Rare | HM3-65728BH-5 |
+| [LB1060AB](parts/LB1060AB/LB1060AB.md) | 資料照合未完 | — | Rare | 未登録 |
+| [LB1405](parts/LB1405/LB1405.md) | 5灯LEDレベルメーター用ドライバー | 16 | Rare | LB1405 |
 | [LM1207](parts/LM1207/LM1207.md) | 資料照合未完 | — | 未判定 | 未登録 |
+| [LM324](parts/LM324/LM324.md) | 4回路オペアンプ | 14 | Commons | LM324N |
+| [LM339](parts/LM339/LM339.md) | 4回路差動コンパレーター | 14 | Commons | LM339N |
+| [LM358](parts/LM358/LM358.md) | 2回路オペアンプ | 8 | Commons | LM358P |
 | [M50442](parts/M50442/M50442.md) | 資料照合未完 | — | 未判定 | 未登録 |
 | [M51387](parts/M51387/M51387.md) | 資料照合未完 | — | 未判定 | 未登録 |
-| [NE555](parts/NE555/NE555.md) | 時間遅延や発振に使う単回路バイポーラタイマー | 8 | Commons | NE555N |
+| [MC75108](parts/MC75108/MC75108.md) | 2回路差動ラインレシーバー | 14 | Rare | MC75108P |
+| [NE555](parts/NE555/NE555.md) | 時間遅延や発振に使う単回路バイポーラタイマー | 8 | Commons | NE555N、NE555P |
 | [SN75189A](parts/SN75189A/SN75189A.md) | 4回路RS-232ラインレシーバー | 14 | Normal | SN75189AN |
 | [TA13935A](parts/TA13935A/TA13935A.md) | 資料照合未完 | — | 未判定 | 未登録 |
+| [TDA2582](parts/TDA2582/TDA2582.md) | 水平偏向回路と連携する電源制御IC | 16 | Rare | TDA2582 |
+| [TL510](parts/TL510/TL510.md) | ストローブ付き差動コンパレーター | 8 | Rare | TL510CP |
 | [TMP47C634](parts/TMP47C634/TMP47C634.md) | 資料照合未完 | — | 未判定 | 未登録 |
+| [TMS3477](parts/TMS3477/TMS3477.md) | 資料照合未完 | — | Rare | 未登録 |
+| [ULN2004A](parts/ULN2004A/ULN2004A.md) | 7回路ダーリントントランジスターアレイ | 16 | Normal | ULN2004AN |
 | [Z8441](parts/Z8441/Z8441.md) | 資料照合未完 | — | 未判定 | 未登録 |

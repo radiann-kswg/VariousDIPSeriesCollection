@@ -48,6 +48,179 @@
     ]
   },
   {
+    "PartNumber": "4N35",
+    "Sources": [
+      {
+        "Manufacturer": "Vishay",
+        "ExactPartNumber": "4N35",
+        "Package": "DIP-6",
+        "DocumentId": "81181",
+        "Revision": "Rev. 1.2, 2010-01-07",
+        "Url": "https://www.vishay.com/docs/81181/4n35.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "36e7fc654f6098e7d1bd7a53880f62e58454cd2d1d6baeac05852ee379e46bb2",
+        "ReadingGuide": {
+          "Note": "注文表の標準 4N35 は DIP-6。受光側がフォトトランジスターで、ベースを外に引き出している。",
+          "Confidence": 98,
+          "Pages": {
+            "機能・外形と注文表": 1
+          },
+          "PrintedPages": {
+            "1": "153"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "HM65728B",
+    "Sources": [
+      {
+        "Manufacturer": "Matra MHS",
+        "ExactPartNumber": "HM3-65728BH-5",
+        "Package": "DIP-24",
+        "DocumentId": "HM 65728B",
+        "Revision": "Rev. C, 1995-08-16",
+        "Url": "https://tvsat.com.pl/PDF/H/HM3E65728B_tem.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "e637728138d5fc0658a93e25bc2da72c760c42db48ce4a23cf3be49d6851ad4b",
+        "ReadingGuide": {
+          "Note": "本文の構成とブロック図は 2048 語 × 8 ビット。注文表の 8 k × 8 表記は本文と矛盾する。注文表は外形 3 と 3E、速度区分 H と K の識別に用いる。",
+          "Confidence": 96,
+          "Pages": {
+            "構成とブロック図": 1,
+            "外形と速度記号": 8
+          },
+          "PrintedPages": {
+            "1": "1",
+            "8": "8"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "LB1405",
+    "Sources": [
+      {
+        "Manufacturer": "Sanyo",
+        "ExactPartNumber": "LB1405",
+        "Package": "DIP-16",
+        "DocumentId": "EN 395F",
+        "Revision": "No. 395F（改訂日の明記なし）",
+        "Url": "https://www.pilianidis.gr/images/sync_products/03-LB1405/03-lb1405.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "9caafb2a342b5962dcbb9835f9d5658bd05428c206f6a02e0c49daf284dc7663",
+        "ReadingGuide": {
+          "Note": "5灯のLEDで入力レベルを表示する。併記された LB1415 とは各段のレベルが異なる。外形図は 3064-D16TR。",
+          "Confidence": 97,
+          "Pages": {
+            "機能・端子配置・外形": 1
+          },
+          "PrintedPages": {
+            "1": "395-1/8"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "LM324",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "LM324N",
+        "Package": "DIP-14",
+        "DocumentId": "SLOS066AE",
+        "Revision": "Rev. AE, 2025-09 / Package Option Addendum 2026-12-05",
+        "Url": "https://www.ti.com/lit/ds/symlink/lm324.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "0bab94efe643ef3e09a32e4415fc8e4262611e82043dbd04da077f9f3113b5c9",
+        "ReadingGuide": {
+          "Note": "LM324 と LM324B は別品種。PDIP の LM324N を注文表で確認する。",
+          "Confidence": 98,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 35
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "LM339",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "LM339N",
+        "Package": "DIP-14",
+        "DocumentId": "SLCS006Z",
+        "Revision": "Rev. Z, 2025-05 / Package Option Addendum 2026-12-05",
+        "Url": "https://www.ti.com/lit/ds/symlink/lm339.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "7e3a0db6ff596fd4b4bf93561ca1155578c886ff0c9a7d2f4b319eca38d6583e",
+        "ReadingGuide": {
+          "Note": "LM339N の注文行を参照。LM339B の仕様は別に確認する。",
+          "Confidence": 98,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 30
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "LM358",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "LM358P",
+        "Package": "DIP-8",
+        "DocumentId": "SLOS068AB",
+        "Revision": "Rev. AB, 2024-10 / Package Option Addendum 2026-12-05",
+        "Url": "https://www.ti.com/lit/ds/symlink/lm358.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "63d985ccc6c3646c9062b4ba9f9f5156b7463c0ad59095eeacab4ad58ffdf73b",
+        "ReadingGuide": {
+          "Note": "LM358P の P は PDIP。末尾が異なる表面実装品と区別する。",
+          "Confidence": 98,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 39
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "MC75108",
+    "Sources": [
+      {
+        "Manufacturer": "Motorola",
+        "ExactPartNumber": "MC75108P",
+        "Package": "DIP-14",
+        "DocumentId": "DL128/D Vol. II",
+        "Revision": "Rev. 4, 1993",
+        "Url": "https://bitsavers.trailing-edge.com/components/motorola/_dataBooks/1993_Motorola_Linear_Interface_ICs_Vol_2.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "031fde0d1e935e35c369af923813dd5b623b6f825f94fe3080887ef52ddd2300",
+        "ReadingGuide": {
+          "Note": "P は樹脂製の14ピン品。MC75108 の出力はオープンコレクター。同じページの MC75107 とは出力形式が異なる。",
+          "Confidence": 97,
+          "Pages": {
+            "他型番との対照": 11,
+            "機能・外形と端子配置": 311
+          },
+          "PrintedPages": {
+            "11": "1-6",
+            "311": "7-172"
+          }
+        }
+      }
+    ]
+  },
+  {
     "PartNumber": "NE555",
     "Sources": [
       {
@@ -65,6 +238,24 @@
           "Pages": {
             "機能": 1,
             "注文型番と外形": 18
+          }
+        }
+      },
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "NE555P",
+        "Package": "DIP-8",
+        "DocumentId": "SLFS022K",
+        "Revision": "Rev. K, 2026-03 / Package Option Addendum 2026-12-05",
+        "Url": "https://www.ti.com/lit/ds/symlink/ne555.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "888b3cd9613bbd6335a1d436c68cfead52bcf6337b31f5ae9f517d3e8ccab54c",
+        "ReadingGuide": {
+          "Note": "TI の NE555P は P が PDIP。ST の NE555N とメーカーごとの注文記号を区別する。",
+          "Confidence": 98,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 21
           }
         }
       }
@@ -89,6 +280,83 @@
             "機能・上面図": 1,
             "注文型番と外形": 10,
             "N の外形図": 25
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "TDA2582",
+    "Sources": [
+      {
+        "Manufacturer": "Philips",
+        "ExactPartNumber": "TDA2582",
+        "Package": "DIP-16",
+        "DocumentId": "IC02b",
+        "Revision": "1986 年版、TDA2582 掲載資料 1979-05",
+        "Url": "https://bitsavers.trailing-edge.com/components/philips/_dataBooks/1986_IC02b_Philips_Video_and_Associated_Systems_TDA1524A_to_TEA2000.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "3b01b82d71004ac4578b44108d545af8015d10738b2f45125b4833ad49c0a040",
+        "ReadingGuide": {
+          "Note": "水平偏向回路と連携する電源の制御用。TDA2582 は16ピン DIL の SOT-38。併記された TDA2582Q は QIL。",
+          "Confidence": 97,
+          "Pages": {
+            "用途・外形": 236,
+            "機能ブロック": 237
+          },
+          "PrintedPages": {
+            "236": "1053",
+            "237": "1054"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "TL510",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "TL510CP",
+        "Package": "DIP-8",
+        "DocumentId": "SLYD001 / D991",
+        "Revision": "1984 年版、D991 Rev. 1983-11",
+        "Url": "https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1984_TI_Linear_Circuits_Data_Book.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "d7ed2315bd9e53ce5bf0849691d155f8af0495cee4805ab553adcbde4f68d8a0",
+        "ReadingGuide": {
+          "Note": "TL510C の選択表で P を確認。JG と P の上面図は8ピン。TL510M の別外形の端子図と区別する。",
+          "Confidence": 97,
+          "Pages": {
+            "選択表": 261,
+            "機能・端子配置": 302
+          },
+          "PrintedPages": {
+            "261": "4-4",
+            "302": "4-45"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "ULN2004A",
+    "Sources": [
+      {
+        "Manufacturer": "TI",
+        "ExactPartNumber": "ULN2004AN",
+        "Package": "DIP-16",
+        "DocumentId": "SLRS027T",
+        "Revision": "Rev. T, 2025-03 / Package Option Addendum 2026-12-05",
+        "Url": "https://www.ti.com/lit/ds/symlink/uln2004a.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "8f0c479bc39155f5dde441af7dcd6d21898a1e85276f74530b168b667ca1874f",
+        "ReadingGuide": {
+          "Note": "ULN2004A は ULN2003A と入力条件が異なる。N の注文行で PDIP を確認する。",
+          "Confidence": 98,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 24
           }
         }
       }

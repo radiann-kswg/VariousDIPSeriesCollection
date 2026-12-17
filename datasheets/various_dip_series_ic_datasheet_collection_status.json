@@ -20,8 +20,48 @@
     "GottenItems_MakerOfDataSheet": {}
   },
   {
+    "PartNumber": "4N35",
+    "GottenItems_MakerOfDataSheet": {
+      "4N35": "Vishay"
+    }
+  },
+  {
+    "PartNumber": "HM65728B",
+    "GottenItems_MakerOfDataSheet": {
+      "HM3-65728BH-5": "Matra MHS"
+    }
+  },
+  {
+    "PartNumber": "LB1060AB",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "LB1405",
+    "GottenItems_MakerOfDataSheet": {
+      "LB1405": "Sanyo"
+    }
+  },
+  {
     "PartNumber": "LM1207",
     "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "LM324",
+    "GottenItems_MakerOfDataSheet": {
+      "LM324N": "TI"
+    }
+  },
+  {
+    "PartNumber": "LM339",
+    "GottenItems_MakerOfDataSheet": {
+      "LM339N": "TI"
+    }
+  },
+  {
+    "PartNumber": "LM358",
+    "GottenItems_MakerOfDataSheet": {
+      "LM358P": "TI"
+    }
   },
   {
     "PartNumber": "M50442",
@@ -32,9 +72,16 @@
     "GottenItems_MakerOfDataSheet": {}
   },
   {
+    "PartNumber": "MC75108",
+    "GottenItems_MakerOfDataSheet": {
+      "MC75108P": "Motorola"
+    }
+  },
+  {
     "PartNumber": "NE555",
     "GottenItems_MakerOfDataSheet": {
-      "NE555N": "STMicroelectronics"
+      "NE555N": "STMicroelectronics",
+      "NE555P": "TI"
     }
   },
   {
@@ -48,8 +95,30 @@
     "GottenItems_MakerOfDataSheet": {}
   },
   {
+    "PartNumber": "TDA2582",
+    "GottenItems_MakerOfDataSheet": {
+      "TDA2582": "Philips"
+    }
+  },
+  {
+    "PartNumber": "TL510",
+    "GottenItems_MakerOfDataSheet": {
+      "TL510CP": "TI"
+    }
+  },
+  {
     "PartNumber": "TMP47C634",
     "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "TMS3477",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "ULN2004A",
+    "GottenItems_MakerOfDataSheet": {
+      "ULN2004AN": "TI"
+    }
   },
   {
     "PartNumber": "Z8441",

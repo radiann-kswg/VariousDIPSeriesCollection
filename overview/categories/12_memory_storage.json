@@ -20,5 +20,16 @@
     "Units": 1,
     "Pins": 28,
     "Verified": true
+  },
+  {
+    "PartNumber": "HM65728B",
+    "Category": "12_memory_storage",
+    "isDIP": true,
+    "Description": "2K × 8 static RAM (16 Kbit)",
+    "Description_JP": "2K語 × 8ビットのスタティックRAM",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 24,
+    "Verified": true
   }
 ]

@@ -1,5 +1,27 @@
 [
   {
+    "PartNumber": "4N35",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Single phototransistor optocoupler with a base lead",
+    "Description_JP": "フォトトランジスター出力フォトカプラー",
+    "Rarity": "Commons",
+    "Units": 1,
+    "Pins": 6,
+    "Verified": true
+  },
+  {
+    "PartNumber": "MC75108",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Dual differential line receiver with open-collector outputs",
+    "Description_JP": "2回路差動ラインレシーバー",
+    "Rarity": "Rare",
+    "Units": 2,
+    "Pins": 14,
+    "Verified": true
+  },
+  {
     "PartNumber": "SN75189A",
     "Category": "15_interfaces_links",
     "isDIP": true,
