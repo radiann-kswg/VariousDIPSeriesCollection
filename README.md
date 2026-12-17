@@ -39,6 +39,18 @@ SRAM やタイマーなど、DIP パッケージの IC を汎用型番から調�
 
 個人の記録は[入手履歴の雛形](getstarting.example/README.md)に沿って Git 管理外の `getstarting/` に置きます。公開資料の収録件数は所持数とは別です。
 
+## 同じ用途の未入手候補を探す
+
+[分野別の調査記録](work-in-progress/2026-12-17_dip-reference.md)では、英語版 Wikipedia の [LM 系列一覧](https://en.wikipedia.org/wiki/List_of_LM-series_integrated_circuits)、[リニア IC 一覧](https://en.wikipedia.org/wiki/List_of_linear_integrated_circuits)、[EPROM 型番表](https://en.wikipedia.org/wiki/EPROM)などから探した品種を、メーカー資料の該当ページと照合できます。[レア度の根拠](docs/rarity.md)には確認した DIP 品の供給状況と販売店を記載しています。
+
+手元に入手履歴がある場合は、リポジトリ直下で次を実行します。
+
+```sh
+python scripts/list_candidates.py
+```
+
+資料照合と査定が済んだ型番から、入手履歴にある汎用型番を受領のみのものも含めて除外し、レア度・機能・実型番例を画面に表示します。台帳がない場合は処理を止めます。公開ファイル、入手履歴、購入計画は更新しません。結果を保存する場合も `getstarting/` 内に置いてください。
+
 ## 更新と検査
 
 Python 3.10 以上を使います。リポジトリ直下で次を実行すると、公開データ、生成物、リンク、台帳の雛形を検査します。ローカル台帳がない環境ではその検査だけを省略します。

@@ -2,6 +2,7 @@
 import json
 import unittest
 
+from list_candidates import candidates
 from sync_collection import ROOT, formatted, validate
 
 
@@ -24,6 +25,18 @@ class VariousDipTest(unittest.TestCase):
 
     def test_example(self):
         self.check_history(read_json(ROOT / "getstarting.example/various_dip_series_ic_collection_acquisition_history.example.json"))
+
+    def test_candidates_exclude_received_and_unresolved_parts(self):
+        rows = [
+            dict(PartNumber="A1", Verified=True, Rarity="Rare"),
+            dict(PartNumber="A2", Verified=True, Rarity="Normal"),
+            dict(PartNumber="A3", Verified=False, Rarity="Rare"),
+            dict(PartNumber="A4", Verified=True, Rarity=""),
+            dict(PartNumber="A5", Verified=False, Rarity=None),
+        ]
+        history = [dict(PartNumber="A1", isConfirmated=None)]
+        self.assertEqual(list(candidates(rows, history)), [rows[1]])
+        self.assertEqual(list(candidates(rows, [])), rows[:2])
 
     def test_evidence_counts(self):
         rows = read_json(ROOT / "getstarting.example/various_dip_series_ic_collection_acquisition_history.example.json")

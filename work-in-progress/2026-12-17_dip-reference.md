@@ -72,6 +72,10 @@ CTC の注文表（印刷1311頁）には DIP が40ピンと記載されるが�
 | [Z84C20](../usage/parts/Z84C20/Z84C20.md) | Z80用2ポートパラレルI/O（PIO） | Rare | Zilog Z84C2006PEC · DIP-40 | Microprocessors and Peripherals · Volume I Databook, 1992 | [70](https://bitsavers.trailing-edge.com/components/zilog/_dataBooks/1992_Zilog_Microprocessors_and_Peripherals.pdf#page=70)（印刷 67）、[1314](https://bitsavers.trailing-edge.com/components/zilog/_dataBooks/1992_Zilog_Microprocessors_and_Peripherals.pdf#page=1314)（印刷 1311） | 2026-12-17 |
 | [Z84C30](../usage/parts/Z84C30/Z84C30.md) | Z80用4チャネルカウンター／タイマー（CTC） | Abolition(R+) | Zilog Z84C3006PEC · DIP-28 | Microprocessors and Peripherals · Volume I Databook, 1992 | [86](https://bitsavers.trailing-edge.com/components/zilog/_dataBooks/1992_Zilog_Microprocessors_and_Peripherals.pdf#page=86)（印刷 83）、[1314](https://bitsavers.trailing-edge.com/components/zilog/_dataBooks/1992_Zilog_Microprocessors_and_Peripherals.pdf#page=1314)（印刷 1311） | 2026-12-17 |
 
+## 未入手候補の参照
+
+`python scripts/list_candidates.py` で公開マスターと手元の入手履歴を汎用型番で照合する。履歴にある型番は受領のみの場合も除外し、未照合・未判定の型番を候補に含めない。履歴が存在しない場合は全件を未入手とみなさず終了する。結果は画面にだけ表示する。
+
 ## 検証
 
 - メーカー資料の機能、注文型番、外形を目視照合した。資料の読解には kicad-happy のデータシート照合手順を使い、公開範囲と未照合表示は code-review の手順で点検した。
@@ -79,6 +83,8 @@ CTC の注文表（印刷1311頁）には DIP が40ピンと記載されるが�
 - `python scripts/check_overview.py` と `python scripts/sync_collection.py` でマスターの形式と再生成結果が一致した。
 - `python scripts/check_datasheet_sources.py --cached --check-pages` で資料の SHA-256 と参照ページ範囲を確認した。
 - `python -m unittest discover -s scripts` と `git diff --check` が合格した。
+- `python scripts/list_candidates.py` の出力に入手履歴と同じ型番や重複がないこと、台帳がない環境で候補を出力しないことを確認した。
+- 追加35型番の内訳は Commons 11、Normal 11、Normal+ 2、Rare 2、Abolition(R+) 9。既存の Z8441 は別に Rare と判定した。公開マスターは計59型番、資料照合済み50型番、査定済み52型番。出典51件の検査と20件の試験に合格した。
 
 ## 残課題
 
