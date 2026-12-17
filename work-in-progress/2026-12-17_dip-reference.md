@@ -47,6 +47,19 @@ LM13700 の旧 DIP 実型番は [TI 終了通知 20210505000.3 の3頁](https://
 | [ULN2003A](../usage/parts/ULN2003A/ULN2003A.md) | クランプダイオード付き7回路ダーリントントランジスターアレイ | Commons | TI ULN2003AN · DIP-16 | SLRS027T · Rev. T, 2025-03 / Package Option Addendum 2026-12-05 | [1](https://www.ti.com/lit/ds/symlink/uln2003a.pdf#page=1)、[23](https://www.ti.com/lit/ds/symlink/uln2003a.pdf#page=23) | 2026-12-17 |
 | [ULN2803A](../usage/parts/ULN2803A/ULN2803A.md) | クランプダイオード付き8回路ダーリントントランジスターアレイ | Commons | STMicroelectronics ULN2803A · DIP-18 | DocID1536 · Rev. 4, 2018-06 | [1](https://www.st.com/resource/en/datasheet/uln2803a.pdf#page=1) | 2026-12-17 |
 
+## SRAM と EPROM
+
+[EPROM の型番表](https://en.wikipedia.org/wiki/EPROM)から容量別に選定した。表の番号と、ここで確認したプラスチック DIP の OTP 品とを区別した。27C010～27C080 の該当4品は [Microchip CAAN-08FCZP770（2026-04-10、1頁）](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8915/CAAN-08FCZP770.pdf#page=1) の対象。27C256 はこの通知の対象に含めていない。SRAM はメーカーの 6116 資料で 2K語 × 8ビット品を補った。
+
+| 汎用型番 | 機能 | レア度 | 実型番と外形 | 資料番号と版 | PDF 頁 | 参照日 |
+|---|---|---|---|---|---|---|
+| [6116](../usage/parts/6116/6116.md) | 2K語 × 8ビットの非同期SRAM | Rare | Renesas 6116SA15TPG · DIP-24 | 6116SA/6116LA · 2020-07-17 | [1](https://www.renesas.com/en/document/dst/6116sala-data-sheet?r=13278#page=1)、[11](https://www.renesas.com/en/document/dst/6116sala-data-sheet?r=13278#page=11) | 2026-12-17 |
+| [27C256](../usage/parts/27C256/27C256.md) | 32K語 × 8ビットのOTP EPROM | Normal | Microchip AT27C256R-45PU · DIP-28 | DS20006674A · Rev. A, 2022 | [1](https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/AT27C256R-256-Kbit-%2832Kx8%29-One-Time-Programmable-Read-Only-Memory-20006674A.pdf#page=1)、[20](https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/AT27C256R-256-Kbit-%2832Kx8%29-One-Time-Programmable-Read-Only-Memory-20006674A.pdf#page=20) | 2026-12-17 |
+| [27C010](../usage/parts/27C010/27C010.md) | 128K語 × 8ビットのOTP EPROM | Abolition(R+) | Atmel AT27C010-70PU · DIP-32 | 0321N · Rev. N, 2011-04 | [1](https://ww1.microchip.com/downloads/cn/DeviceDoc/cn594791.pdf#page=1)、[9](https://ww1.microchip.com/downloads/cn/DeviceDoc/cn594791.pdf#page=9) | 2026-12-17 |
+| [27C020](../usage/parts/27C020/27C020.md) | 256K語 × 8ビットのOTP EPROM | Abolition(R+) | Atmel AT27C020-90PU · DIP-32 | 0570H · Rev. H, 2011-04 | [1](https://ww1.microchip.com/downloads/en/DeviceDoc/doc0570.pdf#page=1)、[10](https://ww1.microchip.com/downloads/en/DeviceDoc/doc0570.pdf#page=10) | 2026-12-17 |
+| [27C040](../usage/parts/27C040/27C040.md) | 512K語 × 8ビットのOTP EPROM | Abolition(R+) | Atmel AT27C040-70PU · DIP-32 | 0189J · Rev. J, 2012-10 | [1](https://ww1.microchip.com/downloads/en/DeviceDoc/doc0189.pdf#page=1)、[9](https://ww1.microchip.com/downloads/en/DeviceDoc/doc0189.pdf#page=9) | 2026-12-17 |
+| [27C080](../usage/parts/27C080/27C080.md) | 1M語 × 8ビットのOTP EPROM | Abolition(R+) | Atmel AT27C080-90PU · DIP-32 | 0360N · Rev. N, 2015-04 | [1](https://ww1.microchip.com/downloads/en/DeviceDoc/doc0360.pdf#page=1)、[9](https://ww1.microchip.com/downloads/en/DeviceDoc/doc0360.pdf#page=9) | 2026-12-17 |
+
 ## 検証
 
 - メーカー資料の機能、注文型番、外形を目視照合した。資料の読解には kicad-happy のデータシート照合手順を使い、公開範囲と未照合表示は code-review の手順で点検した。

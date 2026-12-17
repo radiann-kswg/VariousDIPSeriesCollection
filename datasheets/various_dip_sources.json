@@ -1,5 +1,28 @@
 [
   {
+    "PartNumber": "6116",
+    "Sources": [
+      {
+        "Manufacturer": "Renesas",
+        "ExactPartNumber": "6116SA15TPG",
+        "Package": "DIP-24",
+        "DocumentId": "6116SA/6116LA",
+        "Revision": "2020-07-17",
+        "Url": "https://www.renesas.com/en/document/dst/6116sala-data-sheet?r=13278",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "7f953d89868762fa07c8f41f536f1e526fb89dbcb0b712718a0267f783e8d090",
+        "ReadingGuide": {
+          "Note": "注文表の 6116SA15TPG は PTG24。SOIC やセラミック品と区別する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 11
+          }
+        }
+      }
+    ]
+  },
+  {
     "PartNumber": "6264",
     "Sources": [
       {
@@ -42,6 +65,121 @@
           "Pages": {
             "機能": 1,
             "注文型番と外形": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "27C010",
+    "Sources": [
+      {
+        "Manufacturer": "Atmel",
+        "ExactPartNumber": "AT27C010-70PU",
+        "Package": "DIP-32",
+        "DocumentId": "0321N",
+        "Revision": "Rev. N, 2011-04",
+        "Url": "https://ww1.microchip.com/downloads/cn/DeviceDoc/cn594791.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "713341830d716d6a7c72f4033a18dd307c3ccb239b026368bfe953c8d0d0a2bf",
+        "ReadingGuide": {
+          "Note": "AT27C010 の 70PU を参照する。1 Mbit の OTP 品で、紫外線消去には対応しない。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 9
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "27C020",
+    "Sources": [
+      {
+        "Manufacturer": "Atmel",
+        "ExactPartNumber": "AT27C020-90PU",
+        "Package": "DIP-32",
+        "DocumentId": "0570H",
+        "Revision": "Rev. H, 2011-04",
+        "Url": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc0570.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "447f362bfc670e8e3831b6b59f962d754d3b2711b66acf1b5a7769602e501134",
+        "ReadingGuide": {
+          "Note": "2 Mbit の OTP 品。注文表の 90PU は32ピンのプラスチック DIP。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 10
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "27C040",
+    "Sources": [
+      {
+        "Manufacturer": "Atmel",
+        "ExactPartNumber": "AT27C040-70PU",
+        "Package": "DIP-32",
+        "DocumentId": "0189J",
+        "Revision": "Rev. J, 2012-10",
+        "Url": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc0189.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "2fafb8010a38f37d0bab67433a0bbdadf9fcd443ca1449f68f022416664f9635",
+        "ReadingGuide": {
+          "Note": "4 Mbit の OTP 品。注文表の 70PU を参照し、表面実装用の記号と区別する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 9
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "27C080",
+    "Sources": [
+      {
+        "Manufacturer": "Atmel",
+        "ExactPartNumber": "AT27C080-90PU",
+        "Package": "DIP-32",
+        "DocumentId": "0360N",
+        "Revision": "Rev. N, 2015-04",
+        "Url": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc0360.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "899dae7949d6d884b29404fd190e694ed0b5da9e4fdb5c15f513684b97e9d960",
+        "ReadingGuide": {
+          "Note": "8 Mbit の OTP 品。注文表で 90PU と32ピンの DIP 外形を照合する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 9
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "27C256",
+    "Sources": [
+      {
+        "Manufacturer": "Microchip",
+        "ExactPartNumber": "AT27C256R-45PU",
+        "Package": "DIP-28",
+        "DocumentId": "DS20006674A",
+        "Revision": "Rev. A, 2022",
+        "Url": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/AT27C256R-256-Kbit-%2832Kx8%29-One-Time-Programmable-Read-Only-Memory-20006674A.pdf",
+        "AccessedOn": "2026-12-17",
+        "Sha256": "4c91f070e2026889b79cc24c0cd4d57ae02c195b4d64f98c794c63ff7491d0ea",
+        "ReadingGuide": {
+          "Note": "AT27C256R の 45PU はプラスチック DIP。窓付きの紫外線消去型とは区別する。",
+          "Confidence": 97,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 20
           }
         }
       }
