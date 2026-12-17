@@ -10,7 +10,17 @@ SRAM やタイマーなど、DIP パッケージの IC を汎用型番から調�
 
 ## 型番の読み方
 
-例えば `HM6264BLP-8L` は `6264` で探せます。型番ページでメーカー・末尾記号・外形を照合し、「注文型番と外形」のリンクから資料の該当ページを開いてください。同じピン数でも端子列の間隔が違う製品があります。[照合手順](usage/checklist.md)を参照してください。
+![NE555N は NE555 で検索し、STMicroelectronics の場合は資料18頁で N と DIP-8 を照合する](docs/design/images/collection_features.png)
+
+[NE555 の資料](usage/parts/NE555/NE555.md)で、末尾の記号を含む実型番を確認できます。
+
+### 同じ型番の外形を比べる
+
+例えば `HM6264BLP-8L` は `6264` で探せます。型番ページでメーカー・末尾記号・外形を照合し、「注文型番と外形」のリンクから資料の該当ページを開いてください。日立の [6264](usage/parts/6264/6264.md) は、同じ28ピンでも BLP と BLSP で端子列の間隔が異なります。
+
+![日立 HM6264BLP-8L は 600 mil、HM6264BLSP-8L は 300 mil。上面から見た比較図](docs/design/images/6264_pitch.png)
+
+[照合手順](usage/checklist.md) · [図の読み方と出典](docs/design/images/README.md)
 
 74 系の実品とその相当品は [7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection)、CMOS 4000 系の実品は [4000SeriesCollection](https://github.com/radiann-kswg/4000SeriesCollection) が対象です。このリポジトリは単独で利用できます。
 

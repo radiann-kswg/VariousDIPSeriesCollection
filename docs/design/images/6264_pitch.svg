@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="548" viewBox="0 0 1128 548" role="img" aria-labelledby="title desc">
+  <title id="title">同じ28ピンでも、端子列の間隔が違う</title>
+  <desc id="desc">日立の 6264。HM6264BLP-8L は 600 mil、HM6264BLSP-8L は 300 mil。上から見た比較用の模式図。</desc>
+  <defs>
+    <style>
+      .jp {font-family:Meiryo, "Noto Sans JP", sans-serif}
+      .code {font-family:Consolas, monospace}
+    </style>
+    <linearGradient id="mask" x2="0.9" y2="1"><stop stop-color="#134f48"/><stop offset="1" stop-color="#073730"/></linearGradient>
+    <linearGradient id="resin" x2="0.2" y2="1"><stop stop-color="#3c4243"/><stop offset=".58" stop-color="#292e30"/><stop offset="1" stop-color="#202526"/></linearGradient>
+    <linearGradient id="lead"><stop stop-color="#888f8d"/><stop offset=".38" stop-color="#f5f5e8"/><stop offset=".9" stop-color="#a5b2b2"/><stop offset="1" stop-color="#677579"/></linearGradient>
+    <pattern id="holes" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#c2f2db" opacity=".12"/></pattern>
+    <g id="mount"><circle r="10" fill="#edc378"/><circle r="6" fill="#092824"/></g>
+    <g id="via"><circle r="6" fill="#ffda83"/><circle r="2.5" fill="#193b36"/></g>
+  </defs>
+  <rect width="1128" height="548" rx="17" fill="url(#mask)"/>
+  <rect x="11" y="11" width="1106" height="526" rx="10" fill="none" stroke="#5d9083" stroke-width="1.5"/>
+  <rect x="14" y="98" width="1100" height="384" fill="url(#holes)"/>
+  <use href="#mount" x="35" y="36"/><use href="#mount" x="1093" y="36"/>
+  <use href="#mount" x="35" y="512"/><use href="#mount" x="1093" y="512"/>
+  <text class="jp" x="68" y="67" font-size="37" fill="#f6fcf8" font-weight="700" text-anchor="start">同じ28ピンでも、端子列の間隔が違う</text>
+  <text class="code" x="1055" y="62" font-size="21" fill="#8ce4d9" font-weight="700" text-anchor="end">DIP  /  02     SRAM</text>
+  <path d="M56 95H1072 M56 476H1072" stroke="#679586" stroke-width="1.4" fill="none"/>
+  <text class="code" x="70" y="147" font-size="26" fill="#8ce4d9" font-weight="700" text-anchor="start">DP-28</text>
+  <text class="code" x="582" y="147" font-size="26" fill="#8ce4d9" font-weight="700" text-anchor="start">DP-28N</text>
+  <path d="M557 123V447" stroke="#6c9788" stroke-width="1.5" fill="none"/>
+  <g transform="translate(75 281)">
+    <defs><g id="leg14_162"><rect x="-6.4799999999999995" y="-86" width="12.959999999999999" height="172" rx="2" fill="url(#lead)" stroke="#293933"/><rect x="-6.4799999999999995" y="-81" width="12.959999999999999" height="162" fill="#141d20" opacity=".19"/></g></defs>
+    <rect x="-9" y="-73.22999999999999" width="396" height="146.45999999999998" rx="7" stroke="#c7e1ce" stroke-width="1.6" fill="#062a28"/>
+    <use href="#leg14_162" x="13.5"/><use href="#leg14_162" x="40.5"/><use href="#leg14_162" x="67.5"/><use href="#leg14_162" x="94.5"/><use href="#leg14_162" x="121.5"/><use href="#leg14_162" x="148.5"/><use href="#leg14_162" x="175.5"/><use href="#leg14_162" x="202.5"/><use href="#leg14_162" x="229.5"/><use href="#leg14_162" x="256.5"/><use href="#leg14_162" x="283.5"/><use href="#leg14_162" x="310.5"/><use href="#leg14_162" x="337.5"/><use href="#leg14_162" x="364.5"/>
+    <rect y="-67.22999999999999" width="378" height="134.45999999999998" rx="5" fill="url(#resin)" stroke="#141c21" stroke-width="2"/>
+    <path d="M6 -63.22999999999999H372" stroke="#717a77" stroke-width="2" fill="none"/>
+    <path d="M6 63.22999999999999H372" stroke="#101619" stroke-width="3" fill="none"/>
+    <path d="M0 -9.331199999999999a9.331199999999999 9.331199999999999 0 0 1 0 18.662399999999998" fill="#121a19" stroke="#596361" stroke-width="1.5"/>
+    <circle cx="14.040000000000001" cy="56.96999999999999" r="3.105" fill="#10191b" stroke="#616864"/>
+    <text class="code" x="200.34" y="10.88" font-size="32" fill="#f7f0dc" font-weight="700" text-anchor="middle">HM6264BLP-8L</text>
+  </g>
+  <g transform="translate(587 281)">
+    <defs><g id="leg14_81"><rect x="-6.4799999999999995" y="-45.5" width="12.959999999999999" height="91" rx="2" fill="url(#lead)" stroke="#293933"/><rect x="-6.4799999999999995" y="-40.5" width="12.959999999999999" height="81" fill="#141d20" opacity=".19"/></g></defs>
+    <rect x="-9" y="-39.614999999999995" width="396" height="79.22999999999999" rx="7" stroke="#c7e1ce" stroke-width="1.6" fill="#062a28"/>
+    <use href="#leg14_81" x="13.5"/><use href="#leg14_81" x="40.5"/><use href="#leg14_81" x="67.5"/><use href="#leg14_81" x="94.5"/><use href="#leg14_81" x="121.5"/><use href="#leg14_81" x="148.5"/><use href="#leg14_81" x="175.5"/><use href="#leg14_81" x="202.5"/><use href="#leg14_81" x="229.5"/><use href="#leg14_81" x="256.5"/><use href="#leg14_81" x="283.5"/><use href="#leg14_81" x="310.5"/><use href="#leg14_81" x="337.5"/><use href="#leg14_81" x="364.5"/>
+    <rect y="-33.614999999999995" width="378" height="67.22999999999999" rx="5" fill="url(#resin)" stroke="#141c21" stroke-width="2"/>
+    <path d="M6 -29.614999999999995H372" stroke="#717a77" stroke-width="2" fill="none"/>
+    <path d="M6 29.614999999999995H372" stroke="#101619" stroke-width="3" fill="none"/>
+    <path d="M0 -9.331199999999999a9.331199999999999 9.331199999999999 0 0 1 0 18.662399999999998" fill="#121a19" stroke="#596361" stroke-width="1.5"/>
+    <circle cx="14.040000000000001" cy="23.354999999999997" r="3.105" fill="#10191b" stroke="#616864"/>
+    <text class="code" x="200.34" y="10.88" font-size="32" fill="#f7f0dc" font-weight="700" text-anchor="middle">HM6264BLSP-8L</text>
+  </g>
+  <path d="M437 200h74m-74 162h74 M493 200v162" stroke="#ffda83" stroke-width="2" fill="none"/>
+  <path d="M493 200l-6 12h12z M493 362l-6 -12h12z" fill="#ffda83"/>
+  <path d="M949 240.5h74m-74 81h74 M1005 240.5v81" stroke="#ffda83" stroke-width="2" fill="none"/>
+  <path d="M1005 240.5l-6 12h12z M1005 321.5l-6 -12h12z" fill="#ffda83"/>
+  <text class="code" x="73" y="434" font-size="40" fill="#ffda83" font-weight="700" text-anchor="start">600 mil</text>
+  <text class="code" x="287" y="434" font-size="32" fill="#f6fcf8" font-weight="700" text-anchor="start">15.24 mm</text>
+  <text class="code" x="585" y="434" font-size="40" fill="#ffda83" font-weight="700" text-anchor="start">300 mil</text>
+  <text class="code" x="799" y="434" font-size="32" fill="#f6fcf8" font-weight="700" text-anchor="start">7.62 mm</text>
+  <text class="jp" x="68" y="519" font-size="20" fill="#f6fcf8" font-weight="700" text-anchor="start">日立 HM6264B シリーズ  ·  上面から見た模式図</text>
+  <text class="code" x="1056" y="518" font-size="20" fill="#bed7d1" font-weight="400" text-anchor="end">ADE-203-454B (Z)    /    pp. 2, 13–14</text>
+</svg>

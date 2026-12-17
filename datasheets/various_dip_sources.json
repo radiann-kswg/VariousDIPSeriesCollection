@@ -12,11 +12,13 @@
         "AccessedOn": "2026-12-17",
         "Sha256": "b5c508572efc69f7e41c478b9643478faa4ccef10690d1117002ba5fa95da683",
         "ReadingGuide": {
-          "Note": "BLP は幅600 mil。幅300 mil の BLSP とは外形が違う。",
+          "Note": "端子列間隔は HM6264BLP-8L（DP-28）が 600 mil（15.24 mm）、HM6264BLSP-8L（DP-28N）が 300 mil（7.62 mm）。同じ28ピンでもソケットの幅を確認する。",
           "Confidence": 98,
           "Pages": {
             "機能": 1,
-            "注文型番と外形": 2
+            "注文型番と外形": 2,
+            "BLP の外形図": 13,
+            "BLSP の外形図": 14
           }
         }
       }
