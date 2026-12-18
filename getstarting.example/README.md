@@ -26,3 +26,21 @@
 ## 更新前後の確認
 
 更新を依頼されたときは元の台帳を同じ非公開フォルダ内に退避する。変更後はリポジトリのルートで `python -m unittest discover -s scripts -p test_various_dip.py -v` を実行する。手元に台帳がなければ実データの検査だけをスキップする。写真・個別明細・照合表はすべて `getstarting/` 内にとどめる。
+
+## 購入計画・希望
+
+`*_purchase_plan_*.example.json`（3区分）と `*_purchase_wishlist_*.example.json`（2区分）は空オブジェクト `{}` の初期ファイルです。入手履歴の配列とは別で、記入例の個体を購入予定にコピーしません。
+
+## 配置の雛形
+
+ファイルは、必要なものだけを `getstarting/` にコピーし、ファイル名から `.example` を外します。既存ファイルは上書きしません。
+
+| コピー先（`getstarting/` 内） | 用途 |
+|---|---|
+| `.wip/` | 非公開の台帳作業ログ |
+| `.temp/` | 使用済みパッチ・一時退避 |
+| `photo-check/` | 実物照合の JSON・写真・閲覧資料 |
+| `rarity-evidence/` | レア度査定の根拠 JSON |
+| `various_dip_series_ic_unacquired_fake_caution.json` | 日付なしで使い続ける未入手品の真贋記録 |
+
+サブフォルダは必要になったときにローカル側に作成します。この公開用の雛形に実データは入れません。詳しくは[共通の保存ルール](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/docs/ledger-storage.md)を参照してください。
