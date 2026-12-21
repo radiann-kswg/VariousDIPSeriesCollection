@@ -1,3 +1,5 @@
+<a href="https://github.com/radiann-kswg/LustrousTechnica_Instrument"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/LustrousTechnica-Instrument-light.svg"><img src="docs/brand/LustrousTechnica-Instrument.svg" alt="LustrousTechnica Instrument" width="64" align="right"></picture></a>
+
 # VariousDIPSeriesCollection
 
 SRAM やタイマーなど、DIP パッケージの IC を汎用型番から調べる資料集です。**[型番一覧を開く](usage/index.md)**
