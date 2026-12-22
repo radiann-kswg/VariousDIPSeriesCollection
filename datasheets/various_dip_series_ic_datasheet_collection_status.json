@@ -8,13 +8,15 @@
   {
     "PartNumber": "6264",
     "GottenItems_MakerOfDataSheet": {
-      "HM6264BLP-8L": "HITACHI"
+      "HM6264BLP-8L": "HITACHI",
+      "AS6C6264-55PCN": "Alliance Memory"
     }
   },
   {
     "PartNumber": "62256",
     "GottenItems_MakerOfDataSheet": {
-      "HM62256BLP-7": "HITACHI"
+      "HM62256BLP-7": "HITACHI",
+      "AS6C62256-55PCN": "Alliance Memory"
     }
   },
   {

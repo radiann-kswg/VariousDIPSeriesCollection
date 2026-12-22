@@ -5,8 +5,8 @@
 | 汎用型番 | 機能 | ピン数 | レア度 | 資料の実型番 |
 |---|---|---:|---|---|
 | [6116](parts/6116/6116.md) | 2K語 × 8ビットの非同期SRAM | 24 | Rare | 6116SA15TPG |
-| [6264](parts/6264/6264.md) | 8K語 × 8ビットのスタティックRAM（64 Kbit） | 28 | Normal | HM6264BLP-8L |
-| [62256](parts/62256/62256.md) | 32K語 × 8ビットのスタティックRAM（256 Kbit） | 28 | Normal | HM62256BLP-7 |
+| [6264](parts/6264/6264.md) | 8K語 × 8ビットのスタティックRAM（64 Kbit） | 28 | Normal | HM6264BLP-8L、AS6C6264-55PCN |
+| [62256](parts/62256/62256.md) | 32K語 × 8ビットのスタティックRAM（256 Kbit） | 28 | Normal | HM62256BLP-7、AS6C62256-55PCN |
 | [27C010](parts/27C010/27C010.md) | 128K語 × 8ビットのOTP EPROM | 32 | Abolition(R+) | AT27C010-70PU |
 | [27C020](parts/27C020/27C020.md) | 256K語 × 8ビットのOTP EPROM | 32 | Abolition(R+) | AT27C020-90PU |
 | [27C040](parts/27C040/27C040.md) | 512K語 × 8ビットのOTP EPROM | 32 | Abolition(R+) | AT27C040-70PU |

@@ -44,6 +44,36 @@
             "BLSP の外形図": 14
           }
         }
+      },
+      {
+        "Manufacturer": "Alliance Memory",
+        "ExactPartNumber": "AS6C6264-55PCN",
+        "Package": "DIP-28",
+        "DocumentId": "AS6C6264",
+        "Revision": "v2.0（2017-07）",
+        "Url": "https://www.alliancememory.com/wp-content/uploads/Alliance-Memory_64K_AS6C6264v2.0July2017.pdf",
+        "AccessedOn": "2026-12-22",
+        "Sha256": "b394f461f14eb9e18c2af7f7703f8ee78074aca7d1fb63e14485bf162468cbf8",
+        "ReadingGuide": {
+          "Note": "8K × 8。1 番は NC、26 番は CE2。20 番の CE# が L かつ CE2 が H で選択する。保持時は CE# ≥ VCC − 0.2 V または CE2 ≤ 0.2 V。保持電流は VCC = 1.5 V で最大 10 µA。 末尾 -55PCN は幅 600 mil の PDIP。番地アクセス時間は最大 55 ns、書込みパルス幅は最小 45 ns。",
+          "Confidence": 98,
+          "Pages": {
+            "端子と真理値表": 3,
+            "電気特性": 4,
+            "読出し・書込み時間": 5,
+            "データ保持": 8,
+            "PDIP 外形": 9,
+            "注文型番": 12
+          },
+          "PrintedPages": {
+            "3": "2",
+            "4": "3",
+            "5": "4",
+            "8": "7",
+            "9": "8",
+            "12": "11"
+          }
+        }
       }
     ]
   },
@@ -65,6 +95,36 @@
           "Pages": {
             "機能": 1,
             "注文型番と外形": 2
+          }
+        }
+      },
+      {
+        "Manufacturer": "Alliance Memory",
+        "ExactPartNumber": "AS6C62256-55PCN",
+        "Package": "DIP-28",
+        "DocumentId": "AS6C62256",
+        "Revision": "Rev 1.2（2016-03-23）",
+        "Url": "https://www.alliancememory.com/wp-content/uploads/AS6C62256-23-March-2016-rev1.2.pdf",
+        "AccessedOn": "2026-12-22",
+        "Sha256": "efeea5beff3aefb67d391d51625d521612c5eff2ef0d512e4864b2b20fb7bc52",
+        "ReadingGuide": {
+          "Note": "32K × 8。1 番は A14、26 番は A13。20 番の CE# が L で選択する。保持時は CE# ≥ VCC − 0.2 V。保持電流は VCC = 2.0 V で最大 20 µA。 末尾 -55PCN は幅 600 mil の PDIP。番地アクセス時間は最大 55 ns、書込みパルス幅は最小 45 ns。",
+          "Confidence": 98,
+          "Pages": {
+            "端子と真理値表": 3,
+            "電気特性": 4,
+            "読出し・書込み時間": 5,
+            "データ保持": 8,
+            "PDIP 外形": 9,
+            "注文型番": 12
+          },
+          "PrintedPages": {
+            "3": "2",
+            "4": "3",
+            "5": "4",
+            "8": "7",
+            "9": "8",
+            "12": "11"
           }
         }
       }
