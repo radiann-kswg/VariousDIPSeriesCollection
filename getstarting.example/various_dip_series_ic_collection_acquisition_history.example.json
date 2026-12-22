@@ -14,10 +14,15 @@
       "HM6264BLP-8L": {
         "ItemState": "owner",
         "FakeCaution": null,
-        "isConfirmated": null
+        "isConfirmated": null,
+        "SubRarity": {
+          "(未特定)": null
+        }
       }
     },
     "FakeCaution": null,
-    "isConfirmated": null
+    "isConfirmated": null,
+    "LedgerVersion": 2,
+    "Rarity": "Normal"
   }
 ]
