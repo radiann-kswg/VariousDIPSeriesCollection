@@ -86,5 +86,6 @@
 
 ## 台帳・根拠の保存先
 
+- レア度の初回査定・現廃の見直し・入手履歴 v2 の更新は[査定手順](docs/rarity-appraisal.md)に従う。汎用番号と実型番の判定を分け、[列挙定義](schemas/rarity.enum.json)で検査する。
 - 保存ルールの正本は [コレクション台帳と照合根拠の保存ルール](../7400SeriesCollection/docs/ledger-storage.md)。非公開の作業記録・真贋記録・公開用雛形の置き方も同じ正本を参照する。系列固有の項目と照合手順はこのファイルに従う。
 - 単独チェックアウトでは [7400SeriesCollection の共通ルール](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/docs/ledger-storage.md) を参照する。
