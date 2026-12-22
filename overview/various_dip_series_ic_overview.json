@@ -139,6 +139,17 @@
     "Verified": true
   },
   {
+    "PartNumber": "ENC28J60",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "10BASE-T Ethernet MAC and PHY controller with SPI host interface",
+    "Description_JP": "SPIで接続する10BASE-T Ethernetコントローラ（MAC・PHY内蔵）",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 28,
+    "Verified": true
+  },
+  {
     "PartNumber": "HM65728B",
     "Category": "12_memory_storage",
     "isDIP": true,
@@ -450,6 +461,39 @@
     "Verified": true
   },
   {
+    "PartNumber": "SN75160B",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Octal IEEE-488 GPIB data-bus transceiver",
+    "Description_JP": "IEEE 488（GPIB）のデータ線 DIO1～DIO8 用8チャネル送受信器",
+    "Rarity": "Normal",
+    "Units": 8,
+    "Pins": 20,
+    "Verified": true
+  },
+  {
+    "PartNumber": "SN75161B",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Octal GPIB management and handshake transceiver for single-controller systems",
+    "Description_JP": "単一コントローラ構成のGPIB管理・ハンドシェイク線用8チャネル送受信器",
+    "Rarity": "Normal+",
+    "Units": 8,
+    "Pins": 20,
+    "Verified": true
+  },
+  {
+    "PartNumber": "SN75162B",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Octal GPIB management and handshake transceiver for multiple-controller systems",
+    "Description_JP": "複数コントローラ構成のGPIB管理・ハンドシェイク線用8チャネル送受信器",
+    "Rarity": "ManiacRare(SSR)",
+    "Units": 8,
+    "Pins": 22,
+    "Verified": true
+  },
+  {
     "PartNumber": "SN75188",
     "Category": "15_interfaces_links",
     "isDIP": true,
@@ -469,6 +513,50 @@
     "Rarity": "Normal",
     "Units": 4,
     "Pins": 14,
+    "Verified": true
+  },
+  {
+    "PartNumber": "SN75ALS056",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Octal BTL bus transceiver suitable for IEEE 896 applications",
+    "Description_JP": "IEEE 896系の用途に対応する8チャネルBTLバス送受信器",
+    "Rarity": "Rare",
+    "Units": 8,
+    "Pins": 20,
+    "Verified": true
+  },
+  {
+    "PartNumber": "SN75ALS057",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Quad BTL bus transceiver suitable for IEEE 896 applications",
+    "Description_JP": "IEEE 896系の用途に対応する4チャネルBTLバス送受信器",
+    "Rarity": "Rare",
+    "Units": 4,
+    "Pins": 20,
+    "Verified": true
+  },
+  {
+    "PartNumber": "SN75ALS160",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Octal ALS GPIB data-bus transceiver",
+    "Description_JP": "GPIBデータ線用8チャネル送受信器（ALS）",
+    "Rarity": "Normal+",
+    "Units": 8,
+    "Pins": 20,
+    "Verified": true
+  },
+  {
+    "PartNumber": "SN75ALS161",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Octal ALS GPIB management and handshake transceiver for single-controller systems",
+    "Description_JP": "単一コントローラ構成のGPIB管理・ハンドシェイク線用8チャネル送受信器（ALS）",
+    "Rarity": "Normal+",
+    "Units": 8,
+    "Pins": 20,
     "Verified": true
   },
   {
@@ -565,6 +653,17 @@
     "Verified": false
   },
   {
+    "PartNumber": "TMS9914A",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Programmable IEEE-488 GPIB controller with talker, listener and controller functions",
+    "Description_JP": "トーカ・リスナ・コントローラ機能を持つGPIB制御IC",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 40,
+    "Verified": true
+  },
+  {
     "PartNumber": "ULN2002A",
     "Category": "16_analog_mixed_signal",
     "isDIP": true,
@@ -606,6 +705,17 @@
     "Rarity": "Commons",
     "Units": 8,
     "Pins": 18,
+    "Verified": true
+  },
+  {
+    "PartNumber": "UPD7210",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Programmable IEEE-488 GPIB controller with external bus transceivers",
+    "Description_JP": "外付けバス送受信器を使うGPIB制御IC",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 40,
     "Verified": true
   },
   {

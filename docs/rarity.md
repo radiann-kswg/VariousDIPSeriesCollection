@@ -77,3 +77,20 @@
 - **6264 と 62256** は [Alliance Memory の製品カタログ（PDF 24 頁）](https://www.alliancememory.com/wp-content/uploads/Alliance_Selection_Guide_Print_02122026-revised.pdf#page=24)に DIP 品があり、両販売店に小口の取り扱いがあります。旧日立品の製造継続や、端子列間隔が異なる品種の入手性までは確認していません。
 - **NE555** はメーカーが生産中と明示し、両販売店で1個から入手できる主要品と判断しました。[型番ページ](../usage/parts/NE555/NE555.md)には TI の NE555P と STMicroelectronics の NE555N の両方を掲載しています。
 - 販売店の表示は検索時点の参考情報です。数量、価格、納期、将来の供給、実機での置換可否は保証しません。参照した資料の版は[調査記録](../work-in-progress/2026-12-17_rarity.md)に記載しています。
+
+## IEEE インターフェース（2026-12-19）
+
+GPIB・BTL・10BASE-T の DIP 10件を査定しました。型番ごとの[今回の調査記録](../work-in-progress/2026-12-19_ieee-interface-dip.md)を参照してください。旧メーカー注文表でDIP品の終了を確認し、通常の小口流通も確認できなかった `SN75162B` は ManiacRare(SSR) とし、表面実装品の供給は混ぜていません。
+
+| 汎用型番 | 機能 | レア度 | 調査日 | 調べた DIP 品と流通の根拠 |
+|---|---|---|---|---|
+| SN75160B | IEEE 488（GPIB）のデータ線 DIO1～DIO8 用8チャネル送受信器 | Normal | 2026-12-19 | [`SN75160BN`](https://www.ti.com/lit/ds/symlink/sn75160b.pdf#page=11)（DIP-20）。TI の注文表では Active。マルツで1個から注文できる取り寄せ表示（DigiKey 上流在庫）。 [マルツ](https://www.marutsu.co.jp/pc/i/14246594/) |
+| SN75161B | 単一コントローラ構成のGPIB管理・ハンドシェイク線用8チャネル送受信器 | Normal+ | 2026-12-19 | [`SN75161BN`](https://www.ti.com/lit/ds/symlink/sn75161b.pdf#page=14)（DIP-20）。TI の注文表では Active。RS日本は海外在庫表示で5個組、単品条件は未確認。 [RS日本](https://jp.rs-online.com/web/p/bus-transceivers/2528887) |
+| SN75162B | 複数コントローラ構成のGPIB管理・ハンドシェイク線用8チャネル送受信器 | ManiacRare(SSR) | 2026-12-19 | [`SN75162BN`](https://datasheet.octopart.com/SN75161BN-Texas-Instruments-datasheet-10256019.pdf#page=14)（DIP-22）。メーカー旧注文表で BN は終了。専門店には問い合わせ扱いの手がかりがあるが、日本の個人向け確定小口在庫は未確認。 [TI 旧注文表](https://datasheet.octopart.com/SN75161BN-Texas-Instruments-datasheet-10256019.pdf#page=14) |
+| SN75ALS056 | IEEE 896系の用途に対応する8チャネルBTLバス送受信器 | Rare | 2026-12-19 | [`SN75ALS056N`](https://www.ti.com/lit/ds/symlink/sn75als056.pdf#page=1)（DIP-20）。Rochester の保守在庫の検索表示あり。国内向け注文可否とメーカーのN品終了通知は未確認。 [Findchips](https://www.findchips.com/search/SN75ALS056N) |
+| SN75ALS057 | IEEE 896系の用途に対応する4チャネルBTLバス送受信器 | Rare | 2026-12-19 | [`SN75ALS057N`](https://www.ti.com/lit/ds/symlink/sn75als056.pdf#page=1)（DIP-20）。DigiKey 米国は Obsolete 表示と Rochester の出品を併記。販売店表示とメーカー終了通知を分け、後者と日本向け条件は未確認。 [DigiKey米国](https://www.digikey.com/en/products/detail/texas-instruments/SN75ALS057N/13525102) |
+| SN75ALS160 | GPIBデータ線用8チャネル送受信器（ALS） | Normal+ | 2026-12-19 | [`SN75ALS160N`](https://www.ti.com/lit/ds/symlink/sn75als160.pdf#page=11)（DIP-20）。TI の注文表では Active。販売ページはあるが、日本向け即納小口は未確認。 [TI製品ページ](https://www.ti.com/product/SN75ALS160/part-details/SN75ALS160N) |
+| SN75ALS161 | 単一コントローラ構成のGPIB管理・ハンドシェイク線用8チャネル送受信器（ALS） | Normal+ | 2026-12-19 | [`SN75ALS161N`](https://www.ti.com/lit/ds/symlink/sn75als161.pdf#page=14)（DIP-20）。TI の注文表では Active。Mouser 米国で単品在庫表示、日本向けの納期・決済条件は未確認。 [Mouser米国](https://www.mouser.com/en/ProductDetail/Texas-Instruments/SN75ALS161N?qs=q81XD9WTF%252BIhiZREHdtVTw%3D%3D) |
+| ENC28J60 | SPIで接続する10BASE-T Ethernetコントローラ（MAC・PHY内蔵） | Normal | 2026-12-19 | [`ENC28J60-I/SP`](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/39662e.pdf#page=99)（DIP-28）。日本向けの複数の通常流通店に SPDIP の小口取り扱い。 [DigiKey日本](https://www.digikey.jp/ja/products/detail/microchip-technology/ENC28J60-I-SP/1680061)・[マルツ](https://www.marutsu.co.jp/pc/i/12510850/) |
+| TMS9914A | トーカ・リスナ・コントローラ機能を持つGPIB制御IC | Rare | 2026-12-19 | [`TMS9914ANL`](https://bitsavers.trailing-edge.com/components/ti/TMS9900/TMS9914A_General_Purpose_Interface_Bus_Controller_Data_Manual_Dec82.pdf#page=52)（DIP-40）。国内専門店に少数残り、個人出品も確認。メーカーの終了通知と出荷ロットは未確認。 [若松通商](https://wakamatsu.biz/products/detail/412134)・[メルカリ](https://jp.mercari.com/item/m28971070969) |
+| UPD7210 | 外付けバス送受信器を使うGPIB制御IC | Rare | 2026-12-19 | [`uPD7210C`](https://ardent-tool.com/datasheets/NEC_uPD7210.pdf#page=1)（DIP-40）。国内専門店に小口在庫表示（調査時143個・税込1,280円）。通常の主要流通ではなく専門店経由を確認。メーカー終了通知は未確認。 [部品屋](https://www.buhieen.com/view/item/000000001094) |

@@ -321,6 +321,31 @@
     ]
   },
   {
+    "PartNumber": "ENC28J60",
+    "Sources": [
+      {
+        "Manufacturer": "Microchip",
+        "ExactPartNumber": "ENC28J60-I/SP",
+        "Package": "DIP-28",
+        "DocumentId": "DS39662E",
+        "Revision": "Rev. E, 2012",
+        "Url": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/39662e.pdf",
+        "AccessedOn": "2026-12-19",
+        "Sha256": "b52e8531a128c7590ce2775b27497139e309d3fd14f0865a87d85546afaf004c",
+        "ReadingGuide": {
+          "Note": "I/SP は28ピンの細幅SPDIP。10BASE-T に対応する。刻印例と外形寸法図は別のページにある。",
+          "Confidence": 98,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 99,
+            "刻印例": 83,
+            "外形図": 84
+          }
+        }
+      }
+    ]
+  },
+  {
     "PartNumber": "HM65728B",
     "Sources": [
       {
@@ -925,6 +950,75 @@
     ]
   },
   {
+    "PartNumber": "SN75160B",
+    "Sources": [
+      {
+        "Manufacturer": "Texas Instruments",
+        "ExactPartNumber": "SN75160BN",
+        "Package": "DIP-20",
+        "DocumentId": "SLLS004B",
+        "Revision": "Rev. B, 1995-05",
+        "Url": "https://www.ti.com/lit/ds/symlink/sn75160b.pdf",
+        "AccessedOn": "2026-12-19",
+        "Sha256": "6f2c9663f6c8f5ef46e20fd9ba111243bb35286cc09f449afbbbe557509b974f",
+        "ReadingGuide": {
+          "Note": "N は PDIP-20。ハンドシェイク線の制御器ではない。",
+          "Confidence": 98,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 11
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "SN75161B",
+    "Sources": [
+      {
+        "Manufacturer": "Texas Instruments",
+        "ExactPartNumber": "SN75161BN",
+        "Package": "DIP-20",
+        "DocumentId": "SLLS005B",
+        "Revision": "Rev. B, 1995-05",
+        "Url": "https://www.ti.com/lit/ds/symlink/sn75161b.pdf",
+        "AccessedOn": "2026-12-19",
+        "Sha256": "22ec5d5dc588ca89ef3616a76f1c0e9e844dcd4bceb3d244034f152174a08510",
+        "ReadingGuide": {
+          "Note": "N は PDIP-20。単一コントローラ構成向け。",
+          "Confidence": 98,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 14
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "SN75162B",
+    "Sources": [
+      {
+        "Manufacturer": "Texas Instruments",
+        "ExactPartNumber": "SN75162BN",
+        "Package": "DIP-22",
+        "DocumentId": "SLLS005B",
+        "Revision": "Rev. B, 1995-05; order addendum 2008-09-18",
+        "Url": "https://datasheet.octopart.com/SN75161BN-Texas-Instruments-datasheet-10256019.pdf",
+        "AccessedOn": "2026-12-19",
+        "Sha256": "5b5b4c2bf52735d7996052231e6029f6dbbcb6c2ed86fc14d877e62a6bfdd8c1",
+        "ReadingGuide": {
+          "Note": "DIP-22 の BN は旧 TI 注文表で OBSOLETE。現行資料の DW は別外形。追加の SC を持ち、161BN と差し替え不可。",
+          "Confidence": 98,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 14
+          }
+        }
+      }
+    ]
+  },
+  {
     "PartNumber": "SN75188",
     "Sources": [
       {
@@ -966,6 +1060,98 @@
             "機能・上面図": 1,
             "注文型番と外形": 10,
             "N の外形図": 25
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "SN75ALS056",
+    "Sources": [
+      {
+        "Manufacturer": "Texas Instruments",
+        "ExactPartNumber": "SN75ALS056N",
+        "Package": "DIP-20",
+        "DocumentId": "SLLS028G",
+        "Revision": "Rev. G, 1998-06",
+        "Url": "https://www.ti.com/lit/ds/symlink/sn75als056.pdf",
+        "AccessedOn": "2026-12-19",
+        "Sha256": "f13d8a1efc08a2d4046c33d3564a081338cde20665f209992938f72251efbb09",
+        "ReadingGuide": {
+          "Note": "N は20ピンDIP。現行の追加注文表にNがないことだけで廃止とは判定しない。GPIBとは別規格。",
+          "Confidence": 95,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "SN75ALS057",
+    "Sources": [
+      {
+        "Manufacturer": "Texas Instruments",
+        "ExactPartNumber": "SN75ALS057N",
+        "Package": "DIP-20",
+        "DocumentId": "SLLS028G",
+        "Revision": "Rev. G, 1998-06",
+        "Url": "https://www.ti.com/lit/ds/symlink/sn75als056.pdf",
+        "AccessedOn": "2026-12-19",
+        "Sha256": "f13d8a1efc08a2d4046c33d3564a081338cde20665f209992938f72251efbb09",
+        "ReadingGuide": {
+          "Note": "056の8チャネルとは別品。N は20ピンDIP。GPIBとは別規格。",
+          "Confidence": 95,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "SN75ALS160",
+    "Sources": [
+      {
+        "Manufacturer": "Texas Instruments",
+        "ExactPartNumber": "SN75ALS160N",
+        "Package": "DIP-20",
+        "DocumentId": "SLLS018E",
+        "Revision": "Rev. E, 2004-06",
+        "Url": "https://www.ti.com/lit/ds/symlink/sn75als160.pdf",
+        "AccessedOn": "2026-12-19",
+        "Sha256": "255a2bd8cac22329f258dcdb7695710d9112e9c59816e51c8510533a8961c987",
+        "ReadingGuide": {
+          "Note": "N は PDIP-20。TI注文表の対象を ALS でない品と区別。",
+          "Confidence": 98,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 11
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "SN75ALS161",
+    "Sources": [
+      {
+        "Manufacturer": "Texas Instruments",
+        "ExactPartNumber": "SN75ALS161N",
+        "Package": "DIP-20",
+        "DocumentId": "SLLS019F",
+        "Revision": "Rev. F, 2004-07",
+        "Url": "https://www.ti.com/lit/ds/symlink/sn75als161.pdf",
+        "AccessedOn": "2026-12-19",
+        "Sha256": "ce8a1589eb01d5527d46a3fd352d7ad14022a42dd2c950eb521c11af2c8951e2",
+        "ReadingGuide": {
+          "Note": "N は PDIP-20。複数コントローラ用の162系ではない。",
+          "Confidence": 98,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 14
           }
         }
       }
@@ -1118,6 +1304,33 @@
     ]
   },
   {
+    "PartNumber": "TMS9914A",
+    "Sources": [
+      {
+        "Manufacturer": "Texas Instruments",
+        "ExactPartNumber": "TMS9914ANL",
+        "Package": "DIP-40",
+        "DocumentId": "TMS9914A General Purpose Interface Bus Controller Data Manual",
+        "Revision": "1982-12",
+        "Url": "https://bitsavers.trailing-edge.com/components/ti/TMS9900/TMS9914A_General_Purpose_Interface_Bus_Controller_Data_Manual_Dec82.pdf",
+        "AccessedOn": "2026-12-19",
+        "Sha256": "e920bcf213cbac604bbb8b9ed0e15de5884adb4fec437332efdbfe6921cf375a",
+        "ReadingGuide": {
+          "Note": "NL は40ピンの600 mil樹脂DIP。GPIBバス用の制御ICで、IEEE 488.2コマンド処理を保証しない。",
+          "Confidence": 98,
+          "Pages": {
+            "機能": 5,
+            "注文型番と外形": 52
+          },
+          "PrintedPages": {
+            "5": "1-1",
+            "52": "5-1"
+          }
+        }
+      }
+    ]
+  },
+  {
     "PartNumber": "ULN2002A",
     "Sources": [
       {
@@ -1203,6 +1416,34 @@
           "Confidence": 97,
           "Pages": {
             "機能と外形": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "UPD7210",
+    "Sources": [
+      {
+        "Manufacturer": "NEC",
+        "ExactPartNumber": "uPD7210C",
+        "Package": "DIP-40",
+        "DocumentId": "µPD7210 Intelligent GPIB Controller",
+        "Revision": "NEC データブック抜粋（版・日付不詳）",
+        "Url": "https://ardent-tool.com/datasheets/NEC_uPD7210.pdf",
+        "AccessedOn": "2026-12-19",
+        "Sha256": "07ef7c8869ef5eb51a33999e535c8cf5de40a826de372687bbdc2692db14fe02",
+        "ReadingGuide": {
+          "Note": "メーカー資料では µPD7210C と表記する樹脂DIP-40。PDF12ページ（印刷6-164）の応用例は外付け送受信器を使用。",
+          "Confidence": 98,
+          "Pages": {
+            "機能": 1,
+            "注文型番と外形": 1,
+            "応用例": 12
+          },
+          "PrintedPages": {
+            "1": "6-153",
+            "12": "6-164"
           }
         }
       }

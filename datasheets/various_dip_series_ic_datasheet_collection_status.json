@@ -76,6 +76,12 @@
     }
   },
   {
+    "PartNumber": "ENC28J60",
+    "GottenItems_MakerOfDataSheet": {
+      "ENC28J60-I/SP": "Microchip"
+    }
+  },
+  {
     "PartNumber": "HM65728B",
     "GottenItems_MakerOfDataSheet": {
       "HM3-65728BH-5": "Matra MHS"
@@ -243,6 +249,24 @@
     }
   },
   {
+    "PartNumber": "SN75160B",
+    "GottenItems_MakerOfDataSheet": {
+      "SN75160BN": "Texas Instruments"
+    }
+  },
+  {
+    "PartNumber": "SN75161B",
+    "GottenItems_MakerOfDataSheet": {
+      "SN75161BN": "Texas Instruments"
+    }
+  },
+  {
+    "PartNumber": "SN75162B",
+    "GottenItems_MakerOfDataSheet": {
+      "SN75162BN": "Texas Instruments"
+    }
+  },
+  {
     "PartNumber": "SN75188",
     "GottenItems_MakerOfDataSheet": {
       "SN75188N": "TI"
@@ -252,6 +276,30 @@
     "PartNumber": "SN75189A",
     "GottenItems_MakerOfDataSheet": {
       "SN75189AN": "TI"
+    }
+  },
+  {
+    "PartNumber": "SN75ALS056",
+    "GottenItems_MakerOfDataSheet": {
+      "SN75ALS056N": "Texas Instruments"
+    }
+  },
+  {
+    "PartNumber": "SN75ALS057",
+    "GottenItems_MakerOfDataSheet": {
+      "SN75ALS057N": "Texas Instruments"
+    }
+  },
+  {
+    "PartNumber": "SN75ALS160",
+    "GottenItems_MakerOfDataSheet": {
+      "SN75ALS160N": "Texas Instruments"
+    }
+  },
+  {
+    "PartNumber": "SN75ALS161",
+    "GottenItems_MakerOfDataSheet": {
+      "SN75ALS161N": "Texas Instruments"
     }
   },
   {
@@ -303,6 +351,12 @@
     "GottenItems_MakerOfDataSheet": {}
   },
   {
+    "PartNumber": "TMS9914A",
+    "GottenItems_MakerOfDataSheet": {
+      "TMS9914ANL": "Texas Instruments"
+    }
+  },
+  {
     "PartNumber": "ULN2002A",
     "GottenItems_MakerOfDataSheet": {
       "ULN2002AN": "TI"
@@ -324,6 +378,12 @@
     "PartNumber": "ULN2803A",
     "GottenItems_MakerOfDataSheet": {
       "ULN2803A": "STMicroelectronics"
+    }
+  },
+  {
+    "PartNumber": "UPD7210",
+    "GottenItems_MakerOfDataSheet": {
+      "uPD7210C": "NEC"
     }
   },
   {
