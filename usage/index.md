@@ -36,6 +36,7 @@
 | [LM393](parts/LM393/LM393.md) | 2回路差動コンパレーター | 8 | Commons | LM393P |
 | [LM555](parts/LM555/LM555.md) | 単回路タイマー | 8 | Commons | LM555CN/NOPB |
 | [LM741](parts/LM741/LM741.md) | 汎用オペアンプ | 8 | Commons | LM741CN/NOPB |
+| [LTV-851](parts/LTV-851/LTV-851.md) | 高耐圧フォトトランジスター出力フォトカプラー | 4 | 未判定 | LTV-851 |
 | [M50442](parts/M50442/M50442.md) | 資料照合未完 | — | 未判定 | 未登録 |
 | [M51387](parts/M51387/M51387.md) | 資料照合未完 | — | 未判定 | 未登録 |
 | [MAX232](parts/MAX232/MAX232.md) | チャージポンプ内蔵RS-232送受信器（送信2・受信2） | 16 | Normal | MAX232N |

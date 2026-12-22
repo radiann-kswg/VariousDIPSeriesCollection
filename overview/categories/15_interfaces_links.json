@@ -33,6 +33,17 @@
     "Verified": true
   },
   {
+    "PartNumber": "LTV-851",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Single high-voltage phototransistor optocoupler",
+    "Description_JP": "高耐圧フォトトランジスター出力フォトカプラー",
+    "Rarity": "",
+    "Units": 1,
+    "Pins": 4,
+    "Verified": true
+  },
+  {
     "PartNumber": "MAX232",
     "Category": "15_interfaces_links",
     "isDIP": true,

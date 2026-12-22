@@ -657,6 +657,31 @@
     ]
   },
   {
+    "PartNumber": "LTV-851",
+    "Sources": [
+      {
+        "Manufacturer": "LITE-ON",
+        "ExactPartNumber": "LTV-851",
+        "Package": "DIP-4",
+        "DocumentId": "BNS-OD-C131/A4",
+        "Revision": "Rev. C, 21st June（年の記載なし）",
+        "Url": "https://datasheet.octopart.com/LTV-851-Lite-On-datasheet-137081480.pdf",
+        "AccessedOn": "2026-12-22",
+        "Sha256": "4bc47a83ca98b275b797d506308f13ced0f4b86620757575e45f235e85a88ca0",
+        "ReadingGuide": {
+          "Note": "無印は 1 番がアノード、2 番がカソード、3 番がエミッタ、4 番がコレクタ。幅広の M、表面実装の S と区別する。25 ℃ で VCEO 300 V は絶対最大定格。CTR 40 % 以上の条件は IF = 5 mA、VCE = 5 V。",
+          "Confidence": 98,
+          "Pages": {
+            "機能と品種": 1,
+            "外形と端子": 2,
+            "絶対最大定格": 5,
+            "電気・光学特性": 6
+          }
+        }
+      }
+    ]
+  },
+  {
     "PartNumber": "MAX232",
     "Sources": [
       {
