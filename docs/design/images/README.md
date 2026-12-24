@@ -4,8 +4,13 @@
 
 | 図 | 表示用 PNG | 編集元（キャンバスのアートボード） | 出典 |
 |---|---|---|---|
+| 汎用型番ひとつから 6 つの入口へたどる | [collection_paths.png](collection_paths.png) | `DipPaths.dc.html` | README「どこから調べるか」 |
 | 刻印からメーカー資料を引く | [collection_features.png](collection_features.png) | `DipFeatures.dc.html` | [NE555](../../../usage/parts/NE555/NE555.md) |
 | 同じ 28 ピンでも、端子列の間隔が違う | [6264_pitch.png](6264_pitch.png) | `DipPitch6264.dc.html` | [6264](../../../usage/parts/6264/6264.md) |
+
+## 汎用型番ひとつから 6 つの入口へたどる
+
+MC1488 を例に、同じ番号で `overview/`・`usage/parts/`・`usage/checklist.md`・`docs/rarity.md`・`datasheets/`・`structures/` へ進めることを示します（2026-12-24 追加）。太い枠は入口になるデータと別リポジトリの回路、破線の枠は Git 管理外です。件数は図に入れていません。IC の絵は模式図で、金の線は端子の割り当てではありません。
 
 ## 刻印からメーカー資料を引く
 
