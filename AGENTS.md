@@ -54,7 +54,13 @@
 
 - 更新する正本は[マスター](overview/various_dip_series_ic_overview.json)と[出典](datasheets/various_dip_sources.json)。実型番にはメーカー固有の速度・温度・外形の記号を残す。同じ汎用型番を理由に互換性を断定しない。
 - [照合手順](usage/checklist.md)で資料の版・実型番・外形と該当ページを目視する。信頼度 85% 未満ならユーザーに目視確認を依頼する。未確認事項は保留する。PDF 本体や図表、本文、レンダリング画像は公開しない。
-- [更新と検査](README.md#更新と検査)に従い、生成元と生成物を一緒に検証する。手書きの補足は型番フォルダの `notes.md` に置く。不要になった生成物は差分を見て個別に扱う。
+- README の[データの更新と検査](README.md)に従い、生成元と生成物を一緒に検証する。手書きの補足は型番フォルダの `notes.md` に置く。不要になった生成物は差分を見て個別に扱う。
+
+## 回路構造資料（`structures/` サブモジュール）
+
+- `structures/` は別リポジトリ [VariousDIPSeriesStructure](https://github.com/radiann-kswg/VariousDIPSeriesStructure) の git サブモジュール（片方向。Structure 側はこのリポジトリを持たない）。メモリ・タイマー・インターフェース・アナログの内部構造（トランジスタレベルの図、構造の型、型番ごとの補足）を収める。ピン配置・真理値表・定格は引き続き `usage/` が担当する。
+- 参照先は Structure の push 済みの `main` のコミットにする。Structure 側が進んだら、このリポジトリで `structures/` の参照先を進めるコミットを作る。サブモジュールの中では編集・コミットしない。
+- `usage/` から構造を参照するときは `../../../structures/...` への相対リンクを使う。型番別の補足は `structures/parts/{汎用型番}.md`。取得していない作業コピーではリンク検査に落ちるので、先に `git submodule update --init` を実行する。
 
 ## 現物と台帳
 
