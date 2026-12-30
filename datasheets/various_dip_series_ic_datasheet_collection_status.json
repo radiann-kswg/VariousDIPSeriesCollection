@@ -82,6 +82,12 @@
     }
   },
   {
+    "PartNumber": "AM9511A",
+    "GottenItems_MakerOfDataSheet": {
+      "AM9511A-4DC": "AMD"
+    }
+  },
+  {
     "PartNumber": "ENC28J60",
     "GottenItems_MakerOfDataSheet": {
       "ENC28J60-I/SP": "Microchip"

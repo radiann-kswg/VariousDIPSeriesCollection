@@ -153,6 +153,17 @@
     "Verified": true
   },
   {
+    "PartNumber": "AM9511A",
+    "Category": "10_arithmetic",
+    "isDIP": true,
+    "Description": "Arithmetic processing unit, 16/32-bit fixed-point and 32-bit floating-point",
+    "Description_JP": "16/32ビット固定小数点・32ビット浮動小数点算術演算プロセッサ",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 24,
+    "Verified": true
+  },
+  {
     "PartNumber": "ENC28J60",
     "Category": "15_interfaces_links",
     "isDIP": true,

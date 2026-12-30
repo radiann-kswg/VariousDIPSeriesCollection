@@ -346,6 +346,33 @@
     ]
   },
   {
+    "PartNumber": "AM9511A",
+    "Sources": [
+      {
+        "Manufacturer": "AMD",
+        "ExactPartNumber": "AM9511A-4DC",
+        "Package": "DIP-24",
+        "DocumentId": "MOS Microprocessors and Peripherals Data Book, Am9511A/8231A",
+        "Revision": "1987",
+        "Url": "https://bitsavers.trailing-edge.com/components/amd/_dataBooks/1987_AMD_MOS_Microprocessors_and_Peripherals_Data_Book.pdf",
+        "AccessedOn": "2026-12-29",
+        "Sha256": "5a7d277a42c6aab190e1f385314dfaaec7516917cb1d1da5ff6ffa8a18d4c46d",
+        "ReadingGuide": {
+          "Note": "注文表の -4=4MHz、D=24端子セラミックDIP、C=商用。8ビット外部バス、5Vと12Vの二電源、スタック型の算術演算。74x508/74x516の用途上の代替候補であり、同一端子・同一命令ではなく差し替え不可。",
+          "Confidence": 96,
+          "Pages": {
+            "機能": 20,
+            "端子配置・注文型番": 21
+          },
+          "PrintedPages": {
+            "20": "2-4",
+            "21": "2-5"
+          }
+        }
+      }
+    ]
+  },
+  {
     "PartNumber": "ENC28J60",
     "Sources": [
       {

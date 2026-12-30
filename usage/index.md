@@ -18,6 +18,7 @@
 | [4N35](parts/4N35/4N35.md) | フォトトランジスター出力フォトカプラー | 6 | Commons | 4N35 |
 | [4N36](parts/4N36/4N36.md) | ベース端子付きフォトトランジスター出力フォトカプラー | 6 | Normal | 4N36 |
 | [4N37](parts/4N37/4N37.md) | ベース端子付きフォトトランジスター出力フォトカプラー | 6 | Normal | 4N37 |
+| [AM9511A](parts/AM9511A/AM9511A.md) | 16/32ビット固定小数点・32ビット浮動小数点算術演算プロセッサ | 24 | Rare | AM9511A-4DC |
 | [ENC28J60](parts/ENC28J60/ENC28J60.md) | SPIで接続する10BASE-T Ethernetコントローラ（MAC・PHY内蔵） | 28 | Normal | ENC28J60-I/SP |
 | [HM65728B](parts/HM65728B/HM65728B.md) | 2K語 × 8ビットのスタティックRAM | 24 | Rare | HM3-65728BH-5 |
 | [LB1060AB](parts/LB1060AB/LB1060AB.md) | 資料照合未完 | — | Rare | 未登録 |
