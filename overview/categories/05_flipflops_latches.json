@@ -8,7 +8,7 @@
     ],
     "Description": "8-bit input/output port with three-state outputs",
     "Description_JP": "3状態出力付き8ビット入出力ポート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "Units": 1,
     "Pins": 24,
     "Verified": true

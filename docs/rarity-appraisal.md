@@ -1,6 +1,6 @@
 # レアリティ査定手順
 
-7400・4000・VariousDIP 共通。日本の個人が少数を入手できるかを、照合した時点で評価する。最初に各系列の AGENTS.md と[保存ルール](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/docs/ledger-storage.md)を読む。
+[7400・4000・K1・VariousDIP・TeslaMH 共通の査定手順](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/docs/rarity-appraisal.md)に沿った本系列向けの手順。日本の個人が少数を入手できるかを、照合した時点で評価する。最初に各系列の AGENTS.md と[保存ルール](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/docs/ledger-storage.md)を読む。
 
 ## 1　判定の単位を選ぶ
 

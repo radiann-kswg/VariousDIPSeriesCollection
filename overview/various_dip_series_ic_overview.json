@@ -30,7 +30,7 @@
     ],
     "Description": "High-speed 1-out-of-8 binary decoder",
     "Description_JP": "3入力8出力バイナリデコーダ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "Units": 1,
     "Pins": 16,
     "Verified": true
@@ -44,7 +44,7 @@
     ],
     "Description": "8-bit input/output port with three-state outputs",
     "Description_JP": "3状態出力付き8ビット入出力ポート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "Units": 1,
     "Pins": 24,
     "Verified": true
@@ -86,7 +86,7 @@
     ],
     "Description": "System controller and bus driver for 8080A",
     "Description_JP": "8080A用システムコントローラ兼バスドライバ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "Units": 1,
     "Pins": 28,
     "Verified": true
@@ -100,7 +100,7 @@
     ],
     "Description": "8080A system controller and bus driver with advanced write signals",
     "Description_JP": "8080A用システムコントローラ兼バスドライバ（書込み信号先行）",
-    "Rarity": "",
+    "Rarity": "Rare",
     "Units": 1,
     "Pins": 28,
     "Verified": true
@@ -455,7 +455,7 @@
     "isDIP": true,
     "Description": "Single high-voltage phototransistor optocoupler",
     "Description_JP": "高耐圧フォトトランジスター出力フォトカプラー",
-    "Rarity": "",
+    "Rarity": "Normal",
     "Units": 1,
     "Pins": 4,
     "Verified": true
@@ -572,7 +572,7 @@
     "isDIP": true,
     "Description": "Octal GPIB management and handshake transceiver for single-controller systems",
     "Description_JP": "単一コントローラ構成のGPIB管理・ハンドシェイク線用8チャネル送受信器",
-    "Rarity": "Normal+",
+    "Rarity": "Normal",
     "Units": 8,
     "Pins": 20,
     "Verified": true
@@ -594,7 +594,7 @@
     "isDIP": true,
     "Description": "Quad RS-232 line driver",
     "Description_JP": "4回路RS-232ラインドライバー",
-    "Rarity": "Normal+",
+    "Rarity": "Normal",
     "Units": 4,
     "Pins": 14,
     "Verified": true
@@ -649,7 +649,7 @@
     "isDIP": true,
     "Description": "Octal ALS GPIB management and handshake transceiver for single-controller systems",
     "Description_JP": "単一コントローラ構成のGPIB管理・ハンドシェイク線用8チャネル送受信器（ALS）",
-    "Rarity": "Normal+",
+    "Rarity": "Normal",
     "Units": 8,
     "Pins": 20,
     "Verified": true

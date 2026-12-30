@@ -8,7 +8,7 @@
     ],
     "Description": "High-speed 1-out-of-8 binary decoder",
     "Description_JP": "3入力8出力バイナリデコーダ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "Units": 1,
     "Pins": 16,
     "Verified": true

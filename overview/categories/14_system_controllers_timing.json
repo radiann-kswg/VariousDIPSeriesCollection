@@ -22,7 +22,7 @@
     ],
     "Description": "System controller and bus driver for 8080A",
     "Description_JP": "8080A用システムコントローラ兼バスドライバ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "Units": 1,
     "Pins": 28,
     "Verified": true
@@ -36,7 +36,7 @@
     ],
     "Description": "8080A system controller and bus driver with advanced write signals",
     "Description_JP": "8080A用システムコントローラ兼バスドライバ（書込み信号先行）",
-    "Rarity": "",
+    "Rarity": "Rare",
     "Units": 1,
     "Pins": 28,
     "Verified": true

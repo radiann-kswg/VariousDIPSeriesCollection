@@ -6,12 +6,12 @@
 |---|---|---:|---|---|
 | [6116](parts/6116/6116.md) | 2K語 × 8ビットの非同期SRAM | 24 | Rare | 6116SA15TPG |
 | [6264](parts/6264/6264.md) | 8K語 × 8ビットのスタティックRAM（64 Kbit） | 28 | Normal | HM6264BLP-8L、AS6C6264-55PCN |
-| [8205](parts/8205/8205.md) | 3入力8出力バイナリデコーダ | 16 | 未判定 | 8205 |
-| [8212](parts/8212/8212.md) | 3状態出力付き8ビット入出力ポート | 24 | 未判定 | M8212 |
+| [8205](parts/8205/8205.md) | 3入力8出力バイナリデコーダ | 16 | Rare | 8205 |
+| [8212](parts/8212/8212.md) | 3状態出力付き8ビット入出力ポート | 24 | Rare | M8212 |
 | [8214](parts/8214/8214.md) | 8段階割込み優先度コントローラ | 24 | Rare | 8214 |
 | [8216](parts/8216/8216.md) | 4ビット非反転双方向バス送受信器（3ステート出力） | 16 | Rare | 8216、μPB8216C、μPB8216D、M5L8216P |
-| [8228](parts/8228/8228.md) | 8080A用システムコントローラ兼バスドライバ | 28 | 未判定 | 8228 |
-| [8238](parts/8238/8238.md) | 8080A用システムコントローラ兼バスドライバ（書込み信号先行） | 28 | 未判定 | 8238 |
+| [8228](parts/8228/8228.md) | 8080A用システムコントローラ兼バスドライバ | 28 | Rare | 8228 |
+| [8238](parts/8238/8238.md) | 8080A用システムコントローラ兼バスドライバ（書込み信号先行） | 28 | Rare | 8238 |
 | [62256](parts/62256/62256.md) | 32K語 × 8ビットのスタティックRAM（256 Kbit） | 28 | Normal | HM62256BLP-7、AS6C62256-55PCN |
 | [27C010](parts/27C010/27C010.md) | 128K語 × 8ビットのOTP EPROM | 32 | Abolition(R+) | AT27C010-70PU |
 | [27C020](parts/27C020/27C020.md) | 256K語 × 8ビットのOTP EPROM | 32 | Abolition(R+) | AT27C020-90PU |
@@ -44,7 +44,7 @@
 | [LM393](parts/LM393/LM393.md) | 2回路差動コンパレーター | 8 | Commons | LM393P |
 | [LM555](parts/LM555/LM555.md) | 単回路タイマー | 8 | Commons | LM555CN/NOPB |
 | [LM741](parts/LM741/LM741.md) | 汎用オペアンプ | 8 | Commons | LM741CN/NOPB |
-| [LTV-851](parts/LTV-851/LTV-851.md) | 高耐圧フォトトランジスター出力フォトカプラー | 4 | 未判定 | LTV-851 |
+| [LTV-851](parts/LTV-851/LTV-851.md) | 高耐圧フォトトランジスター出力フォトカプラー | 4 | Normal | LTV-851 |
 | [M50442](parts/M50442/M50442.md) | 資料照合未完 | — | 未判定 | 未登録 |
 | [M51387](parts/M51387/M51387.md) | 資料照合未完 | — | 未判定 | 未登録 |
 | [MAX232](parts/MAX232/MAX232.md) | チャージポンプ内蔵RS-232送受信器（送信2・受信2） | 16 | Normal | MAX232N |
@@ -55,14 +55,14 @@
 | [NE555](parts/NE555/NE555.md) | 時間遅延や発振に使う単回路バイポーラタイマー | 8 | Commons | NE555N、NE555P |
 | [NE556](parts/NE556/NE556.md) | 2回路バイポーラタイマー | 14 | Commons | NE556N |
 | [SN75160B](parts/SN75160B/SN75160B.md) | IEEE 488（GPIB）のデータ線 DIO1～DIO8 用8チャネル送受信器 | 20 | Normal | SN75160BN |
-| [SN75161B](parts/SN75161B/SN75161B.md) | 単一コントローラ構成のGPIB管理・ハンドシェイク線用8チャネル送受信器 | 20 | Normal+ | SN75161BN |
+| [SN75161B](parts/SN75161B/SN75161B.md) | 単一コントローラ構成のGPIB管理・ハンドシェイク線用8チャネル送受信器 | 20 | Normal | SN75161BN |
 | [SN75162B](parts/SN75162B/SN75162B.md) | 複数コントローラ構成のGPIB管理・ハンドシェイク線用8チャネル送受信器 | 22 | ManiacRare(SSR) | SN75162BN |
-| [SN75188](parts/SN75188/SN75188.md) | 4回路RS-232ラインドライバー | 14 | Normal+ | SN75188N |
+| [SN75188](parts/SN75188/SN75188.md) | 4回路RS-232ラインドライバー | 14 | Normal | SN75188N |
 | [SN75189A](parts/SN75189A/SN75189A.md) | 4回路RS-232ラインレシーバー | 14 | Normal | SN75189AN |
 | [SN75ALS056](parts/SN75ALS056/SN75ALS056.md) | IEEE 896系の用途に対応する8チャネルBTLバス送受信器 | 20 | Rare | SN75ALS056N |
 | [SN75ALS057](parts/SN75ALS057/SN75ALS057.md) | IEEE 896系の用途に対応する4チャネルBTLバス送受信器 | 20 | Rare | SN75ALS057N |
 | [SN75ALS160](parts/SN75ALS160/SN75ALS160.md) | GPIBデータ線用8チャネル送受信器（ALS） | 20 | Normal+ | SN75ALS160N |
-| [SN75ALS161](parts/SN75ALS161/SN75ALS161.md) | 単一コントローラ構成のGPIB管理・ハンドシェイク線用8チャネル送受信器（ALS） | 20 | Normal+ | SN75ALS161N |
+| [SN75ALS161](parts/SN75ALS161/SN75ALS161.md) | 単一コントローラ構成のGPIB管理・ハンドシェイク線用8チャネル送受信器（ALS） | 20 | Normal | SN75ALS161N |
 | [TA13935A](parts/TA13935A/TA13935A.md) | 資料照合未完 | — | Unknown(-) | 未登録 |
 | [TDA2582](parts/TDA2582/TDA2582.md) | 水平偏向回路と連携する電源制御IC | 16 | Rare | TDA2582 |
 | [TL071](parts/TL071/TL071.md) | 低雑音FET入力オペアンプ | 8 | Normal | TL071CP |

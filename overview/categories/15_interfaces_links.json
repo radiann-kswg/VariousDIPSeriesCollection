@@ -63,7 +63,7 @@
     "isDIP": true,
     "Description": "Single high-voltage phototransistor optocoupler",
     "Description_JP": "高耐圧フォトトランジスター出力フォトカプラー",
-    "Rarity": "",
+    "Rarity": "Normal",
     "Units": 1,
     "Pins": 4,
     "Verified": true
@@ -129,7 +129,7 @@
     "isDIP": true,
     "Description": "Octal GPIB management and handshake transceiver for single-controller systems",
     "Description_JP": "単一コントローラ構成のGPIB管理・ハンドシェイク線用8チャネル送受信器",
-    "Rarity": "Normal+",
+    "Rarity": "Normal",
     "Units": 8,
     "Pins": 20,
     "Verified": true
@@ -151,7 +151,7 @@
     "isDIP": true,
     "Description": "Quad RS-232 line driver",
     "Description_JP": "4回路RS-232ラインドライバー",
-    "Rarity": "Normal+",
+    "Rarity": "Normal",
     "Units": 4,
     "Pins": 14,
     "Verified": true
@@ -206,7 +206,7 @@
     "isDIP": true,
     "Description": "Octal ALS GPIB management and handshake transceiver for single-controller systems",
     "Description_JP": "単一コントローラ構成のGPIB管理・ハンドシェイク線用8チャネル送受信器（ALS）",
-    "Rarity": "Normal+",
+    "Rarity": "Normal",
     "Units": 8,
     "Pins": 20,
     "Verified": true

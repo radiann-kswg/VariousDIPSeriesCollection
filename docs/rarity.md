@@ -15,6 +15,8 @@
 
 ## 判定表
 
+[2026-12-30 の照合記録](../work-in-progress/2026-12-31_rarity.md)に基づき、SN75161B・SN75188・SN75ALS161 の行を更新しました。日付は販売条件の参照日です。
+
 [分野別の調査記録](../work-in-progress/2026-12-17_dip-reference.md)に候補を探した一覧、照合した資料の版とページを記載しています。終了判定の対象は各行に示した製品です。別メーカー、速度、外形の扱いは個別に確認してください。
 
 | 汎用型番 | 機能 | レア度 | 判定日 | 調べた DIP 品と根拠 |
@@ -58,7 +60,7 @@
 | NE5532 | 低雑音オーディオ用2回路オペアンプ | Commons | 2026-12-17 | [TI NE5532P](https://www.ti.com/lit/ds/symlink/ne5532.pdf#page=13)（DIP-8）。注文表で現行。小口在庫が豊富な主要品。 [DigiKey](https://www.digikey.com/en/products/detail/texas-instruments/NE5532P/277056) |
 | NE555 | 単回路タイマー | Commons | 2026-12-17 | Texas Instruments NE555P、PDIP-8。[メーカーの現行表示](https://www.ti.com/product/NE555/part-details/NE555P)と [DigiKey](https://www.digikey.jp/ja/products/detail/texas-instruments/NE555P/277057)・[Mouser](https://www.mouser.jp/en/ProductDetail/Texas-Instruments/NE555P?qs=rkhjVJ6%2F3EIf4CWgjIKuKQ%3D%3D) の豊富な小口在庫を確認。 |
 | NE556 | 2回路バイポーラタイマー | Commons | 2026-12-17 | [TI NE556N](https://www.ti.com/lit/ds/symlink/ne556.pdf#page=15)（DIP-14）。注文表で現行。小口在庫が豊富な主要品。 [DigiKey](https://www.digikey.com/en/products/detail/texas-instruments/NE556N/372495) |
-| SN75188 | 4回路RS-232ラインドライバー | Normal+ | 2026-12-17 | [TI SN75188N](https://www.ti.com/lit/ds/symlink/sn75188.pdf#page=8)（DIP-14）。注文表で現行。通常在庫を置かない取り寄せ品。 [DigiKey](https://www.digikey.com/en/products/detail/texas-instruments/SN75188N/277388) |
+| SN75188 | 4回路RS-232ラインドライバー | Normal | 2026-12-30 | TI SN75188N PDIP-14、SLLS094C 注文表 Active / Production。Mouser 1個から、1,016個・¥222.6（検索抜粋）。 [SLLS094C PDF p.8](https://www.ti.com/lit/ds/symlink/sn75188.pdf#page=8)・[Mouser](https://www.mouser.jp/en/ProductDetail/Texas-Instruments/SN75188N?qs=HE9hdJajmer8F9deQZgjCQ%3D%3D) |
 | SN75189A | 4回路RS-232ラインレシーバー | Normal | 2026-12-17 | [TI SN75189AN](https://www.ti.com/product/SN75189A/part-details/SN75189AN) は PDIP-14 の現行品。[Mouser](https://www.mouser.com/en/ProductDetail/Texas-Instruments/SN75189AN?qs=WzgTT80quPFHDK4qY3Pm7w%3D%3D) で小口販売を確認。[DigiKey](https://www.digikey.com/en/products/detail/texas-instruments/SN75189AN/277390) は取り寄せ扱い。 |
 | TDA2582 | 水平偏向回路と連携する電源制御IC | Rare | 2026-12-17 | [Philips 旧資料](https://bitsavers.trailing-edge.com/components/philips/_dataBooks/1986_IC02b_Philips_Video_and_Associated_Systems_TDA1524A_to_TEA2000.pdf#page=236) と [Radio Kölsch](https://www.lampen-ersatzteile.de/TDA2582-DIP16-Philips-IC-integrierte-Schaltung) の DIP-16 旧在庫を確認。現行生産は未確認。 |
 | TL071 | 低雑音FET入力オペアンプ | Normal | 2026-12-17 | [TI TL071CP](https://www.ti.com/lit/ds/symlink/tl071.pdf#page=36)（DIP-8）。注文表で現行。Rochester Electronics 経由の小口在庫あり。 [DigiKey](https://www.digikey.com/en/products/detail/rochester-electronics-llc/TL071CP/13490101) |
@@ -88,12 +90,24 @@ GPIB・BTL・10BASE-T の DIP 10件を査定しました。型番ごとの[今�
 | 汎用型番 | 機能 | レア度 | 調査日 | 調べた DIP 品と流通の根拠 |
 |---|---|---|---|---|
 | SN75160B | IEEE 488（GPIB）のデータ線 DIO1～DIO8 用8チャネル送受信器 | Normal | 2026-12-19 | [`SN75160BN`](https://www.ti.com/lit/ds/symlink/sn75160b.pdf#page=11)（DIP-20）。TI の注文表では Active。マルツで1個から注文できる取り寄せ表示（DigiKey 上流在庫）。 [マルツ](https://www.marutsu.co.jp/pc/i/14246594/) |
-| SN75161B | 単一コントローラ構成のGPIB管理・ハンドシェイク線用8チャネル送受信器 | Normal+ | 2026-12-19 | [`SN75161BN`](https://www.ti.com/lit/ds/symlink/sn75161b.pdf#page=14)（DIP-20）。TI の注文表では Active。RS日本は海外在庫表示で5個組、単品条件は未確認。 [RS日本](https://jp.rs-online.com/web/p/bus-transceivers/2528887) |
+| SN75161B | 単一コントローラ構成のGPIB管理・ハンドシェイク線用8チャネル送受信器 | Normal | 2026-12-30 | TI SN75161BN PDIP-20、SLLS005B 注文表 Active / Production。Mouser 1個から、569個・$6.13（検索抜粋）。 [SLLS005B PDF p.14](https://www.ti.com/lit/ds/symlink/sn75161b.pdf#page=14)・[Mouser](https://www.mouser.com/en/c/semiconductors/logic-ics/bus-transceivers/?package+%2F+case=PDIP-20&packaging=Tube) |
 | SN75162B | 複数コントローラ構成のGPIB管理・ハンドシェイク線用8チャネル送受信器 | ManiacRare(SSR) | 2026-12-19 | [`SN75162BN`](https://datasheet.octopart.com/SN75161BN-Texas-Instruments-datasheet-10256019.pdf#page=14)（DIP-22）。メーカー旧注文表で BN は終了。専門店には問い合わせ扱いの手がかりがあるが、日本の個人向け確定小口在庫は未確認。 [TI 旧注文表](https://datasheet.octopart.com/SN75161BN-Texas-Instruments-datasheet-10256019.pdf#page=14) |
 | SN75ALS056 | IEEE 896系の用途に対応する8チャネルBTLバス送受信器 | Rare | 2026-12-19 | [`SN75ALS056N`](https://www.ti.com/lit/ds/symlink/sn75als056.pdf#page=1)（DIP-20）。Rochester の保守在庫の検索表示あり。国内向け注文可否とメーカーのN品終了通知は未確認。 [Findchips](https://www.findchips.com/search/SN75ALS056N) |
 | SN75ALS057 | IEEE 896系の用途に対応する4チャネルBTLバス送受信器 | Rare | 2026-12-19 | [`SN75ALS057N`](https://www.ti.com/lit/ds/symlink/sn75als056.pdf#page=1)（DIP-20）。DigiKey 米国は Obsolete 表示と Rochester の出品を併記。販売店表示とメーカー終了通知を分け、後者と日本向け条件は未確認。 [DigiKey米国](https://www.digikey.com/en/products/detail/texas-instruments/SN75ALS057N/13525102) |
 | SN75ALS160 | GPIBデータ線用8チャネル送受信器（ALS） | Normal+ | 2026-12-19 | [`SN75ALS160N`](https://www.ti.com/lit/ds/symlink/sn75als160.pdf#page=11)（DIP-20）。TI の注文表では Active。販売ページはあるが、日本向け即納小口は未確認。 [TI製品ページ](https://www.ti.com/product/SN75ALS160/part-details/SN75ALS160N) |
-| SN75ALS161 | 単一コントローラ構成のGPIB管理・ハンドシェイク線用8チャネル送受信器（ALS） | Normal+ | 2026-12-19 | [`SN75ALS161N`](https://www.ti.com/lit/ds/symlink/sn75als161.pdf#page=14)（DIP-20）。TI の注文表では Active。Mouser 米国で単品在庫表示、日本向けの納期・決済条件は未確認。 [Mouser米国](https://www.mouser.com/en/ProductDetail/Texas-Instruments/SN75ALS161N?qs=q81XD9WTF%252BIhiZREHdtVTw%3D%3D) |
+| SN75ALS161 | 単一コントローラ構成のGPIB管理・ハンドシェイク線用8チャネル送受信器（ALS） | Normal | 2026-12-30 | TI SN75ALS161N PDIP-20、SLLS019F 注文表 Active / Production。Mouser 1個から、77個・$17.43（検索抜粋）。 [SLLS019F PDF p.14](https://www.ti.com/lit/ds/symlink/sn75als161.pdf#page=14)・[Mouser](https://www.mouser.com/en/ProductDetail/Texas-Instruments/SN75ALS161N?qs=q81XD9WTF%252BIhiZREHdtVTw%3D%3D) |
 | ENC28J60 | SPIで接続する10BASE-T Ethernetコントローラ（MAC・PHY内蔵） | Normal | 2026-12-19 | [`ENC28J60-I/SP`](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/39662e.pdf#page=99)（DIP-28）。日本向けの複数の通常流通店に SPDIP の小口取り扱い。 [DigiKey日本](https://www.digikey.jp/ja/products/detail/microchip-technology/ENC28J60-I-SP/1680061)・[マルツ](https://www.marutsu.co.jp/pc/i/12510850/) |
 | TMS9914A | トーカ・リスナ・コントローラ機能を持つGPIB制御IC | Rare | 2026-12-19 | [`TMS9914ANL`](https://bitsavers.trailing-edge.com/components/ti/TMS9900/TMS9914A_General_Purpose_Interface_Bus_Controller_Data_Manual_Dec82.pdf#page=52)（DIP-40）。国内専門店に少数残り、個人出品も確認。メーカーの終了通知と出荷ロットは未確認。 [若松通商](https://wakamatsu.biz/products/detail/412134)・[メルカリ](https://jp.mercari.com/item/m28971070969) |
 | UPD7210 | 外付けバス送受信器を使うGPIB制御IC | Rare | 2026-12-19 | [`uPD7210C`](https://ardent-tool.com/datasheets/NEC_uPD7210.pdf#page=1)（DIP-40）。国内専門店に小口在庫表示（調査時143個・税込1,280円）。通常の主要流通ではなく専門店経由を確認。メーカー終了通知は未確認。 [部品屋](https://www.buhieen.com/view/item/000000001094) |
+
+## 2026-12-30 の初回査定（JST）
+
+Intel の4件は海外の専門・余剰流通に基づく暫定評価です。終息と日本への配送は未確認です。
+
+| 汎用型番 | 機能 | レア度 | 調査日 | 調べた DIP 品と流通の根拠 |
+|---|---|---|---|---|
+| 8205 | 3入力8出力バイナリデコーダ | Rare | 2026-12-30 | Intel P8205 PDIP-16、OEO 3個・€2.75（検索抜粋）。専門・余剰流通。生産終了は未確定。 日本向け小口は未確認のため暫定。 [Intel 98-153D PDF p.246](https://bitsavers.trailing-edge.com/components/intel/MCS80/98-153D__MCS-80_Users_Manual_Oct77.pdf#page=246)・[OEO](https://www.oeo-bv.nl/ics/drivers_recievers-interfaces/20822-p8205.html) |
+| 8212 | 3状態出力付き8ビット入出力ポート | Rare | 2026-12-30 | Intel P8212 DIP-24、Poeller 7個・$11.29。Jameco はメーカー無指定（検索抜粋）。専門・余剰流通。生産終了は未確定。 日本向け小口は未確認のため暫定。 [Intel 98-153D PDF p.252/261](https://bitsavers.trailing-edge.com/components/intel/MCS80/98-153D__MCS-80_Users_Manual_Oct77.pdf#page=252)・[Poeller](https://poellertechnologies.com/product/part-number-p8212/)・[Jameco](https://www.jameco.com/z/8212-Major-Brands-8212-8-Bit-Input-Output-Port-with-3-State-Output-Buffers-DIP-24_52468.html) |
+| 8228 | 8080A用システムコントローラ兼バスドライバ | Rare | 2026-12-30 | Intel D8228 DIP-28、OEO 1個・€6（検索抜粋）。専門・余剰流通。生産終了は未確定。 日本向け小口は未確認のため暫定。 [Intel 98-153D PDF p.119](https://bitsavers.trailing-edge.com/components/intel/MCS80/98-153D__MCS-80_Users_Manual_Oct77.pdf#page=119)・[OEO](https://www.oeo-bv.nl/ics/geheugen-ram/21661-8228-keramisch.html) |
+| 8238 | 8080A用システムコントローラ兼バスドライバ（書込み信号先行） | Rare | 2026-12-30 | Intel D8238 DIP、eBay 10個・$5.95。端子数は資料で確認（検索抜粋）。専門・余剰流通。生産終了は未確定。 日本向け小口は未確認のため暫定。 [Intel 98-153D PDF p.119](https://bitsavers.trailing-edge.com/components/intel/MCS80/98-153D__MCS-80_Users_Manual_Oct77.pdf#page=119)・[eBay](https://www.ebay.com/itm/336827883706) |
+| LTV-851 | 高耐圧フォトトランジスター出力フォトカプラー | Normal | 2026-12-30 | LITE-ON DIP-4。DigiKey Active 937個、Mouser 957個、各1個から $1.11（検索抜粋）。 [LITE-ON BNS-OD-C131/A4 Rev.C p.2](https://datasheet.octopart.com/LTV-851-Lite-On-datasheet-137081480.pdf#page=2)・[DigiKey](https://www.digikey.com/en/products/detail/liteon/LTV-851/3199524)・[Mouser](https://www.mouser.com/en/ProductDetail/LITEON/LTV-851?qs=UthHEQd%2FUBA8sLU1Lw%252B7dw%3D%3D) |
