@@ -250,7 +250,7 @@
     "isDIP": true,
     "Description": "Z80 PIO dual-port parallel I/O controller",
     "Description_JP": "Z80用2ポートパラレルI/O（PIO）",
-    "Rarity": "Rare",
+    "Rarity": "Abolition(R+)",
     "Units": 2,
     "Pins": 40,
     "Verified": true

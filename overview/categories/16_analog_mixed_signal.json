@@ -203,7 +203,7 @@
     "isDIP": true,
     "Description": "Dual low-noise FET-input operational amplifier",
     "Description_JP": "低雑音FET入力2回路オペアンプ",
-    "Rarity": "Normal+",
+    "Rarity": "Normal",
     "Units": 2,
     "Pins": 8,
     "Verified": true

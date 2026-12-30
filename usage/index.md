@@ -62,7 +62,7 @@
 | [TA13935A](parts/TA13935A/TA13935A.md) | 資料照合未完 | — | Unknown(-) | 未登録 |
 | [TDA2582](parts/TDA2582/TDA2582.md) | 水平偏向回路と連携する電源制御IC | 16 | Rare | TDA2582 |
 | [TL071](parts/TL071/TL071.md) | 低雑音FET入力オペアンプ | 8 | Normal | TL071CP |
-| [TL072](parts/TL072/TL072.md) | 低雑音FET入力2回路オペアンプ | 8 | Normal+ | TL072CP |
+| [TL072](parts/TL072/TL072.md) | 低雑音FET入力2回路オペアンプ | 8 | Normal | TL072CP |
 | [TL510](parts/TL510/TL510.md) | ストローブ付き差動コンパレーター | 8 | Rare | TL510CP |
 | [TLC555](parts/TLC555/TLC555.md) | 単回路CMOSタイマー | 8 | Commons | TLC555CP |
 | [TLC556](parts/TLC556/TLC556.md) | 2回路CMOSタイマー | 14 | Normal | TLC556CN |
@@ -75,5 +75,5 @@
 | [ULN2803A](parts/ULN2803A/ULN2803A.md) | クランプダイオード付き8回路ダーリントントランジスターアレイ | 18 | Commons | ULN2803A |
 | [UPD7210](parts/UPD7210/UPD7210.md) | 外付けバス送受信器を使うGPIB制御IC | 40 | Rare | uPD7210C |
 | [Z8441](parts/Z8441/Z8441.md) | Z80用2チャネルシリアルI/O（SIO/1） | 40 | Rare | Z0844104PSC |
-| [Z84C20](parts/Z84C20/Z84C20.md) | Z80用2ポートパラレルI/O（PIO） | 40 | Rare | Z84C2006PEC |
+| [Z84C20](parts/Z84C20/Z84C20.md) | Z80用2ポートパラレルI/O（PIO） | 40 | Abolition(R+) | Z84C2006PEC |
 | [Z84C30](parts/Z84C30/Z84C30.md) | Z80用4チャネルカウンター／タイマー（CTC） | 28 | Abolition(R+) | Z84C3006PEC |
