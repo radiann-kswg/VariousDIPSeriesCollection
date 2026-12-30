@@ -1,5 +1,19 @@
 [
   {
+    "PartNumber": "8216",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "CompatiblePartNumbers": [
+      "74x416"
+    ],
+    "Description": "4-bit non-inverting bidirectional bus driver/receiver, three-state outputs",
+    "Description_JP": "4ビット非反転双方向バス送受信器（3ステート出力）",
+    "Rarity": "Rare",
+    "Verified": true,
+    "Units": 4,
+    "Pins": 16
+  },
+  {
     "PartNumber": "4N35",
     "Category": "15_interfaces_links",
     "isDIP": true,

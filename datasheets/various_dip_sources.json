@@ -103,6 +103,95 @@
     ]
   },
   {
+    "PartNumber": "8216",
+    "Sources": [
+      {
+        "Manufacturer": "Intel",
+        "ExactPartNumber": "8216",
+        "Package": "DIP-16",
+        "DocumentId": "8216/8226 4-bit parallel bi-directional bus driver",
+        "Revision": "版記号未確認、印刷6-186",
+        "Url": "https://pulsar-cad.com/datasheets/59/05/00000000559.pdf",
+        "AccessedOn": "2026-12-30",
+        "Sha256": "78c58a4a6d4229a46eb9ec2fd9269a6658b7ccdbbd6da0b396490e98b531ab7b",
+        "ReadingGuide": {
+          "Note": "非反転8216のみ。8226は反転版。16端子の配置と論理を目視。P/D注文接尾辞はこの資料の該当ページには明記されていない。既存互換参照74x416は維持し、個別の電気特性や外形・実物動作は別途照合する。",
+          "Confidence": 95,
+          "Pages": {
+            "機能・端子配置・論理図": 1
+          },
+          "PrintedPages": {
+            "1": "6-186"
+          }
+        }
+      },
+      {
+        "Manufacturer": "NEC",
+        "ExactPartNumber": "μPB8216C",
+        "Package": "DIP-16",
+        "DocumentId": "SP8216/8226-8-77-GN-CAT",
+        "Revision": "Rev/2、1977年8月",
+        "Url": "https://www.retrodocs.fr/wp-content/uploads/pdf/Nec-PB8216.pdf",
+        "AccessedOn": "2026-12-30",
+        "Sha256": "ebdb8746398d76f54c5cd9746adb754ecf5e3664108254087c511ac11b88e750",
+        "ReadingGuide": {
+          "Note": "16端子のピン配置がIntel 8216と一致。印刷214頁にC（Plastic）とD（Cerdip）の外形図、ピッチ2.54mm、列間7.62mm。非反転8216と反転8226を区別。",
+          "Confidence": 95,
+          "Pages": {
+            "端子配置": 1,
+            "外形": 4
+          },
+          "PrintedPages": {
+            "1": "211",
+            "4": "214"
+          }
+        }
+      },
+      {
+        "Manufacturer": "NEC",
+        "ExactPartNumber": "μPB8216D",
+        "Package": "DIP-16",
+        "DocumentId": "SP8216/8226-8-77-GN-CAT",
+        "Revision": "Rev/2、1977年8月",
+        "Url": "https://www.retrodocs.fr/wp-content/uploads/pdf/Nec-PB8216.pdf",
+        "AccessedOn": "2026-12-30",
+        "Sha256": "ebdb8746398d76f54c5cd9746adb754ecf5e3664108254087c511ac11b88e750",
+        "ReadingGuide": {
+          "Note": "16端子のピン配置がIntel 8216と一致。DはCerdip、CはPlastic。目視で端子配置・外形図を確認。",
+          "Confidence": 95,
+          "Pages": {
+            "端子配置": 1,
+            "外形": 4
+          },
+          "PrintedPages": {
+            "1": "211",
+            "4": "214"
+          }
+        }
+      },
+      {
+        "Manufacturer": "Mitsubishi",
+        "ExactPartNumber": "M5L8216P",
+        "Package": "DIP-16",
+        "DocumentId": "M5L8216P/M5L8226P",
+        "Revision": "1985 Microprocessors and Peripheral Circuits、印刷2-21",
+        "Url": "https://www.bitsavers.org/components/mitsubishi/_dataBooks/1985_Mitsubishi_Microprocessors_And_Peripheral_Circuits.pdf",
+        "AccessedOn": "2026-12-30",
+        "Sha256": "fbfd5d6ca0d543a5eb9c5625b07b61c7ead3ed227c8b2f2b966b94b6687dfa5a",
+        "ReadingGuide": {
+          "Note": "M5L8216Pは非反転、M5L8226Pは反転。16P4のDIP端子図、CSとDIEN、4ビットDI/DO/DBの配置を目視しIntel 8216と対応することを照合。",
+          "Confidence": 95,
+          "Pages": {
+            "機能・端子配置・ブロック図": 50
+          },
+          "PrintedPages": {
+            "50": "2-21"
+          }
+        }
+      }
+    ]
+  },
+  {
     "PartNumber": "62256",
     "Sources": [
       {

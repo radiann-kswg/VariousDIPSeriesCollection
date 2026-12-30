@@ -7,6 +7,7 @@
 | [6116](parts/6116/6116.md) | 2K語 × 8ビットの非同期SRAM | 24 | Rare | 6116SA15TPG |
 | [6264](parts/6264/6264.md) | 8K語 × 8ビットのスタティックRAM（64 Kbit） | 28 | Normal | HM6264BLP-8L、AS6C6264-55PCN |
 | [8214](parts/8214/8214.md) | 8段階割込み優先度コントローラ | 24 | Rare | 8214 |
+| [8216](parts/8216/8216.md) | 4ビット非反転双方向バス送受信器（3ステート出力） | 16 | Rare | 8216、μPB8216C、μPB8216D、M5L8216P |
 | [62256](parts/62256/62256.md) | 32K語 × 8ビットのスタティックRAM（256 Kbit） | 28 | Normal | HM62256BLP-7、AS6C62256-55PCN |
 | [27C010](parts/27C010/27C010.md) | 128K語 × 8ビットのOTP EPROM | 32 | Abolition(R+) | AT27C010-70PU |
 | [27C020](parts/27C020/27C020.md) | 256K語 × 8ビットのOTP EPROM | 32 | Abolition(R+) | AT27C020-90PU |
