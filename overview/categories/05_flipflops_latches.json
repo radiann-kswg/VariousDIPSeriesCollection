@@ -1,0 +1,16 @@
+[
+  {
+    "PartNumber": "8212",
+    "Category": "05_flipflops_latches",
+    "isDIP": true,
+    "CompatiblePartNumbers": [
+      "74x412"
+    ],
+    "Description": "8-bit input/output port with three-state outputs",
+    "Description_JP": "3状態出力付き8ビット入出力ポート",
+    "Rarity": "",
+    "Units": 1,
+    "Pins": 24,
+    "Verified": true
+  }
+]

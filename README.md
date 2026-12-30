@@ -17,15 +17,17 @@
 | 回路の中身を読む | [`structures/`](https://github.com/radiann-kswg/VariousDIPSeriesStructure)（サブモジュール VariousDIPSeriesStructure。トランジスタとブロックの組み方の図と、[型番から頁を引く表](https://github.com/radiann-kswg/VariousDIPSeriesStructure/blob/main/parts/README.md)） |
 | 個人の入手履歴を付ける | [入手履歴の雛形](getstarting.example/README.md) |
 
-> **収録状況（2026-12-24）**
+> **収録状況（2026-12-30）**
 >
 > | 項目 | 件数 |
 > |---|---|
-> | 収録している汎用型番 | 70 |
-> | 分類・機能・回路数・ピン数をメーカー資料で照合した型番 | 61 |
-> | レア度を記入した型番 | 62 |
+> | 収録している汎用型番 | 77 |
+> | 分類・機能・回路数・ピン数をメーカー資料で照合した型番 | 68 |
+> | レア度を記入した型番 | 65 |
 >
 > 照合は代表品についての記録です。所持、実機動作や他社製品との互換性は対象に含みません。
+
+[74 系との比較表](usage/compatible.md)に、Intel の周辺 IC と東欧・西欧などの対照番号をまとめました。DIP を確認した登録品と、二次資料から得た調査候補を分けています。候補は上の件数に含みません。
 
 74 系の実品とその相当品は [7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection)、CMOS 4000 系の実品は [4000SeriesCollection](https://github.com/radiann-kswg/4000SeriesCollection) が対象です。このリポジトリは単独で利用できます。
 
@@ -56,6 +58,8 @@ Python 3.10 以上で、リポジトリのルートから実行します。標�
 ```sh
 python scripts/check_overview.py
 ```
+
+`python scripts/check_overview.py --crossref ../7400SeriesCollection/overview/7400_series_ic_overview.json` で双方向の参照を、`python scripts/check_comparisons.py` で比較表を検査します。表の再生成には後者に `--apply` を付けます。
 
 公開マスターの形と並びを検査し、件数（照合済み、レア度あり）を表示します。
 

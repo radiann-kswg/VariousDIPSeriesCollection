@@ -1,0 +1,16 @@
+[
+  {
+    "PartNumber": "8205",
+    "Category": "06_encoders_decoders",
+    "isDIP": true,
+    "CompatiblePartNumbers": [
+      "74x405"
+    ],
+    "Description": "High-speed 1-out-of-8 binary decoder",
+    "Description_JP": "3入力8出力バイナリデコーダ",
+    "Rarity": "",
+    "Units": 1,
+    "Pins": 16,
+    "Verified": true
+  }
+]

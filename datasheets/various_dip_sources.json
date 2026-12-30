@@ -78,6 +78,58 @@
     ]
   },
   {
+    "PartNumber": "8205",
+    "Sources": [
+      {
+        "Manufacturer": "Intel",
+        "ExactPartNumber": "8205",
+        "Package": "DIP-16",
+        "DocumentId": "MCS-80 User’s Manual · 98-153D",
+        "Revision": "October 1977",
+        "Url": "https://bitsavers.trailing-edge.com/components/intel/MCS80/98-153D__MCS-80_Users_Manual_Oct77.pdf",
+        "AccessedOn": "2026-12-30",
+        "Sha256": "7b4dce9e23502f3567f22bd62fb24c9cda65503f8c6a1d436d40c837a3e3dd51",
+        "ReadingGuide": {
+          "Note": "有効時に選択した 1 出力が低レベルになる。セラミックと樹脂の DIP を明記。 [WEMA の対照表（印刷16頁、PDF 17頁）](https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17)の 8205 行から [UCY74S405N](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/usage/06_encoders_decoders/74x405/74x405.md) に機能で対応付けた。端子・定格の一致は未確認。",
+          "Confidence": 95,
+          "Pages": {
+            "機能・外形・端子図": 246
+          },
+          "PrintedPages": {
+            "246": "6-159"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "8212",
+    "Sources": [
+      {
+        "Manufacturer": "Intel",
+        "ExactPartNumber": "M8212",
+        "Package": "DIP-24",
+        "DocumentId": "MCS-80 User’s Manual · 98-153D",
+        "Revision": "October 1977",
+        "Url": "https://bitsavers.trailing-edge.com/components/intel/MCS80/98-153D__MCS-80_Users_Manual_Oct77.pdf",
+        "AccessedOn": "2026-12-30",
+        "Sha256": "7b4dce9e23502f3567f22bd62fb24c9cda65503f8c6a1d436d40c837a3e3dd51",
+        "ReadingGuide": {
+          "Note": "24 ピン DIP の明記は M8212 で確認。8212 は同書の別項で、温度区分の異なる品種を区別する。8ビットの記憶部、3状態出力と割込み要求を持つ。 [WEMA の対照表（印刷16頁、PDF 17頁）](https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17)の 8212 行から [UCY74S412N](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/usage/05_flipflops_latches/74x412/74x412.md) に機能で対応付けた。端子・定格の一致は未確認。",
+          "Confidence": 95,
+          "Pages": {
+            "8212 機能・端子図": 252,
+            "M8212 機能・DIP 表記と端子図": 261
+          },
+          "PrintedPages": {
+            "252": "6-165",
+            "261": "6-174"
+          }
+        }
+      }
+    ]
+  },
+  {
     "PartNumber": "8214",
     "Sources": [
       {
@@ -190,6 +242,56 @@
           },
           "PrintedPages": {
             "50": "2-21"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "8228",
+    "Sources": [
+      {
+        "Manufacturer": "Intel",
+        "ExactPartNumber": "8228",
+        "Package": "DIP-28",
+        "DocumentId": "MCS-80 User’s Manual · 98-153D",
+        "Revision": "October 1977",
+        "Url": "https://bitsavers.trailing-edge.com/components/intel/MCS80/98-153D__MCS-80_Users_Manual_Oct77.pdf",
+        "AccessedOn": "2026-12-30",
+        "Sha256": "7b4dce9e23502f3567f22bd62fb24c9cda65503f8c6a1d436d40c837a3e3dd51",
+        "ReadingGuide": {
+          "Note": "8080A のステータスから制御信号を生成。8238 との書込みタイミングの差に注意。 [WEMA の対照表（印刷16頁、PDF 17頁）](https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17)の 8228 行から [UCY74S428N](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/usage/14_system_controllers_timing/74x428/74x428.md) に機能で対応付けた。端子・定格の一致は未確認。",
+          "Confidence": 95,
+          "Pages": {
+            "機能・外形・端子図": 119
+          },
+          "PrintedPages": {
+            "119": "6-32"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "8238",
+    "Sources": [
+      {
+        "Manufacturer": "Intel",
+        "ExactPartNumber": "8238",
+        "Package": "DIP-28",
+        "DocumentId": "MCS-80 User’s Manual · 98-153D",
+        "Revision": "October 1977",
+        "Url": "https://bitsavers.trailing-edge.com/components/intel/MCS80/98-153D__MCS-80_Users_Manual_Oct77.pdf",
+        "AccessedOn": "2026-12-30",
+        "Sha256": "7b4dce9e23502f3567f22bd62fb24c9cda65503f8c6a1d436d40c837a3e3dd51",
+        "ReadingGuide": {
+          "Note": "8228 と同じ資料に記載。書込み信号の出力が 8228 より早い。 [WEMA の対照表（印刷16頁、PDF 17頁）](https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17)の 8238 行から [UCY74S438N](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/usage/14_system_controllers_timing/74x438/74x438.md) に機能で対応付けた。端子・定格の一致は未確認。",
+          "Confidence": 95,
+          "Pages": {
+            "機能・外形・端子図": 119
+          },
+          "PrintedPages": {
+            "119": "6-32"
           }
         }
       }

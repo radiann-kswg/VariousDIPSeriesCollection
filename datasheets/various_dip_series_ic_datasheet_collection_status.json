@@ -13,6 +13,18 @@
     }
   },
   {
+    "PartNumber": "8205",
+    "GottenItems_MakerOfDataSheet": {
+      "8205": "Intel"
+    }
+  },
+  {
+    "PartNumber": "8212",
+    "GottenItems_MakerOfDataSheet": {
+      "M8212": "Intel"
+    }
+  },
+  {
     "PartNumber": "8214",
     "GottenItems_MakerOfDataSheet": {
       "8214": "Intel"
@@ -25,6 +37,18 @@
       "μPB8216C": "NEC",
       "μPB8216D": "NEC",
       "M5L8216P": "Mitsubishi"
+    }
+  },
+  {
+    "PartNumber": "8228",
+    "GottenItems_MakerOfDataSheet": {
+      "8228": "Intel"
+    }
+  },
+  {
+    "PartNumber": "8238",
+    "GottenItems_MakerOfDataSheet": {
+      "8238": "Intel"
     }
   },
   {

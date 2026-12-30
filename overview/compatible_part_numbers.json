@@ -1,0 +1,2504 @@
+[
+  {
+    "PartNumber": "CDB400E",
+    "GenericPartNumber": "74x00",
+    "Origin": "ルーマニア",
+    "Reference": "SN7400N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=6",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB400HE",
+    "GenericPartNumber": "74x00",
+    "Origin": "ルーマニア",
+    "Reference": "SN74H00N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=11",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB400S",
+    "GenericPartNumber": "74x00",
+    "Origin": "ルーマニア",
+    "Reference": "SN74S00N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=9",
+    "Planned": true,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D100D",
+    "GenericPartNumber": "74x00",
+    "Origin": "RFT",
+    "Reference": "SN7400N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D200D",
+    "GenericPartNumber": "74x00",
+    "Origin": "RFT",
+    "Reference": "SN74H00N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL000D",
+    "GenericPartNumber": "74x00",
+    "Origin": "RFT",
+    "Reference": "SN74LS00",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E100D",
+    "GenericPartNumber": "74x00",
+    "Origin": "RFT",
+    "Reference": "SN8400N / SN7400N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FJH131",
+    "GenericPartNumber": "74x00",
+    "Origin": "Valvo",
+    "Reference": "SN7400N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLH101",
+    "GenericPartNumber": "74x00",
+    "Origin": "Siemens",
+    "Reference": "SN7400N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLH105",
+    "GenericPartNumber": "74x00",
+    "Origin": "Siemens",
+    "Reference": "SN8400N / SN7400N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC400E",
+    "GenericPartNumber": "74x00",
+    "Origin": "Secosem",
+    "Reference": "SN7400N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC400ET",
+    "GenericPartNumber": "74x00",
+    "Origin": "Secosem",
+    "Reference": "SN8400N / SN7400N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC400HE",
+    "GenericPartNumber": "74x00",
+    "Origin": "Secosem",
+    "Reference": "SN74H00N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TL8400N",
+    "GenericPartNumber": "74x00",
+    "Origin": "Telefunken",
+    "Reference": "SN8400N / SN7400N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D201D",
+    "GenericPartNumber": "74x01",
+    "Origin": "RFT",
+    "Reference": "SN74H01N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC401HE",
+    "GenericPartNumber": "74x01",
+    "Origin": "Secosem",
+    "Reference": "SN74H01N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL002D",
+    "GenericPartNumber": "74x02",
+    "Origin": "RFT",
+    "Reference": "SN74LS02",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB403E",
+    "GenericPartNumber": "74x03",
+    "Origin": "ルーマニア",
+    "Reference": "SN7403N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=6",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D103D",
+    "GenericPartNumber": "74x03",
+    "Origin": "RFT",
+    "Reference": "SN7403N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL003D",
+    "GenericPartNumber": "74x03",
+    "Origin": "RFT",
+    "Reference": "SN74LS03",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E103D",
+    "GenericPartNumber": "74x03",
+    "Origin": "RFT",
+    "Reference": "SN8403N / SN7403N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FJH291",
+    "GenericPartNumber": "74x03",
+    "Origin": "Valvo",
+    "Reference": "SN7403N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC403E",
+    "GenericPartNumber": "74x03",
+    "Origin": "Secosem",
+    "Reference": "SN7403N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC403ET",
+    "GenericPartNumber": "74x03",
+    "Origin": "Secosem",
+    "Reference": "SN8403N / SN7403N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TL8403N",
+    "GenericPartNumber": "74x03",
+    "Origin": "Telefunken",
+    "Reference": "SN8403N / SN7403N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB404E",
+    "GenericPartNumber": "74x04",
+    "Origin": "ルーマニア",
+    "Reference": "SN7404N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=6",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB404S",
+    "GenericPartNumber": "74x04",
+    "Origin": "ルーマニア",
+    "Reference": "SN74S04N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=9",
+    "Planned": true,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D104D",
+    "GenericPartNumber": "74x04",
+    "Origin": "RFT",
+    "Reference": "SN7404N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D204D",
+    "GenericPartNumber": "74x04",
+    "Origin": "RFT",
+    "Reference": "SN74H04N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL004D",
+    "GenericPartNumber": "74x04",
+    "Origin": "RFT",
+    "Reference": "SN74LS04",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E104D",
+    "GenericPartNumber": "74x04",
+    "Origin": "RFT",
+    "Reference": "SN8404N / SN7404N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E204D",
+    "GenericPartNumber": "74x04",
+    "Origin": "RFT",
+    "Reference": "SN84H04N / SN74H04N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC404HE",
+    "GenericPartNumber": "74x04",
+    "Origin": "Secosem",
+    "Reference": "SN74H04N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB405E",
+    "GenericPartNumber": "74x05",
+    "Origin": "ルーマニア",
+    "Reference": "SN7405N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=6",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB406E",
+    "GenericPartNumber": "74x06",
+    "Origin": "ルーマニア",
+    "Reference": "SN7406N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=6",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB407E",
+    "GenericPartNumber": "74x07",
+    "Origin": "ルーマニア",
+    "Reference": "SN7407N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=6",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB408E",
+    "GenericPartNumber": "74x08",
+    "Origin": "ルーマニア",
+    "Reference": "SN7408N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=6",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D108D",
+    "GenericPartNumber": "74x08",
+    "Origin": "RFT",
+    "Reference": "SN7408N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL008D",
+    "GenericPartNumber": "74x08",
+    "Origin": "RFT",
+    "Reference": "SN74LS08",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E108D",
+    "GenericPartNumber": "74x08",
+    "Origin": "RFT",
+    "Reference": "SN8408N / SN7408N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB409E",
+    "GenericPartNumber": "74x09",
+    "Origin": "ルーマニア",
+    "Reference": "SN7409N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=6",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB410E",
+    "GenericPartNumber": "74x10",
+    "Origin": "ルーマニア",
+    "Reference": "SN7410N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=6",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB410HE",
+    "GenericPartNumber": "74x10",
+    "Origin": "ルーマニア",
+    "Reference": "SN74H10N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=11",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB410S",
+    "GenericPartNumber": "74x10",
+    "Origin": "ルーマニア",
+    "Reference": "SN74S10N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=9",
+    "Planned": true,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D110D",
+    "GenericPartNumber": "74x10",
+    "Origin": "RFT",
+    "Reference": "SN7410N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D210D",
+    "GenericPartNumber": "74x10",
+    "Origin": "RFT",
+    "Reference": "SN74H10N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL010D",
+    "GenericPartNumber": "74x10",
+    "Origin": "RFT",
+    "Reference": "SN74LS10",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E110D",
+    "GenericPartNumber": "74x10",
+    "Origin": "RFT",
+    "Reference": "SN8410N / SN7410N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FJH121",
+    "GenericPartNumber": "74x10",
+    "Origin": "Valvo",
+    "Reference": "SN7410N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLH111",
+    "GenericPartNumber": "74x10",
+    "Origin": "Siemens",
+    "Reference": "SN7410N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLH115",
+    "GenericPartNumber": "74x10",
+    "Origin": "Siemens",
+    "Reference": "SN8410N / SN7410N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC410E",
+    "GenericPartNumber": "74x10",
+    "Origin": "Secosem",
+    "Reference": "SN7410N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC410ET",
+    "GenericPartNumber": "74x10",
+    "Origin": "Secosem",
+    "Reference": "SN8410N / SN7410N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC410HE",
+    "GenericPartNumber": "74x10",
+    "Origin": "Secosem",
+    "Reference": "SN74H10N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TL8410N",
+    "GenericPartNumber": "74x10",
+    "Origin": "Telefunken",
+    "Reference": "SN8410N / SN7410N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB411HE",
+    "GenericPartNumber": "74x11",
+    "Origin": "ルーマニア",
+    "Reference": "SN74H11N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=11",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL011D",
+    "GenericPartNumber": "74x11",
+    "Origin": "RFT",
+    "Reference": "SN74LS11",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB413E",
+    "GenericPartNumber": "74x13",
+    "Origin": "ルーマニア",
+    "Reference": "SN7413N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=6",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL014D",
+    "GenericPartNumber": "74x14",
+    "Origin": "RFT",
+    "Reference": "SN74LS14",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB416E",
+    "GenericPartNumber": "74x16",
+    "Origin": "ルーマニア",
+    "Reference": "SN7416N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=6",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB417E",
+    "GenericPartNumber": "74x17",
+    "Origin": "ルーマニア",
+    "Reference": "SN7417N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=6",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB420E",
+    "GenericPartNumber": "74x20",
+    "Origin": "ルーマニア",
+    "Reference": "SN7420N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=6",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB420S",
+    "GenericPartNumber": "74x20",
+    "Origin": "ルーマニア",
+    "Reference": "SN74S20N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=9",
+    "Planned": true,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D120D",
+    "GenericPartNumber": "74x20",
+    "Origin": "RFT",
+    "Reference": "SN7420N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D220D",
+    "GenericPartNumber": "74x20",
+    "Origin": "RFT",
+    "Reference": "SN74H20N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL020D",
+    "GenericPartNumber": "74x20",
+    "Origin": "RFT",
+    "Reference": "SN74LS20",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E120D",
+    "GenericPartNumber": "74x20",
+    "Origin": "RFT",
+    "Reference": "SN8420N / SN7420N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FJH111",
+    "GenericPartNumber": "74x20",
+    "Origin": "Valvo",
+    "Reference": "SN7420N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLH121",
+    "GenericPartNumber": "74x20",
+    "Origin": "Siemens",
+    "Reference": "SN7420N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLH125",
+    "GenericPartNumber": "74x20",
+    "Origin": "Siemens",
+    "Reference": "SN8420N / SN7420N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC420E",
+    "GenericPartNumber": "74x20",
+    "Origin": "Secosem",
+    "Reference": "SN7420N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC420ET",
+    "GenericPartNumber": "74x20",
+    "Origin": "Secosem",
+    "Reference": "SN8420N / SN7420N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC420HE",
+    "GenericPartNumber": "74x20",
+    "Origin": "Secosem",
+    "Reference": "SN74H20N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TL8420N",
+    "GenericPartNumber": "74x20",
+    "Origin": "Telefunken",
+    "Reference": "SN8420N / SN7420N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL021D",
+    "GenericPartNumber": "74x21",
+    "Origin": "RFT",
+    "Reference": "SN74LS21",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D126D",
+    "GenericPartNumber": "74x26",
+    "Origin": "RFT",
+    "Reference": "SN7426N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E126D",
+    "GenericPartNumber": "74x26",
+    "Origin": "RFT",
+    "Reference": "SN8426N / SN7426N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLH295",
+    "GenericPartNumber": "74x26",
+    "Origin": "Siemens",
+    "Reference": "SN8426N / SN7426N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC426E",
+    "GenericPartNumber": "74x26",
+    "Origin": "Secosem",
+    "Reference": "SN7426N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC426ET",
+    "GenericPartNumber": "74x26",
+    "Origin": "Secosem",
+    "Reference": "SN8426N / SN7426N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TL8426N",
+    "GenericPartNumber": "74x26",
+    "Origin": "Telefunken",
+    "Reference": "SN8426N / SN7426N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB430E",
+    "GenericPartNumber": "74x30",
+    "Origin": "ルーマニア",
+    "Reference": "SN7430N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=6",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB430HE",
+    "GenericPartNumber": "74x30",
+    "Origin": "ルーマニア",
+    "Reference": "SN74H30N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=11",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB430S",
+    "GenericPartNumber": "74x30",
+    "Origin": "ルーマニア",
+    "Reference": "SN74S30N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=9",
+    "Planned": true,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D130D",
+    "GenericPartNumber": "74x30",
+    "Origin": "RFT",
+    "Reference": "SN7430N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D230D",
+    "GenericPartNumber": "74x30",
+    "Origin": "RFT",
+    "Reference": "SN74H30N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL030D",
+    "GenericPartNumber": "74x30",
+    "Origin": "RFT",
+    "Reference": "SN74LS30",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E130D",
+    "GenericPartNumber": "74x30",
+    "Origin": "RFT",
+    "Reference": "SN8430N / SN7430N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FJH101",
+    "GenericPartNumber": "74x30",
+    "Origin": "Valvo",
+    "Reference": "SN7430N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLH131",
+    "GenericPartNumber": "74x30",
+    "Origin": "Siemens",
+    "Reference": "SN7430N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLH135",
+    "GenericPartNumber": "74x30",
+    "Origin": "Siemens",
+    "Reference": "SN8430N / SN7430N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC430E",
+    "GenericPartNumber": "74x30",
+    "Origin": "Secosem",
+    "Reference": "SN7430N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC430ET",
+    "GenericPartNumber": "74x30",
+    "Origin": "Secosem",
+    "Reference": "SN8430N / SN7430N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC430HE",
+    "GenericPartNumber": "74x30",
+    "Origin": "Secosem",
+    "Reference": "SN74H30N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TL8430N",
+    "GenericPartNumber": "74x30",
+    "Origin": "Telefunken",
+    "Reference": "SN8430N / SN7430N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL037D",
+    "GenericPartNumber": "74x37",
+    "Origin": "RFT",
+    "Reference": "SN74LS37",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL038D",
+    "GenericPartNumber": "74x38",
+    "Origin": "RFT",
+    "Reference": "SN74LS38",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB440E",
+    "GenericPartNumber": "74x40",
+    "Origin": "ルーマニア",
+    "Reference": "SN7440N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=6",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB440HE",
+    "GenericPartNumber": "74x40",
+    "Origin": "ルーマニア",
+    "Reference": "SN74H40N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=11",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB440S",
+    "GenericPartNumber": "74x40",
+    "Origin": "ルーマニア",
+    "Reference": "SN74S40N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=9",
+    "Planned": true,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D140D",
+    "GenericPartNumber": "74x40",
+    "Origin": "RFT",
+    "Reference": "SN7440N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D240D",
+    "GenericPartNumber": "74x40",
+    "Origin": "RFT",
+    "Reference": "SN74H40N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL040D",
+    "GenericPartNumber": "74x40",
+    "Origin": "RFT",
+    "Reference": "SN74LS40",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E140D",
+    "GenericPartNumber": "74x40",
+    "Origin": "RFT",
+    "Reference": "SN8440N / SN7440N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FJH141",
+    "GenericPartNumber": "74x40",
+    "Origin": "Valvo",
+    "Reference": "SN7440N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLH141",
+    "GenericPartNumber": "74x40",
+    "Origin": "Siemens",
+    "Reference": "SN7440N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLH145",
+    "GenericPartNumber": "74x40",
+    "Origin": "Siemens",
+    "Reference": "SN8440N / SN7440N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC440E",
+    "GenericPartNumber": "74x40",
+    "Origin": "Secosem",
+    "Reference": "SN7440N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC440ET",
+    "GenericPartNumber": "74x40",
+    "Origin": "Secosem",
+    "Reference": "SN8440N / SN7440N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC440HE",
+    "GenericPartNumber": "74x40",
+    "Origin": "Secosem",
+    "Reference": "SN74H40N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TL8440N",
+    "GenericPartNumber": "74x40",
+    "Origin": "Telefunken",
+    "Reference": "SN8440N / SN7440N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB442E",
+    "GenericPartNumber": "74x42",
+    "Origin": "ルーマニア",
+    "Reference": "SN7442N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=6",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL042D",
+    "GenericPartNumber": "74x42",
+    "Origin": "東ドイツ",
+    "Reference": "SN74LS42N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=10",
+    "Planned": true,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D146D",
+    "GenericPartNumber": "74x46",
+    "Origin": "RFT",
+    "Reference": "SN7446N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E146D",
+    "GenericPartNumber": "74x46",
+    "Origin": "RFT",
+    "Reference": "SN8446N / SN7446N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "MIC8446N",
+    "GenericPartNumber": "74x46",
+    "Origin": "ITT",
+    "Reference": "SN8446N / SN7446N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TL8446N",
+    "GenericPartNumber": "74x46",
+    "Origin": "Telefunken",
+    "Reference": "SN8446N / SN7446N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D147D",
+    "GenericPartNumber": "74x47",
+    "Origin": "RFT",
+    "Reference": "SN7447N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E147D",
+    "GenericPartNumber": "74x47",
+    "Origin": "RFT",
+    "Reference": "SN8447N / SN7447N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "MIC8447N",
+    "GenericPartNumber": "74x47",
+    "Origin": "ITT",
+    "Reference": "SN8447N / SN7447N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TL8447N",
+    "GenericPartNumber": "74x47",
+    "Origin": "Telefunken",
+    "Reference": "SN8447N / SN7447N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB450E",
+    "GenericPartNumber": "74x50",
+    "Origin": "ルーマニア",
+    "Reference": "SN7450N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=6",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D150D",
+    "GenericPartNumber": "74x50",
+    "Origin": "RFT",
+    "Reference": "SN7450N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E150D",
+    "GenericPartNumber": "74x50",
+    "Origin": "RFT",
+    "Reference": "SN8450N / SN7450N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FJH151",
+    "GenericPartNumber": "74x50",
+    "Origin": "Valvo",
+    "Reference": "SN7450N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLH151",
+    "GenericPartNumber": "74x50",
+    "Origin": "Siemens",
+    "Reference": "SN7450N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLH155",
+    "GenericPartNumber": "74x50",
+    "Origin": "Siemens",
+    "Reference": "SN8450N / SN7450N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC450E",
+    "GenericPartNumber": "74x50",
+    "Origin": "Secosem",
+    "Reference": "SN7450N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB451E",
+    "GenericPartNumber": "74x51",
+    "Origin": "ルーマニア",
+    "Reference": "SN7451N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=6",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB451HE",
+    "GenericPartNumber": "74x51",
+    "Origin": "ルーマニア",
+    "Reference": "SN74H51N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=11",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D151D",
+    "GenericPartNumber": "74x51",
+    "Origin": "RFT",
+    "Reference": "SN7451N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D251D",
+    "GenericPartNumber": "74x51",
+    "Origin": "RFT",
+    "Reference": "SN74H51N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL051D",
+    "GenericPartNumber": "74x51",
+    "Origin": "RFT",
+    "Reference": "SN74LS51N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E151D",
+    "GenericPartNumber": "74x51",
+    "Origin": "RFT",
+    "Reference": "SN8451N / SN7451N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FJH161",
+    "GenericPartNumber": "74x51",
+    "Origin": "Valvo",
+    "Reference": "SN7451N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLH161",
+    "GenericPartNumber": "74x51",
+    "Origin": "Siemens",
+    "Reference": "SN7451N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLH165",
+    "GenericPartNumber": "74x51",
+    "Origin": "Siemens",
+    "Reference": "SN8451N / SN7451N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC451E",
+    "GenericPartNumber": "74x51",
+    "Origin": "Secosem",
+    "Reference": "SN7451N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC451ET",
+    "GenericPartNumber": "74x51",
+    "Origin": "Secosem",
+    "Reference": "SN8451N / SN7451N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC451HE",
+    "GenericPartNumber": "74x51",
+    "Origin": "Secosem",
+    "Reference": "SN74H51N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TL8451N",
+    "GenericPartNumber": "74x51",
+    "Origin": "Telefunken",
+    "Reference": "SN8451N / SN7451N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB453E",
+    "GenericPartNumber": "74x53",
+    "Origin": "ルーマニア",
+    "Reference": "SN7453N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=6",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D153D",
+    "GenericPartNumber": "74x53",
+    "Origin": "RFT",
+    "Reference": "SN7453N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E153D",
+    "GenericPartNumber": "74x53",
+    "Origin": "RFT",
+    "Reference": "SN8453N / SN7453N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FJH171",
+    "GenericPartNumber": "74x53",
+    "Origin": "Valvo",
+    "Reference": "SN7453N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLH171",
+    "GenericPartNumber": "74x53",
+    "Origin": "Siemens",
+    "Reference": "SN7453N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLH175",
+    "GenericPartNumber": "74x53",
+    "Origin": "Siemens",
+    "Reference": "SN8453N / SN7453N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC453E",
+    "GenericPartNumber": "74x53",
+    "Origin": "Secosem",
+    "Reference": "SN7453N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB454E",
+    "GenericPartNumber": "74x54",
+    "Origin": "ルーマニア",
+    "Reference": "SN7454N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=6",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB454HE",
+    "GenericPartNumber": "74x54",
+    "Origin": "ルーマニア",
+    "Reference": "SN74H54N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=11",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D154D",
+    "GenericPartNumber": "74x54",
+    "Origin": "RFT",
+    "Reference": "SN7454N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D254D",
+    "GenericPartNumber": "74x54",
+    "Origin": "RFT",
+    "Reference": "SN74H54N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E154D",
+    "GenericPartNumber": "74x54",
+    "Origin": "RFT",
+    "Reference": "SN8454N / SN7454N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FJH181",
+    "GenericPartNumber": "74x54",
+    "Origin": "Valvo",
+    "Reference": "SN7454N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLH181",
+    "GenericPartNumber": "74x54",
+    "Origin": "Siemens",
+    "Reference": "SN7454N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLH185",
+    "GenericPartNumber": "74x54",
+    "Origin": "Siemens",
+    "Reference": "SN8454N / SN7454N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC454E",
+    "GenericPartNumber": "74x54",
+    "Origin": "Secosem",
+    "Reference": "SN7454N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC454ET",
+    "GenericPartNumber": "74x54",
+    "Origin": "Secosem",
+    "Reference": "SN8454N / SN7454N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC454HE",
+    "GenericPartNumber": "74x54",
+    "Origin": "Secosem",
+    "Reference": "SN74H54N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TL8454N",
+    "GenericPartNumber": "74x54",
+    "Origin": "Telefunken",
+    "Reference": "SN8454N / SN7454N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB460E",
+    "GenericPartNumber": "74x60",
+    "Origin": "ルーマニア",
+    "Reference": "SN7460N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=7",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D160D",
+    "GenericPartNumber": "74x60",
+    "Origin": "RFT",
+    "Reference": "SN7460N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E160D",
+    "GenericPartNumber": "74x60",
+    "Origin": "RFT",
+    "Reference": "SN8460N / SN7460N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FJY101",
+    "GenericPartNumber": "74x60",
+    "Origin": "Valvo",
+    "Reference": "SN7460N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLY101",
+    "GenericPartNumber": "74x60",
+    "Origin": "Siemens",
+    "Reference": "SN7460N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLY105",
+    "GenericPartNumber": "74x60",
+    "Origin": "Siemens",
+    "Reference": "SN8460N / SN7460N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC460E",
+    "GenericPartNumber": "74x60",
+    "Origin": "Secosem",
+    "Reference": "SN7460N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB472E",
+    "GenericPartNumber": "74x72",
+    "Origin": "ルーマニア",
+    "Reference": "SN7472N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=7",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D172D",
+    "GenericPartNumber": "74x72",
+    "Origin": "RFT",
+    "Reference": "SN7472N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E172D",
+    "GenericPartNumber": "74x72",
+    "Origin": "RFT",
+    "Reference": "SN8472N / SN7472N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FJJ111",
+    "GenericPartNumber": "74x72",
+    "Origin": "Valvo",
+    "Reference": "SN7472N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLJ111",
+    "GenericPartNumber": "74x72",
+    "Origin": "Siemens",
+    "Reference": "SN7472N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLJ115",
+    "GenericPartNumber": "74x72",
+    "Origin": "Siemens",
+    "Reference": "SN8472N / SN7472N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC472E",
+    "GenericPartNumber": "74x72",
+    "Origin": "Secosem",
+    "Reference": "SN7472N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC472ET",
+    "GenericPartNumber": "74x72",
+    "Origin": "Secosem",
+    "Reference": "SN8472N / SN7472N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TL8472N",
+    "GenericPartNumber": "74x72",
+    "Origin": "Telefunken",
+    "Reference": "SN8472N / SN7472N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB473E",
+    "GenericPartNumber": "74x73",
+    "Origin": "ルーマニア",
+    "Reference": "SN7473N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=7",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB474E",
+    "GenericPartNumber": "74x74",
+    "Origin": "ルーマニア",
+    "Reference": "SN7474N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=7",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D174D",
+    "GenericPartNumber": "74x74",
+    "Origin": "RFT",
+    "Reference": "SN7474N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D274D",
+    "GenericPartNumber": "74x74",
+    "Origin": "RFT",
+    "Reference": "SN74H74N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL074D",
+    "GenericPartNumber": "74x74",
+    "Origin": "RFT",
+    "Reference": "SN74LS74",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E174D",
+    "GenericPartNumber": "74x74",
+    "Origin": "RFT",
+    "Reference": "SN8474N / SN7474N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FJJ131",
+    "GenericPartNumber": "74x74",
+    "Origin": "Valvo",
+    "Reference": "SN7474N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLJ141",
+    "GenericPartNumber": "74x74",
+    "Origin": "Siemens",
+    "Reference": "SN7474N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLJ145",
+    "GenericPartNumber": "74x74",
+    "Origin": "Siemens",
+    "Reference": "SN8474N / SN7474N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC474E",
+    "GenericPartNumber": "74x74",
+    "Origin": "Secosem",
+    "Reference": "SN7474N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC474ET",
+    "GenericPartNumber": "74x74",
+    "Origin": "Secosem",
+    "Reference": "SN8474N / SN7474N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC474HE",
+    "GenericPartNumber": "74x74",
+    "Origin": "Secosem",
+    "Reference": "SN74H74N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TL8474N",
+    "GenericPartNumber": "74x74",
+    "Origin": "Telefunken",
+    "Reference": "SN8474N / SN7474N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D175D",
+    "GenericPartNumber": "74x75",
+    "Origin": "RFT",
+    "Reference": "SN7475N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E175D",
+    "GenericPartNumber": "74x75",
+    "Origin": "RFT",
+    "Reference": "SN8475N / SN7475N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TL8475N",
+    "GenericPartNumber": "74x75",
+    "Origin": "Telefunken",
+    "Reference": "SN8475N / SN7475N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB476E",
+    "GenericPartNumber": "74x76",
+    "Origin": "ルーマニア",
+    "Reference": "SN7476N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=7",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB481",
+    "GenericPartNumber": "74x81",
+    "Origin": "ルーマニア",
+    "Reference": "SN7481N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=15",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D181D",
+    "GenericPartNumber": "74x81",
+    "Origin": "RFT",
+    "Reference": "SN7481N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E181D",
+    "GenericPartNumber": "74x81",
+    "Origin": "RFT",
+    "Reference": "SN8481N / SN7481N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLQ111",
+    "GenericPartNumber": "74x81",
+    "Origin": "Siemens",
+    "Reference": "SN7481N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC481E",
+    "GenericPartNumber": "74x81",
+    "Origin": "Secosem",
+    "Reference": "SN7481N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TL8481N",
+    "GenericPartNumber": "74x81",
+    "Origin": "Telefunken",
+    "Reference": "SN8481N / SN7481N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB483E",
+    "GenericPartNumber": "74x83",
+    "Origin": "ルーマニア",
+    "Reference": "SN7483N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=7",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL085D",
+    "GenericPartNumber": "74x85",
+    "Origin": "東ドイツ",
+    "Reference": "SN74LS85N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=10",
+    "Planned": true,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB486E",
+    "GenericPartNumber": "74x86",
+    "Origin": "ルーマニア",
+    "Reference": "SN7486N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=7",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL086D",
+    "GenericPartNumber": "74x86",
+    "Origin": "RFT",
+    "Reference": "SN74LS86N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TM101",
+    "GenericPartNumber": "74x89",
+    "Origin": "ハンガリー",
+    "Reference": "SN7489N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=15",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB490E",
+    "GenericPartNumber": "74x90",
+    "Origin": "ルーマニア",
+    "Reference": "SN7490N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=7",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL090D",
+    "GenericPartNumber": "74x90",
+    "Origin": "RFT",
+    "Reference": "SN74LS90",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D191D",
+    "GenericPartNumber": "74x91",
+    "Origin": "RFT",
+    "Reference": "SN7491N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E191D",
+    "GenericPartNumber": "74x91",
+    "Origin": "RFT",
+    "Reference": "SN8491N / SN7491N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FJJ151",
+    "GenericPartNumber": "74x91",
+    "Origin": "Valvo",
+    "Reference": "SN7491N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLJ221",
+    "GenericPartNumber": "74x91",
+    "Origin": "Siemens",
+    "Reference": "SN7491N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLJ225",
+    "GenericPartNumber": "74x91",
+    "Origin": "Siemens",
+    "Reference": "SN8491N / SN7491N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "MIC6491AN",
+    "GenericPartNumber": "74x91",
+    "Origin": "ITT",
+    "Reference": "SN8491N / SN7491N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TL8491N",
+    "GenericPartNumber": "74x91",
+    "Origin": "Telefunken",
+    "Reference": "SN8491N / SN7491N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB492E",
+    "GenericPartNumber": "74x92",
+    "Origin": "ルーマニア",
+    "Reference": "SN7492N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=7",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB493E",
+    "GenericPartNumber": "74x93",
+    "Origin": "ルーマニア",
+    "Reference": "SN7493N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=7",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL093D",
+    "GenericPartNumber": "74x93",
+    "Origin": "RFT",
+    "Reference": "SN74LS93",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB495E",
+    "GenericPartNumber": "74x95",
+    "Origin": "ルーマニア",
+    "Reference": "SN7495N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=7",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D195D",
+    "GenericPartNumber": "74x95",
+    "Origin": "RFT",
+    "Reference": "SN7495N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E195D",
+    "GenericPartNumber": "74x95",
+    "Origin": "RFT",
+    "Reference": "SN8495N / SN7495N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLJ191",
+    "GenericPartNumber": "74x95",
+    "Origin": "Siemens",
+    "Reference": "SN7495N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "MIC6495AN",
+    "GenericPartNumber": "74x95",
+    "Origin": "ITT",
+    "Reference": "SN8495N / SN7495N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC495AE",
+    "GenericPartNumber": "74x95",
+    "Origin": "Secosem",
+    "Reference": "SN7495N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC495AET",
+    "GenericPartNumber": "74x95",
+    "Origin": "Secosem",
+    "Reference": "SN8495N / SN7495N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL112D",
+    "GenericPartNumber": "74x112",
+    "Origin": "RFT",
+    "Reference": "SN74LS112",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL123D",
+    "GenericPartNumber": "74x123",
+    "Origin": "RFT",
+    "Reference": "SN74LS123",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL124D",
+    "GenericPartNumber": "74x124",
+    "Origin": "東ドイツ",
+    "Reference": "SN74LS124N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=10",
+    "Planned": true,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL132D",
+    "GenericPartNumber": "74x132",
+    "Origin": "RFT",
+    "Reference": "SN74LS132",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL148D",
+    "GenericPartNumber": "74x148",
+    "Origin": "東ドイツ",
+    "Reference": "SN74LS148N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=10",
+    "Planned": true,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL155D",
+    "GenericPartNumber": "74x155",
+    "Origin": "RFT",
+    "Reference": "SN74LS155N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB4158S",
+    "GenericPartNumber": "74x158",
+    "Origin": "ルーマニア",
+    "Reference": "SN74S158N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=9",
+    "Planned": true,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL164D",
+    "GenericPartNumber": "74x164",
+    "Origin": "東ドイツ",
+    "Reference": "SN74LS164N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=10",
+    "Planned": true,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL175D",
+    "GenericPartNumber": "74x175",
+    "Origin": "RFT",
+    "Reference": "SN74LS175N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB4180E",
+    "GenericPartNumber": "74x180",
+    "Origin": "ルーマニア",
+    "Reference": "SN74180N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=8",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB4192E",
+    "GenericPartNumber": "74x192",
+    "Origin": "ルーマニア",
+    "Reference": "SN74192N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=8",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D192D",
+    "GenericPartNumber": "74x192",
+    "Origin": "RFT",
+    "Reference": "SN74192N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL192D",
+    "GenericPartNumber": "74x192",
+    "Origin": "RFT",
+    "Reference": "SN74LS192",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E192D",
+    "GenericPartNumber": "74x192",
+    "Origin": "RFT",
+    "Reference": "SN84192N / SN74192N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "MIC64192N",
+    "GenericPartNumber": "74x192",
+    "Origin": "ITT",
+    "Reference": "SN84192N / SN74192N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB4193E",
+    "GenericPartNumber": "74x193",
+    "Origin": "ルーマニア",
+    "Reference": "SN74193N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=8",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D193D",
+    "GenericPartNumber": "74x193",
+    "Origin": "RFT",
+    "Reference": "SN74193N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL193D",
+    "GenericPartNumber": "74x193",
+    "Origin": "RFT",
+    "Reference": "SN74LS193",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E193D",
+    "GenericPartNumber": "74x193",
+    "Origin": "RFT",
+    "Reference": "SN84193N / SN74193N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLF255",
+    "GenericPartNumber": "74x193",
+    "Origin": "Siemens",
+    "Reference": "SN84193N / SN74193N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "FLJ251",
+    "GenericPartNumber": "74x193",
+    "Origin": "Siemens",
+    "Reference": "SN74193N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "MIC64193N",
+    "GenericPartNumber": "74x193",
+    "Origin": "ITT",
+    "Reference": "SN84193N / SN74193N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC4193E",
+    "GenericPartNumber": "74x193",
+    "Origin": "Secosem",
+    "Reference": "SN74193N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "SFC4193ET",
+    "GenericPartNumber": "74x193",
+    "Origin": "Secosem",
+    "Reference": "SN84193N / SN74193N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "CDB4194S",
+    "GenericPartNumber": "74x194",
+    "Origin": "ルーマニア",
+    "Reference": "SN74S194N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=9",
+    "Planned": true,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL194D",
+    "GenericPartNumber": "74x194",
+    "Origin": "RFT",
+    "Reference": "SN74LS194N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL195D",
+    "GenericPartNumber": "74x195",
+    "Origin": "RFT",
+    "Reference": "SN74LS195N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TM106",
+    "GenericPartNumber": "74x201",
+    "Origin": "ハンガリー",
+    "Reference": "SN74S201N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=15",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "D347D",
+    "GenericPartNumber": "74x247",
+    "Origin": "RFT",
+    "Reference": "SN74LS247N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "E347D",
+    "GenericPartNumber": "74x247",
+    "Origin": "RFT",
+    "Reference": "SN84LS247N / SN74LS247N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL251D",
+    "GenericPartNumber": "74x251",
+    "Origin": "RFT",
+    "Reference": "SN74LS251N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL253D",
+    "GenericPartNumber": "74x253",
+    "Origin": "RFT",
+    "Reference": "SN74LS253N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL257D",
+    "GenericPartNumber": "74x257",
+    "Origin": "RFT",
+    "Reference": "SN74LS257N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL259D",
+    "GenericPartNumber": "74x259",
+    "Origin": "RFT",
+    "Reference": "SN74LS259N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL299D",
+    "GenericPartNumber": "74x299",
+    "Origin": "RFT",
+    "Reference": "SN74LS299N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TM107",
+    "GenericPartNumber": "74x301",
+    "Origin": "ハンガリー",
+    "Reference": "SN74S301N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=15",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL374D",
+    "GenericPartNumber": "74x374",
+    "Origin": "RFT",
+    "Reference": "SN74LS374N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TM621",
+    "GenericPartNumber": "74x387",
+    "Origin": "ハンガリー",
+    "Reference": "SN74S387N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=15",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "3205",
+    "GenericPartNumber": "74x405",
+    "Origin": "Intel",
+    "Reference": "3205 / 8205",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DS8205",
+    "GenericPartNumber": "74x405",
+    "Origin": "東ドイツ",
+    "Reference": "8205",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17",
+    "Planned": true,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DS8205D",
+    "GenericPartNumber": "74x405",
+    "Origin": "RFT",
+    "Reference": "P8205",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "3212",
+    "GenericPartNumber": "74x412",
+    "Origin": "Intel",
+    "Reference": "3212 / 8212",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DS8212",
+    "GenericPartNumber": "74x412",
+    "Origin": "東ドイツ",
+    "Reference": "8212",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17",
+    "Planned": true,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DS8212D",
+    "GenericPartNumber": "74x412",
+    "Origin": "RFT",
+    "Reference": "P8212",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "3214",
+    "GenericPartNumber": "74x414",
+    "Origin": "Intel",
+    "Reference": "3214 / 8214",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "3216",
+    "GenericPartNumber": "74x416",
+    "Origin": "Intel",
+    "Reference": "3216 / 8216",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DS8216",
+    "GenericPartNumber": "74x416",
+    "Origin": "東ドイツ",
+    "Reference": "8216",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17",
+    "Planned": true,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DS8216D",
+    "GenericPartNumber": "74x416",
+    "Origin": "RFT",
+    "Reference": "P8216",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TM622",
+    "GenericPartNumber": "74x471",
+    "Origin": "ハンガリー",
+    "Reference": "SN74S471N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=15",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "TM624",
+    "GenericPartNumber": "74x472",
+    "Origin": "ハンガリー",
+    "Reference": "SN74S472N",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=15",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL540D",
+    "GenericPartNumber": "74x540",
+    "Origin": "RFT",
+    "Reference": "SN74LS540N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "DL541D",
+    "GenericPartNumber": "74x541",
+    "Origin": "RFT",
+    "Reference": "SN74LS541N",
+    "Source": "https://elektronbbs.de/elektronik/tabellen/ddr/digibiic.htm",
+    "Planned": false,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "U4015D",
+    "GenericPartNumber": "74x4015",
+    "Origin": "東ドイツ",
+    "Reference": "CD4015B",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=12",
+    "Planned": true,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "U4028D",
+    "GenericPartNumber": "74x4028",
+    "Origin": "東ドイツ",
+    "Reference": "CD4028B",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=13",
+    "Planned": true,
+    "Verification": "research-lead"
+  },
+  {
+    "PartNumber": "U4050D",
+    "GenericPartNumber": "74x4050",
+    "Origin": "東ドイツ",
+    "Reference": "CD4050B",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=13",
+    "Planned": true,
+    "Verification": "research-lead"
+  }
+]

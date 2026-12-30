@@ -14,6 +14,34 @@
     "Verified": true
   },
   {
+    "PartNumber": "8228",
+    "Category": "14_system_controllers_timing",
+    "isDIP": true,
+    "CompatiblePartNumbers": [
+      "74x428"
+    ],
+    "Description": "System controller and bus driver for 8080A",
+    "Description_JP": "8080A用システムコントローラ兼バスドライバ",
+    "Rarity": "",
+    "Units": 1,
+    "Pins": 28,
+    "Verified": true
+  },
+  {
+    "PartNumber": "8238",
+    "Category": "14_system_controllers_timing",
+    "isDIP": true,
+    "CompatiblePartNumbers": [
+      "74x438"
+    ],
+    "Description": "8080A system controller and bus driver with advanced write signals",
+    "Description_JP": "8080A用システムコントローラ兼バスドライバ（書込み信号先行）",
+    "Rarity": "",
+    "Units": 1,
+    "Pins": 28,
+    "Verified": true
+  },
+  {
     "PartNumber": "LM555",
     "Category": "14_system_controllers_timing",
     "isDIP": true,

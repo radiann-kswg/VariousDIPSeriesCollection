@@ -110,7 +110,7 @@ def outputs(items, sources):
     groups = defaultdict(list)
     status = []
     usage = ["# 汎用 DIP IC 一覧", "",
-             "[収録範囲](../README.md) · [照合手順](checklist.md) · [レア度の根拠](../docs/rarity.md)", "",
+             "[収録範囲](../README.md) · [74 系との比較](compatible.md) · [照合手順](checklist.md) · [レア度の根拠](../docs/rarity.md)", "",
              "| 汎用型番 | 機能 | ピン数 | レア度 | 資料の実型番 |", "|---|---|---:|---|---|"]
     for item in items:
         pn = item["PartNumber"]
@@ -127,6 +127,8 @@ def outputs(items, sources):
         page = [f"# {pn}　{desc}", "", f"レア度 **{rarity}** · [全型番](../../index.md) · "
                 f"[分類別 JSON](../../../overview/categories/{category}.json) · "
                 "[照合手順](../../checklist.md) · [レア度の根拠](../../../docs/rarity.md)", ""]
+        if item.get("CompatiblePartNumbers"):
+            page += ["[74 系との機能比較](../../compatible.md)　" + "、".join(item["CompatiblePartNumbers"]), ""]
         if item.get("FakeCaution") is True:
             page += ["**贋作注意**　刻印と入手経路を確認してください。", ""]
         if item["Verified"]:

@@ -1,4 +1,5 @@
 """汎用 DIP の公開マスターを検査する。"""
+import argparse
 import json
 import os
 import re
@@ -32,6 +33,11 @@ def check(items):
         if previous is not None and order <= previous:
             errors.append(f"{part}: 重複または並び順を確認")
         previous = order
+        refs = item.get("CompatiblePartNumbers", [])
+        if (not isinstance(refs, list)
+                or any(not isinstance(n, str) or not re.fullmatch(r"74x[0-9]+[A-Z]*", n) for n in refs)
+                or len(set(refs)) != len(refs)):
+            errors.append(f"{part}: 74 系の対応番号を確認")
         rarity = item.get("Rarity")
         if "Rarity" not in item:
             errors.append(f"{part}: Rarity が未記入")
@@ -57,11 +63,28 @@ def check(items):
     return errors
 
 
+def crossref(items, seven):
+    """4000 系・キリル型番を除き、周辺 IC の比較番号を照合する。"""
+    parts = {r["PartNumber"] for r in items}
+    expected = {(r["PartNumber"], n) for r in items for n in r.get("CompatiblePartNumbers", [])}
+    actual = [(p, r["PartNumber"]) for r in seven for p in r.get("CompatiblePartNumbers", [])
+              if p in parts or re.fullmatch(r"(?!4[0-9]{3,4}$)[0-9]+", p)]
+    errors = ["74 系の対応番号が重複"] if len(actual) != len(set(actual)) else []
+    errors.extend(f"片側だけの対応 {p} / {n}" for p, n in sorted(expected ^ set(actual)))
+    return errors
+
+
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--crossref", help="74 系の公開マスター")
+    args = parser.parse_args()
     with open(OVERVIEW, encoding="utf-8") as stream:
         text = stream.read()
     items = json.loads(text)
     errors = check(items)
+    if args.crossref:
+        with open(args.crossref, encoding="utf-8") as stream:
+            errors.extend(crossref(items, json.load(stream)))
     if text != json.dumps(items, indent=2, ensure_ascii=False) + "\n":
         errors.append("マスターの JSON 書式が不一致")
     if errors:
