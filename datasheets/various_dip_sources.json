@@ -78,6 +78,31 @@
     ]
   },
   {
+    "PartNumber": "8214",
+    "Sources": [
+      {
+        "Manufacturer": "Intel",
+        "ExactPartNumber": "8214",
+        "Package": "DIP-24",
+        "DocumentId": "8214 Priority Interrupt Control Unit",
+        "Revision": "版記号未確認、印刷 6-179",
+        "Url": "https://pulsar-cad.com/datasheets/56/05/00000000556.pdf",
+        "AccessedOn": "2026-12-29",
+        "Sha256": "413bc2bb9853c9b9227ed9f0ee42bad007c7096ba2f6c1957ea91a3405e2d5b2",
+        "ReadingGuide": {
+          "Note": "メーカー資料の型番は8214（Pの注文記号はこの版では未確認）。CEMI UCY74S414N（CE 73、印刷119頁）と24端子の信号名・配置、反転表記、OC出力を目視照合。機能・端子配置の対応先は [74x414](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/usage/14_system_controllers_timing/74x414/74x414.md)。電気特性全項目・機械寸法・実物動作の差し替え適合までは保証しない。",
+          "Confidence": 95,
+          "Pages": {
+            "機能・端子配置": 1
+          },
+          "PrintedPages": {
+            "1": "6-179"
+          }
+        }
+      }
+    ]
+  },
+  {
     "PartNumber": "62256",
     "Sources": [
       {

@@ -22,6 +22,20 @@
     "Verified": true
   },
   {
+    "PartNumber": "8214",
+    "Category": "14_system_controllers_timing",
+    "isDIP": true,
+    "CompatiblePartNumbers": [
+      "74x414"
+    ],
+    "Description": "Eight-level priority interrupt control unit",
+    "Description_JP": "8段階割込み優先度コントローラ",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 24,
+    "Verified": true
+  },
+  {
     "PartNumber": "62256",
     "Category": "12_memory_storage",
     "isDIP": true,

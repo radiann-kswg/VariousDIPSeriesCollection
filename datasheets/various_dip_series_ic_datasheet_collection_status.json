@@ -13,6 +13,12 @@
     }
   },
   {
+    "PartNumber": "8214",
+    "GottenItems_MakerOfDataSheet": {
+      "8214": "Intel"
+    }
+  },
+  {
     "PartNumber": "62256",
     "GottenItems_MakerOfDataSheet": {
       "HM62256BLP-7": "HITACHI",
