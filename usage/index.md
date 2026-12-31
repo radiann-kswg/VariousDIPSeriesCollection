@@ -17,9 +17,9 @@
 | [27C020](parts/27C020/27C020.md) | 256K語 × 8ビットのOTP EPROM | 32 | Abolition(R+) | AT27C020-90PU |
 | [27C040](parts/27C040/27C040.md) | 512K語 × 8ビットのOTP EPROM | 32 | Abolition(R+) | AT27C040-70PU |
 | [27C080](parts/27C080/27C080.md) | 1M語 × 8ビットのOTP EPROM | 32 | Abolition(R+) | AT27C080-90PU |
-| [27C128](parts/27C128/27C128.md) | 資料照合未完 | — | 未判定 | 未登録 |
+| [27C128](parts/27C128/27C128.md) | 資料照合未完 | — | Rare | 未登録 |
 | [27C256](parts/27C256/27C256.md) | 32K語 × 8ビットのOTP EPROM | 28 | Normal | AT27C256R-45PU |
-| [27C512](parts/27C512/27C512.md) | 資料照合未完 | — | 未判定 | 未登録 |
+| [27C512](parts/27C512/27C512.md) | 資料照合未完 | — | Normal | 未登録 |
 | [4N35](parts/4N35/4N35.md) | フォトトランジスター出力フォトカプラー | 6 | Commons | 4N35 |
 | [4N36](parts/4N36/4N36.md) | ベース端子付きフォトトランジスター出力フォトカプラー | 6 | Normal | 4N36 |
 | [4N37](parts/4N37/4N37.md) | ベース端子付きフォトトランジスター出力フォトカプラー | 6 | Normal | 4N37 |
@@ -45,8 +45,8 @@
 | [LM555](parts/LM555/LM555.md) | 単回路タイマー | 8 | Commons | LM555CN/NOPB |
 | [LM741](parts/LM741/LM741.md) | 汎用オペアンプ | 8 | Commons | LM741CN/NOPB |
 | [LTV-851](parts/LTV-851/LTV-851.md) | 高耐圧フォトトランジスター出力フォトカプラー | 4 | Normal | LTV-851 |
-| [M50442](parts/M50442/M50442.md) | 資料照合未完 | — | 未判定 | 未登録 |
-| [M51387](parts/M51387/M51387.md) | 資料照合未完 | — | 未判定 | 未登録 |
+| [M50442](parts/M50442/M50442.md) | 資料照合未完 | — | ManiacRare(SSR) | 未登録 |
+| [M51387](parts/M51387/M51387.md) | 資料照合未完 | — | Rare | 未登録 |
 | [MAX232](parts/MAX232/MAX232.md) | チャージポンプ内蔵RS-232送受信器（送信2・受信2） | 16 | Normal | MAX232N |
 | [MC1488](parts/MC1488/MC1488.md) | 4回路RS-232ラインドライバー | 14 | Abolition(R+) | MC1488N |
 | [MC1489](parts/MC1489/MC1489.md) | 4回路RS-232ラインレシーバー | 14 | Abolition(R+) | MC1489N |
