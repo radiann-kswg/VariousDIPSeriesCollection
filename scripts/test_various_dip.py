@@ -3,7 +3,7 @@ import json
 import unittest
 
 from list_candidates import candidates
-from sync_collection import ROOT, formatted, validate
+from sync_collection import MOVED, ROOT, formatted, validate
 
 
 def read_json(path):
@@ -18,10 +18,26 @@ class VariousDipTest(unittest.TestCase):
     def setUp(self):
         self.items = read_json(ROOT / "overview/various_dip_series_ic_overview.json")
         self.catalog = {row["PartNumber"]: row for row in self.items}
+        self.moved = read_json(MOVED)
+        # 入手履歴には、ほかの台帳へ移した型番の行も残る
+        rows = self.items + self.moved
+        rows.sort(key=lambda row: (0, int(row["PartNumber"]), "") if row["PartNumber"].isdigit() else (1, 0, row["PartNumber"]))
+        self.known = {row["PartNumber"]: row for row in rows}
 
     def test_catalog_and_sources(self):
-        self.assertTrue({"6264", "62256", "NE555"} <= self.catalog.keys())
+        self.assertTrue({"6116", "LM358", "NE555"} <= self.catalog.keys())
         validate(self.items, read_json(ROOT / "datasheets/various_dip_sources.json"))
+
+    def test_moved_parts(self):
+        parts = [row["PartNumber"] for row in self.moved]
+        self.assertEqual(len(parts), len(set(parts)))
+        self.assertFalse(set(parts) & self.catalog.keys())
+        for row in self.moved:
+            self.assertTrue(row["Page"].endswith(f"/usage/parts/{row['PartNumber']}/{row['PartNumber']}.md"))
+        master = ROOT / "seriesMemory/overview/memory_dip_series_ic_overview.json"
+        if master.exists():
+            theirs = {row["PartNumber"] for row in json.loads(master.read_text(encoding="utf-8"))}
+            self.assertLessEqual(set(parts), theirs)
 
     def test_example(self):
         self.check_history(read_json(ROOT / "getstarting.example/various_dip_series_ic_collection_acquisition_history.example.json"))
@@ -70,10 +86,10 @@ class VariousDipTest(unittest.TestCase):
     def check_history(self, rows):
         self.assertIsInstance(rows, list)
         parts = [row["PartNumber"] for row in rows]
-        self.assertTrue(parts == [pn for pn in self.catalog if pn in parts], "汎用型番の登録・重複・順序を確認")
+        self.assertTrue(parts == [pn for pn in self.known if pn in parts], "汎用型番の登録・重複・順序を確認")
         seen = set()
         for row in rows:
-            self.assertIs(row["isDIP"], self.catalog[row["PartNumber"]]["isDIP"])
+            self.assertIs(row["isDIP"], self.known[row["PartNumber"]]["isDIP"])
             for key in ("GetStartingECS_JP", "Comments", "GottenItemsMN_Other"):
                 self.assertTrue(isinstance(row[key], list) and all(isinstance(v, str) and v.strip() for v in row[key]))
             names = row["GottenItemsMN_Other"]

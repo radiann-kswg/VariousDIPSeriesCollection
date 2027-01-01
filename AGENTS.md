@@ -65,7 +65,8 @@
 ## 子の台帳（`seriesMCPAndAnalog/`・`seriesMemory/` サブモジュール）
 
 - [MCPAndAnalogDIPSeriesCollection](https://github.com/radiann-kswg/MCPAndAnalogDIPSeriesCollection) と [MemoryDIPSeriesCollection](https://github.com/radiann-kswg/MemoryDIPSeriesCollection) の固定版を参照する（2027-01-01 所有者の決定）。7400SeriesCollection も同じ 2 件を同じ名前で持つ。**参照先のコミットは両方でそろえ、片方だけを進めない。**
-- このリポジトリのアナログとメモリの分類にある型番は移さない。両方に載る番号は、子の `overview/related_ledgers.json` に記録する。
+- 両方に載っていた記憶器の 9 型番は MemoryDIPSeriesCollection へ移した（2027-01-01 所有者の決定）。正本は向こうで、ここは `overview/moved_parts.json` と[型番一覧](usage/index.md)の末尾から `seriesMemory/` を指すだけにする。同じ型番を両方に登録しない。
+- そのほかのアナログとメモリの分類の型番（6116・HM65728B など）は移さない。
 - 編集・コミットは独立した作業コピーで行う。サブモジュールの中では編集・コミットしない。このリポジトリのスクリプトは中を走査しない。
 
 ## 現物と台帳

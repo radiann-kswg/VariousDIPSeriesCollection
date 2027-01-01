@@ -6,13 +6,6 @@
     }
   },
   {
-    "PartNumber": "6264",
-    "GottenItems_MakerOfDataSheet": {
-      "HM6264BLP-8L": "HITACHI",
-      "AS6C6264-55PCN": "Alliance Memory"
-    }
-  },
-  {
     "PartNumber": "8205",
     "GottenItems_MakerOfDataSheet": {
       "8205": "Intel"
@@ -50,51 +43,6 @@
     "GottenItems_MakerOfDataSheet": {
       "8238": "Intel"
     }
-  },
-  {
-    "PartNumber": "62256",
-    "GottenItems_MakerOfDataSheet": {
-      "HM62256BLP-7": "HITACHI",
-      "AS6C62256-55PCN": "Alliance Memory"
-    }
-  },
-  {
-    "PartNumber": "27C010",
-    "GottenItems_MakerOfDataSheet": {
-      "AT27C010-70PU": "Atmel"
-    }
-  },
-  {
-    "PartNumber": "27C020",
-    "GottenItems_MakerOfDataSheet": {
-      "AT27C020-90PU": "Atmel"
-    }
-  },
-  {
-    "PartNumber": "27C040",
-    "GottenItems_MakerOfDataSheet": {
-      "AT27C040-70PU": "Atmel"
-    }
-  },
-  {
-    "PartNumber": "27C080",
-    "GottenItems_MakerOfDataSheet": {
-      "AT27C080-90PU": "Atmel"
-    }
-  },
-  {
-    "PartNumber": "27C128",
-    "GottenItems_MakerOfDataSheet": {}
-  },
-  {
-    "PartNumber": "27C256",
-    "GottenItems_MakerOfDataSheet": {
-      "AT27C256R-45PU": "Microchip"
-    }
-  },
-  {
-    "PartNumber": "27C512",
-    "GottenItems_MakerOfDataSheet": {}
   },
   {
     "PartNumber": "4N35",

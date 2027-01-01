@@ -13,6 +13,7 @@ ROOT = Path(BASE_DIR)
 SOURCES = ROOT / "datasheets/various_dip_sources.json"
 STATUS = Path("datasheets/various_dip_series_ic_datasheet_collection_status.json")
 PENDING = "_unverified"
+MOVED = ROOT / "overview/moved_parts.json"
 
 
 def read(path):
@@ -140,6 +141,13 @@ def outputs(items, sources):
     yield STATUS, formatted(status)
     for category, group in groups.items():
         yield Path(f"overview/categories/{category}.json"), formatted(group)
+    moved = json.loads(read(MOVED))
+    usage += ["", f"## 記憶器の台帳へ移した型番（{len(moved)}）", "",
+              "正本は [MemoryDIPSeriesCollection](https://github.com/radiann-kswg/MemoryDIPSeriesCollection)。"
+              "このリポジトリではサブモジュール `seriesMemory/` で参照します。", "",
+              "| 汎用型番 | 移した先の頁 | サブモジュールの中の場所 | 移した日 |", "|---|---|---|---|"]
+    usage += [f"| {m['PartNumber']} | [{m['PartNumber']}]({m['Page']}) | "
+              f"`{m['MovedTo']}/usage/parts/{m['PartNumber']}/{m['PartNumber']}.md` | {m['MovedOn']} |" for m in moved]
     yield Path("usage/index.md"), "\n".join(usage) + "\n"
 
 

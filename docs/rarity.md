@@ -15,6 +15,8 @@
 
 ## 判定表
 
+記憶器の 9 型番（6264・62256・27C010・27C020・27C040・27C080・27C128・27C256・27C512）の判定は、2027-01-01 に [MemoryDIPSeriesCollection](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/docs/rarity.md) へ移しました。
+
 [2026-12-30 の照合記録](../work-in-progress/2026-12-31_rarity.md)に基づき、SN75161B・SN75188・SN75ALS161 の行を更新しました。日付は販売条件の参照日です。
 
 [分野別の調査記録](../work-in-progress/2026-12-17_dip-reference.md)に候補を探した一覧、照合した資料の版とページを記載しています。終了判定の対象は各行に示した製品です。別メーカー、速度、外形の扱いは個別に確認してください。
@@ -22,15 +24,8 @@
 | 汎用型番 | 機能 | レア度 | 判定日 | 調べた DIP 品と根拠 |
 |---|---|---|---|---|
 | 6116 | 2K語 × 8ビットの非同期SRAM | Rare | 2026-12-17 | [Renesas 6116SA15TPG](https://www.renesas.com/en/document/dst/6116sala-data-sheet?r=13278#page=11)（DIP-24）。15 ns 品は販売店で終息表示。[Jameco の 70 ns 品](https://www.jameco.com/z/6116P-70-HITACHI-IC-6116P-70-CMOS-SRAM-16-384-Bit-2Kx8-70-ns_242675.html) など保守流通を基準とした。系列全体の終息は未確認。 [DigiKey](https://www.digikey.com/en/products/detail/renesas-electronics-corporation/6116SA15TPG/2008361) |
-| 6264 | 64 Kbit SRAM | Normal | 2026-12-17 | Alliance Memory AS6C6264-55PCN、PDIP-28。[注文表](https://www.alliancememory.com/wp-content/uploads/Alliance-Memory_64K_AS6C6264v2.0July2017.pdf#page=12)と [DigiKey](https://www.digikey.jp/ja/products/detail/alliance-memory-inc/AS6C6264-55PCN/4234595)・[Mouser](https://www.mouser.jp/ja/ProductDetail/Alliance-Memory/AS6C6264-55PCN?qs=LD2UibpCYJoQnvGJLyETNg%3D%3D) で通常流通を確認。 |
 | 8214 | 8段階割込み優先度コントローラ | Rare | 2026-12-29 | [Intel資料](https://pulsar-cad.com/datasheets/56/05/00000000556.pdf#page=1) のDIP-24。 [若松通商 P8214](https://wakamatsu.biz/products/detail/455926) と [サンエレクトロ NEC μPB8214C](https://www.sun-elle.com/esp/prd2001_82140.html) の専門店小口販売を根拠とする。メーカー終息通知は未確認。 |
 | 8216 | 4ビット非反転双方向バス送受信器（3ステート出力） | Rare | 2026-12-30 | [Intel資料](https://pulsar-cad.com/datasheets/59/05/00000000559.pdf#page=1)（DIP-16）、[NEC μPB8216C/D](https://www.retrodocs.fr/wp-content/uploads/pdf/Nec-PB8216.pdf#page=4)（PDIP/CDIP-16）、[三菱 M5L8216P](https://www.bitsavers.org/components/mitsubishi/_dataBooks/1985_Mitsubishi_Microprocessors_And_Peripheral_Circuits.pdf#page=50)（DIP-16）。[若松 NEC C](https://wakamatsu.biz/products/detail/456503)・[NEC D](https://wakamatsu.biz/products/detail/456504)・[三菱 P](https://wakamatsu.biz/products/detail/456405)の専門店小口販売に基づく。Intel刻印品の個人小口供給とメーカー終息通知は別に確認する。 |
-| 62256 | 256 Kbit SRAM | Normal | 2026-12-17 | Alliance Memory AS6C62256-55PCN、PDIP-28。[注文表](https://www.alliancememory.com/wp-content/uploads/AS6C62256-23-March-2016-rev1.2.pdf#page=12)と [DigiKey](https://www.digikey.jp/en/products/detail/alliance-memory-inc/AS6C62256-55PCN/4234592)・[Mouser](https://www.mouser.jp/ja/ProductDetail/Alliance-Memory/AS6C62256-55PCN?qs=LD2UibpCYJqgbIupMJnGTQ%3D%3D) で通常流通を確認。 |
-| 27C010 | 128K語 × 8ビットのOTP EPROM | Abolition(R+) | 2026-12-17 | [Atmel AT27C010-70PU](https://ww1.microchip.com/downloads/cn/DeviceDoc/cn594791.pdf#page=9)（DIP-32）。[Microchip 終了通知 CAAN-08FCZP770](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8915/CAAN-08FCZP770.pdf#page=1) の対象。 [DigiKey](https://www.digikey.com/en/products/detail/microchip-technology/AT27C010-70PU/1008593) |
-| 27C020 | 256K語 × 8ビットのOTP EPROM | Abolition(R+) | 2026-12-17 | [Atmel AT27C020-90PU](https://ww1.microchip.com/downloads/en/DeviceDoc/doc0570.pdf#page=10)（DIP-32）。[Microchip 終了通知 CAAN-08FCZP770](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8915/CAAN-08FCZP770.pdf#page=1) の対象。 [DigiKey](https://www.digikey.com/en/products/detail/microchip-technology/AT27C020-90PU/1008573) |
-| 27C040 | 512K語 × 8ビットのOTP EPROM | Abolition(R+) | 2026-12-17 | [Atmel AT27C040-70PU](https://ww1.microchip.com/downloads/en/DeviceDoc/doc0189.pdf#page=9)（DIP-32）。[Microchip 終了通知 CAAN-08FCZP770](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8915/CAAN-08FCZP770.pdf#page=1) の対象。 [DigiKey](https://www.digikey.com/en/products/detail/microchip-technology/AT27C040-70PU/1008550) |
-| 27C080 | 1M語 × 8ビットのOTP EPROM | Abolition(R+) | 2026-12-17 | [Atmel AT27C080-90PU](https://ww1.microchip.com/downloads/en/DeviceDoc/doc0360.pdf#page=9)（DIP-32）。[Microchip 終了通知 CAAN-08FCZP770](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8915/CAAN-08FCZP770.pdf#page=1) の対象。 [DigiKey](https://www.digikey.com/en/products/detail/microchip-technology/AT27C080-90PU/1118856) |
-| 27C256 | 32K語 × 8ビットのOTP EPROM | Normal | 2026-12-17 | [Microchip AT27C256R-45PU](https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/AT27C256R-256-Kbit-%2832Kx8%29-One-Time-Programmable-Read-Only-Memory-20006674A.pdf#page=20)（DIP-28）。OTP の DIP 品に小口在庫あり。 [DigiKey](https://www.digikey.com/en/products/detail/microchip-technology/AT27C256R-45PU/1118860) |
 | 4N35 | フォトトランジスター出力フォトカプラー | Commons | 2026-12-17 | [Vishay の標準品](https://www.vishay.com/docs/81181/4n35.pdf#page=1)は DIP-6。[DigiKey](https://www.digikey.com/en/products/detail/vishay-semiconductor-opto-division/4N35/1738522) で小口在庫が豊富。 |
 | 4N36 | ベース端子付きフォトトランジスター出力フォトカプラー | Normal | 2026-12-17 | [Vishay 4N36](https://www.vishay.com/docs/81181/4n35.pdf#page=1)（DIP-6）。標準 DIP の小口在庫あり。メーカーの供給状態は未照合。 [DigiKey](https://www.digikey.com/en/products/detail/vishay-semiconductor-opto-division/4N36/1738523) |
 | 4N37 | ベース端子付きフォトトランジスター出力フォトカプラー | Normal | 2026-12-17 | [Vishay 4N37](https://www.vishay.com/docs/81181/4n35.pdf#page=1)（DIP-6）。標準 DIP の小口在庫あり。メーカーの供給状態は未照合。 [DigiKey](https://www.digikey.com/en/products/detail/vishay-semiconductor-opto-division/4N37/1738524) |
@@ -79,7 +74,6 @@
 
 ## 判定の範囲
 
-- **6264 と 62256** は [Alliance Memory の製品カタログ（PDF 24 頁）](https://www.alliancememory.com/wp-content/uploads/Alliance_Selection_Guide_Print_02122026-revised.pdf#page=24)に DIP 品があり、両販売店に小口の取り扱いがあります。旧日立品の製造継続や、端子列間隔が異なる品種の入手性までは確認していません。
 - **NE555** はメーカーが生産中と明示し、両販売店で1個から入手できる主要品と判断しました。[型番ページ](../usage/parts/NE555/NE555.md)には TI の NE555P と STMicroelectronics の NE555N の両方を掲載しています。
 - 販売店の表示は検索時点の参考情報です。数量、価格、納期、将来の供給、実機での置換可否は保証しません。参照した資料の版は[調査記録](../work-in-progress/2026-12-17_rarity.md)に記載しています。
 
@@ -118,7 +112,5 @@ Intel の4件は海外の専門・余剰流通に基づく暫定評価です。�
 
 | 汎用型番 | 機能 | レア度 | 調査日 | 調べた DIP 品と流通の根拠 |
 |---|---|---|---|---|
-| 27C128 | 128KビットUV EPROM | Rare | 2026-12-31 | M27C128A は FDIP28 UV EPROM。Jameco は M27C128A-12F1 併記の複数ブランド品125個・1個から5.95 USD。国内に富士通 MBM27C128-20 の25個表示。専門流通。出荷メーカーの確約・系列全体の終了は未確認。 [SGS-Thomson 1992年5月 1/8頁・PDF 1頁（検索抜粋）](https://www.eliptor.pl/pub/pdf/ST/M27C128.pdf#page=1)・[Jameco（検索抜粋）](https://www.jameco.com/z/27C128-12-Major-Brands-IC-27C128-12-EPROM-128K-Bit-120ns-CMOS-UV-Erasable-Programmable-ROM_87935.html)・[ブヒエン](https://www.buhieen.com/view/item/000000002531) |
-| 27C512 | 512KビットEPROM | Normal | 2026-12-31 | Microchip AT27C512R は In Production。OTP の AT27C512R-70PU（28P6、PDIP28）を国内向け1個から、DigiKey 1,593個・506円、Mouser 14,540個・531.5円の表示。UV消去品の供給とは区別。 [Microchip（検索抜粋）](https://www.microchip.com/en-us/product/AT27C512R)・[Atmel 0015P–EPROM–10/11 印刷・PDF 9頁（検索抜粋）](https://ww1.microchip.com/downloads/en/DeviceDoc/doc0015.pdf#page=9)・[DigiKey JP（検索抜粋）](https://www.digikey.jp/ja/products/detail/microchip-technology/AT27C512R-70PU/1008609)・[Mouser JP（検索抜粋）](https://www.mouser.jp/ja/ProductDetail/Microchip-Technology/AT27C512R-70PU?qs=lURXKZrvvXfxaNMm462qBA%3D%3D) |
 | M50442 | 画面表示・PLL用マイクロコンピュータ | ManiacRare(SSR) | 2026-12-31 | 三菱電機 M50442-XXXSP は画面表示・PLL用42ピン縮小DIL。-529SP は国内見積20個、-505SP は別マスクで要照会135個。小口即売の裏付けがなく専門調達に限られる。数量の記載があるためUR以上は見送り。 [三菱電機技報 60巻9号 1986年9月 67(659)頁・PDF 73頁（検索抜粋）](https://www.giho.mitsubishielectric.co.jp/giho/pdf/1986/8609.pdf#page=73)・[国内の見積欄（検索抜粋）](https://www.tohri.co.jp/cgi/oyamada7j_cojp.cgi?aa=ICM)・[1SourceComponents（検索抜粋）](https://www.1sourcecomponents.com/partinfo/M50442.htm) |
 | M51387 | CRT用RGB増幅器 | Rare | 2026-12-31 | 三菱電機 M51387P はCRT用RGB 3ch増幅器（30P4）。eBay は三菱 DIP30 7個表示・16.51 USD。国内にDIP30 38個の照会欄があるが小口流通に含めず。 [三菱電機 M51387P 2-906頁・PDF 1頁、版不明](https://www.kontest.ru/datasheet/mitsubishi/m51387p.pdf#page=1)・[eBay（検索抜粋）](https://www.ebay.com/itm/407268767156)・[国内在庫照会](https://www.tohri.co.jp/cgi/oyamada5_cojp.cgi?aa=M) |

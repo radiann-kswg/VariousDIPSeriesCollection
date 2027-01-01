@@ -2,7 +2,7 @@
 
 # VariousDIPSeriesCollection
 
-**SRAM・EPROM、タイマー、インターフェース、アナログなど、74 系・4000 系に入らない DIP パッケージの IC を、汎用型番ひとつから調べられる収集データベース。** 機能、メーカー資料で確かめた実型番と外形、小口での入手のしやすさ（レア度）、回路の中身を、同じ番号でつなぎます。**[型番一覧を開く](usage/index.md)**
+**タイマー、インターフェース、アナログ、CPU の周辺など、74 系・4000 系に入らない DIP パッケージの IC を、汎用型番ひとつから調べられる収集データベース。** 機能、メーカー資料で確かめた実型番と外形、小口での入手のしやすさ（レア度）、回路の中身を、同じ番号でつなぎます。**[型番一覧を開く](usage/index.md)**
 
 ![汎用型番ひとつから、型番一覧・型番ごとの頁・外形の照合・入手しやすさ・資料・回路の中身の 6 つへ同じ番号でたどれる](docs/design/images/collection_paths.png)
 
@@ -11,18 +11,18 @@
 | 目的 | 入口 |
 |---|---|
 | 型番や機能で探す | [型番別ページの一覧](usage/index.md) · [分類別 JSON](overview/categories/) · [マスター](overview/various_dip_series_ic_overview.json) |
-| 実型番と外形を照合する | [照合手順](usage/checklist.md) · [6264 の例](usage/parts/6264/6264.md) |
+| 実型番と外形を照合する | [照合手順](usage/checklist.md) · [NE555 の例](usage/parts/NE555/NE555.md) |
 | 入手のしやすさの根拠を見る | [レア度の判定表](docs/rarity.md) · [査定手順](docs/rarity-appraisal.md) |
 | 資料の出典をたどる | [出典・版・SHA-256](datasheets/various_dip_sources.json) · [収集状況](datasheets/various_dip_series_ic_datasheet_collection_status.json) |
 | 回路の中身を読む | [`structures/`](https://github.com/radiann-kswg/VariousDIPSeriesStructure)（サブモジュール VariousDIPSeriesStructure。トランジスタとブロックの組み方の図と、[型番から頁を引く表](https://github.com/radiann-kswg/VariousDIPSeriesStructure/blob/main/parts/README.md)） |
 | 個人の入手履歴を付ける | [入手履歴の雛形](getstarting.example/README.md) |
 
-> **収録状況（2026-12-30）**
+> **収録状況（2027-01-01）**
 >
 > | 項目 | 件数 |
 > |---|---|
-> | 収録している汎用型番 | 77 |
-> | 分類・機能・回路数・ピン数をメーカー資料で照合した型番 | 68 |
+> | 収録している汎用型番 | 68 |
+> | 分類・機能・回路数・ピン数をメーカー資料で照合した型番 | 61 |
 > | レア度を記入した型番 | 65 |
 >
 > 照合は代表品についての記録です。所持、実機動作や他社製品との互換性は対象に含みません。
@@ -35,8 +35,8 @@
 
 | 汎用型番 | 用途 | メーカー資料で照合した例 |
 |---|---|---|
-| [6264](usage/parts/6264/6264.md) | 8K語 × 8ビットの SRAM | 日立 HM6264BLP-8L · DIP-28 |
-| [62256](usage/parts/62256/62256.md) | 32K語 × 8ビットの SRAM | 日立 HM62256BLP-7 · DIP-28 |
+| [6116](usage/parts/6116/6116.md) | 2K語 × 8ビットの非同期SRAM | Renesas 6116SA15TPG · DIP-24 |
+| [LM358](usage/parts/LM358/LM358.md) | 2回路オペアンプ | TI LM358P · DIP-8 |
 | [NE555](usage/parts/NE555/NE555.md) | 単回路のバイポーラタイマー | STMicroelectronics NE555N · DIP-8 |
 
 ![NE555N は NE555 で検索し、STMicroelectronics の場合は資料18頁で N と DIP-8 を照合する](docs/design/images/collection_features.png)
@@ -45,7 +45,7 @@
 
 ### 同じ型番の外形を比べる
 
-例えば `HM6264BLP-8L` は `6264` で探せます。型番ページでメーカー・末尾記号・外形を照合し、「注文型番と外形」のリンクから資料の該当ページを開いてください。日立の [6264](usage/parts/6264/6264.md) は、同じ28ピンでも BLP と BLSP で端子列の間隔が異なります。
+記憶器の台帳へ移した 6264 を例にします。`HM6264BLP-8L` は `6264` で探せます。型番ページでメーカー・末尾記号・外形を照合し、「注文型番と外形」のリンクから資料の該当ページを開いてください。日立の [6264](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/6264/6264.md) は、同じ28ピンでも BLP と BLSP で端子列の間隔が異なります。
 
 ![日立 HM6264BLP-8L は 600 mil、HM6264BLSP-8L は 300 mil。上面から見た比較図](docs/design/images/6264_pitch.png)
 
@@ -69,7 +69,7 @@ python scripts/check_overview.py
 git submodule update --init
 ```
 
-アナログ信号用 IC（A/D・D/A 変換器など）と記憶器は、専用の台帳 [MCPAndAnalogDIPSeriesCollection](https://github.com/radiann-kswg/MCPAndAnalogDIPSeriesCollection)（`seriesMCPAndAnalog/`）と [MemoryDIPSeriesCollection](https://github.com/radiann-kswg/MemoryDIPSeriesCollection)（`seriesMemory/`）にもまとめています。上のコマンドで一緒に取得でき、それぞれの `structures/` まで取得するときは `--recursive` を付けます。このリポジトリのアナログとメモリの分類は、そのまま残しています。
+アナログ信号用 IC（A/D・D/A 変換器など）と記憶器は、[MCPAndAnalogDIPSeriesCollection](https://github.com/radiann-kswg/MCPAndAnalogDIPSeriesCollection)（`seriesMCPAndAnalog/`）と [MemoryDIPSeriesCollection](https://github.com/radiann-kswg/MemoryDIPSeriesCollection)（`seriesMemory/`）が専用の台帳です。上のコマンドで一緒に取得でき、それぞれの `structures/` まで取得するときは `--recursive` を付けます。記憶器の 9 型番（6264・62256・27C010・27C020・27C040・27C080・27C128・27C256・27C512）は 2027-01-01 に MemoryDIPSeriesCollection へ移し、[型番一覧の末尾](usage/index.md)からたどれます。オペアンプなどのアナログの分類と、6116・HM65728B はここに残しています。
 
 ## 詳しく
 
@@ -123,7 +123,7 @@ python -m unittest discover -s scripts -v
 
 ```sh
 python scripts/check_datasheet_sources.py --cached --check-pages
-python scripts/check_datasheet_sources.py --cached --part 6264 --page 2
+python scripts/check_datasheet_sources.py --cached --part NE555 --page 1
 ```
 
 作業の規則は [AGENTS.md](AGENTS.md)、経緯は[作業記録](work-in-progress/)にあります。

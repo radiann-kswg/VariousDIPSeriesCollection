@@ -1,0 +1,65 @@
+[
+  {
+    "PartNumber": "6264",
+    "isDIP": true,
+    "MovedTo": "seriesMemory",
+    "Page": "https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/6264/6264.md",
+    "MovedOn": "2027-01-01"
+  },
+  {
+    "PartNumber": "62256",
+    "isDIP": true,
+    "MovedTo": "seriesMemory",
+    "Page": "https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/62256/62256.md",
+    "MovedOn": "2027-01-01"
+  },
+  {
+    "PartNumber": "27C010",
+    "isDIP": true,
+    "MovedTo": "seriesMemory",
+    "Page": "https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C010/27C010.md",
+    "MovedOn": "2027-01-01"
+  },
+  {
+    "PartNumber": "27C020",
+    "isDIP": true,
+    "MovedTo": "seriesMemory",
+    "Page": "https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C020/27C020.md",
+    "MovedOn": "2027-01-01"
+  },
+  {
+    "PartNumber": "27C040",
+    "isDIP": true,
+    "MovedTo": "seriesMemory",
+    "Page": "https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C040/27C040.md",
+    "MovedOn": "2027-01-01"
+  },
+  {
+    "PartNumber": "27C080",
+    "isDIP": true,
+    "MovedTo": "seriesMemory",
+    "Page": "https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C080/27C080.md",
+    "MovedOn": "2027-01-01"
+  },
+  {
+    "PartNumber": "27C128",
+    "isDIP": true,
+    "MovedTo": "seriesMemory",
+    "Page": "https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C128/27C128.md",
+    "MovedOn": "2027-01-01"
+  },
+  {
+    "PartNumber": "27C256",
+    "isDIP": true,
+    "MovedTo": "seriesMemory",
+    "Page": "https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C256/27C256.md",
+    "MovedOn": "2027-01-01"
+  },
+  {
+    "PartNumber": "27C512",
+    "isDIP": true,
+    "MovedTo": "seriesMemory",
+    "Page": "https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C512/27C512.md",
+    "MovedOn": "2027-01-01"
+  }
+]

@@ -171,12 +171,13 @@ class CollectionTest(unittest.TestCase):
             base = Path(tmp)
             self.assertTrue(sync(base, self.items, self.sources))
             self.assertFalse(sync(base, self.items, self.sources, apply=True))
-            note = base / "usage/parts/6264/notes.md"
+            first = self.items[0]["PartNumber"]
+            note = base / f"usage/parts/{first}/notes.md"
             note.write_text("note", encoding="utf-8")
             self.assertFalse(sync(base, self.items, self.sources, apply=True))
             self.assertEqual("note", note.read_text(encoding="utf-8"))
             self.assertTrue(sync(base, self.items[1:], self.sources, apply=True))
-            self.assertTrue((base / "usage/parts/6264/6264.md").exists())
+            self.assertTrue((base / f"usage/parts/{first}/{first}.md").exists())
 
     def test_links(self):
         for folder in ("usage", "docs", "getstarting.example", "work-in-progress", "."):

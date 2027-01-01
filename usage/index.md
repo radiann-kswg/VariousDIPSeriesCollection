@@ -5,21 +5,12 @@
 | 汎用型番 | 機能 | ピン数 | レア度 | 資料の実型番 |
 |---|---|---:|---|---|
 | [6116](parts/6116/6116.md) | 2K語 × 8ビットの非同期SRAM | 24 | Rare | 6116SA15TPG |
-| [6264](parts/6264/6264.md) | 8K語 × 8ビットのスタティックRAM（64 Kbit） | 28 | Normal | HM6264BLP-8L、AS6C6264-55PCN |
 | [8205](parts/8205/8205.md) | 3入力8出力バイナリデコーダ | 16 | Rare | 8205 |
 | [8212](parts/8212/8212.md) | 3状態出力付き8ビット入出力ポート | 24 | Rare | M8212 |
 | [8214](parts/8214/8214.md) | 8段階割込み優先度コントローラ | 24 | Rare | 8214 |
 | [8216](parts/8216/8216.md) | 4ビット非反転双方向バス送受信器（3ステート出力） | 16 | Rare | 8216、μPB8216C、μPB8216D、M5L8216P |
 | [8228](parts/8228/8228.md) | 8080A用システムコントローラ兼バスドライバ | 28 | Rare | 8228 |
 | [8238](parts/8238/8238.md) | 8080A用システムコントローラ兼バスドライバ（書込み信号先行） | 28 | Rare | 8238 |
-| [62256](parts/62256/62256.md) | 32K語 × 8ビットのスタティックRAM（256 Kbit） | 28 | Normal | HM62256BLP-7、AS6C62256-55PCN |
-| [27C010](parts/27C010/27C010.md) | 128K語 × 8ビットのOTP EPROM | 32 | Abolition(R+) | AT27C010-70PU |
-| [27C020](parts/27C020/27C020.md) | 256K語 × 8ビットのOTP EPROM | 32 | Abolition(R+) | AT27C020-90PU |
-| [27C040](parts/27C040/27C040.md) | 512K語 × 8ビットのOTP EPROM | 32 | Abolition(R+) | AT27C040-70PU |
-| [27C080](parts/27C080/27C080.md) | 1M語 × 8ビットのOTP EPROM | 32 | Abolition(R+) | AT27C080-90PU |
-| [27C128](parts/27C128/27C128.md) | 資料照合未完 | — | Rare | 未登録 |
-| [27C256](parts/27C256/27C256.md) | 32K語 × 8ビットのOTP EPROM | 28 | Normal | AT27C256R-45PU |
-| [27C512](parts/27C512/27C512.md) | 資料照合未完 | — | Normal | 未登録 |
 | [4N35](parts/4N35/4N35.md) | フォトトランジスター出力フォトカプラー | 6 | Commons | 4N35 |
 | [4N36](parts/4N36/4N36.md) | ベース端子付きフォトトランジスター出力フォトカプラー | 6 | Normal | 4N36 |
 | [4N37](parts/4N37/4N37.md) | ベース端子付きフォトトランジスター出力フォトカプラー | 6 | Normal | 4N37 |
@@ -81,3 +72,19 @@
 | [Z8441](parts/Z8441/Z8441.md) | Z80用2チャネルシリアルI/O（SIO/1） | 40 | Rare | Z0844104PSC |
 | [Z84C20](parts/Z84C20/Z84C20.md) | Z80用2ポートパラレルI/O（PIO） | 40 | Abolition(R+) | Z84C2006PEC |
 | [Z84C30](parts/Z84C30/Z84C30.md) | Z80用4チャネルカウンター／タイマー（CTC） | 28 | Abolition(R+) | Z84C3006PEC |
+
+## 記憶器の台帳へ移した型番（9）
+
+正本は [MemoryDIPSeriesCollection](https://github.com/radiann-kswg/MemoryDIPSeriesCollection)。このリポジトリではサブモジュール `seriesMemory/` で参照します。
+
+| 汎用型番 | 移した先の頁 | サブモジュールの中の場所 | 移した日 |
+|---|---|---|---|
+| 6264 | [6264](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/6264/6264.md) | `seriesMemory/usage/parts/6264/6264.md` | 2027-01-01 |
+| 62256 | [62256](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/62256/62256.md) | `seriesMemory/usage/parts/62256/62256.md` | 2027-01-01 |
+| 27C010 | [27C010](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C010/27C010.md) | `seriesMemory/usage/parts/27C010/27C010.md` | 2027-01-01 |
+| 27C020 | [27C020](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C020/27C020.md) | `seriesMemory/usage/parts/27C020/27C020.md` | 2027-01-01 |
+| 27C040 | [27C040](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C040/27C040.md) | `seriesMemory/usage/parts/27C040/27C040.md` | 2027-01-01 |
+| 27C080 | [27C080](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C080/27C080.md) | `seriesMemory/usage/parts/27C080/27C080.md` | 2027-01-01 |
+| 27C128 | [27C128](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C128/27C128.md) | `seriesMemory/usage/parts/27C128/27C128.md` | 2027-01-01 |
+| 27C256 | [27C256](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C256/27C256.md) | `seriesMemory/usage/parts/27C256/27C256.md` | 2027-01-01 |
+| 27C512 | [27C512](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/27C512/27C512.md) | `seriesMemory/usage/parts/27C512/27C512.md` | 2027-01-01 |

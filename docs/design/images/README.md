@@ -6,7 +6,7 @@
 |---|---|---|---|
 | 汎用型番ひとつから 6 つの入口へたどる | [collection_paths.png](collection_paths.png) | `DipPaths.dc.html` | README「どこから調べるか」 |
 | 刻印からメーカー資料を引く | [collection_features.png](collection_features.png) | `DipFeatures.dc.html` | [NE555](../../../usage/parts/NE555/NE555.md) |
-| 同じ 28 ピンでも、端子列の間隔が違う | [6264_pitch.png](6264_pitch.png) | `DipPitch6264.dc.html` | [6264](../../../usage/parts/6264/6264.md) |
+| 同じ 28 ピンでも、端子列の間隔が違う | [6264_pitch.png](6264_pitch.png) | `DipPitch6264.dc.html` | [6264](https://github.com/radiann-kswg/MemoryDIPSeriesCollection/blob/main/usage/parts/6264/6264.md) |
 
 ## 汎用型番ひとつから 6 つの入口へたどる
 

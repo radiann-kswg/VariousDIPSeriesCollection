@@ -1,23 +1,5 @@
 [
   {
-    "PartNumber": "27C128",
-    "Category": "",
-    "isDIP": true,
-    "Description": "",
-    "Description_JP": "",
-    "Rarity": "Rare",
-    "Verified": false
-  },
-  {
-    "PartNumber": "27C512",
-    "Category": "",
-    "isDIP": true,
-    "Description": "",
-    "Description_JP": "",
-    "Rarity": "Normal",
-    "Verified": false
-  },
-  {
     "PartNumber": "LB1060AB",
     "Category": "",
     "isDIP": true,
