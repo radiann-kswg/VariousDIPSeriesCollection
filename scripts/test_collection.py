@@ -17,7 +17,7 @@ class CollectionTest(unittest.TestCase):
         grouped = [grade for group in PLAN_RARITIES.values() for grade in group]
         schema = json.loads((ROOT / "schemas/rarity.enum.json").read_text(encoding="utf-8"))
         self.assertCountEqual(schema["enum"], grouped)
-        self.assertEqual(len(set(schema["enum"])), 10)
+        self.assertEqual(len(set(schema["enum"])), 11)
         names = schema["x-enumNames"]
         self.assertEqual(len(names), len(set(names)))
         self.assertEqual(len(names), len(schema["enum"]))
@@ -50,7 +50,7 @@ class CollectionTest(unittest.TestCase):
         bands = [
             {"Commons", "Normal", "Normal+"}, {"Rare"},
             {"SuperRare", "Abolition(R+)", "Maniac(SR+)"},
-            {"ManiacRare(SSR)", "VeryNerd(UR)"}, {"LegendaryNerd(LU)"},
+            {"ManiacRare(SSR)", "VeryNerd(UR)"}, {"LegendaryNerd(LU)", "Archived(XU)"},
         ]
         self.assertEqual(list(PLAN_RARITIES.values()), bands)
         for value in set.union(*bands) | {""}:
