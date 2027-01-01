@@ -69,6 +69,8 @@ python scripts/check_overview.py
 git submodule update --init
 ```
 
+アナログ信号用 IC（A/D・D/A 変換器など）と記憶器は、専用の台帳 [MCPAndAnalogDIPSeriesCollection](https://github.com/radiann-kswg/MCPAndAnalogDIPSeriesCollection)（`seriesMCPAndAnalog/`）と [MemoryDIPSeriesCollection](https://github.com/radiann-kswg/MemoryDIPSeriesCollection)（`seriesMemory/`）にもまとめています。上のコマンドで一緒に取得でき、それぞれの `structures/` まで取得するときは `--recursive` を付けます。このリポジトリのアナログとメモリの分類は、そのまま残しています。
+
 ## 詳しく
 
 <details>
@@ -137,6 +139,8 @@ VariousDIPSeriesCollection/
 ├── datasheets/               # 出典の記録と収集状況（PDF 本体は Git 管理外）
 ├── usage/                    # 型番別ページと照合手順
 ├── structures/               # 【サブモジュール】回路構造の資料（VariousDIPSeriesStructure）
+├── seriesMCPAndAnalog/       # 【サブモジュール】アナログ信号用 DIP IC の台帳（MCPAndAnalogDIPSeriesCollection）
+├── seriesMemory/             # 【サブモジュール】記憶器 DIP IC の台帳（MemoryDIPSeriesCollection）
 ├── docs/                     # レア度の判定表と査定手順、概要の図、ロゴ
 ├── schemas/                  # レア度の列挙定義
 ├── scripts/                  # 検査、一覧の生成、出典の確認、テスト

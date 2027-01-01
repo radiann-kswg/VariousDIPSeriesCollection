@@ -62,6 +62,12 @@
 - 参照先は Structure の push 済みの `main` のコミットにする。Structure 側が進んだら、このリポジトリで `structures/` の参照先を進めるコミットを作る。サブモジュールの中では編集・コミットしない。
 - `usage/` から構造を参照するときは `../../../structures/...` への相対リンクを使う。型番別の補足は `structures/parts/{汎用型番}.md`。取得していない作業コピーではリンク検査に落ちるので、先に `git submodule update --init` を実行する。
 
+## 子の台帳（`seriesMCPAndAnalog/`・`seriesMemory/` サブモジュール）
+
+- [MCPAndAnalogDIPSeriesCollection](https://github.com/radiann-kswg/MCPAndAnalogDIPSeriesCollection) と [MemoryDIPSeriesCollection](https://github.com/radiann-kswg/MemoryDIPSeriesCollection) の固定版を参照する（2027-01-01 所有者の決定）。7400SeriesCollection も同じ 2 件を同じ名前で持つ。**参照先のコミットは両方でそろえ、片方だけを進めない。**
+- このリポジトリのアナログとメモリの分類にある型番は移さない。両方に載る番号は、子の `overview/related_ledgers.json` に記録する。
+- 編集・コミットは独立した作業コピーで行う。サブモジュールの中では編集・コミットしない。このリポジトリのスクリプトは中を走査しない。
+
 ## 現物と台帳
 
 - 写真の照合はワークスペースの `ic-photo-check` と[台帳の記入方法](getstarting.example/README.md)を使う。送信回・画像番号・位置を区別して型番、ロゴ、ロットを読み、全景と接写で同じ個体を二重に数えない。不鮮明な刻印や個数は保留し、本人による確認は写真と区別する。

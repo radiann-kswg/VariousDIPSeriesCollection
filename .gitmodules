@@ -1,3 +1,9 @@
 [submodule "structures"]
 	path = structures
 	url = https://github.com/radiann-kswg/VariousDIPSeriesStructure.git
+[submodule "seriesMCPAndAnalog"]
+	path = seriesMCPAndAnalog
+	url = https://github.com/radiann-kswg/MCPAndAnalogDIPSeriesCollection.git
+[submodule "seriesMemory"]
+	path = seriesMemory
+	url = https://github.com/radiann-kswg/MemoryDIPSeriesCollection.git
